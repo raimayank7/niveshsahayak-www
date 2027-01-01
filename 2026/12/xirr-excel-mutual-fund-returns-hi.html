@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html dir='ltr' lang="hi" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<!-- ==================================================================== Nivesh Sahayak &#8212; Custom Blogger Theme v1.0 For: Love Rai &#183; AMFI Registered Mutual Fund Distributor &#183; ARN-354017 Site: https://www.niveshsahayak.in Fonts: Plus Jakarta Sans, Inter, JetBrains Mono (Google Fonts) ==================================================================== -->
+<head>
+<script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.slice(0,-5)+location.search+location.hash)</script>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<title>Excel में XIRR से अपनी SIP का असली रिटर्न निकालें (स्टेप बाय स्टेप) | Nivesh Sahayak</title>
+<link rel="canonical" href="https://www.niveshsahayak.in/2026/12/xirr-excel-mutual-fund-returns-hi"/>
+<meta property="og:url" content="https://www.niveshsahayak.in/2026/12/xirr-excel-mutual-fund-returns-hi"/>
+<meta property="og:title" content="Excel में XIRR से अपनी SIP का असली रिटर्न निकालें (स्टेप बाय स्टेप) | Nivesh Sahayak"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="description" content="Excel या Google Sheets में XIRR से अपनी SIP का असली रिटर्न निकालें, ₹5,000 मासिक SIP के पूरे उदाहरण और आम एरर ठीक करने के तरीकों के साथ।"/>
+<meta property="og:description" content="Excel या Google Sheets में XIRR से अपनी SIP का असली रिटर्न निकालें, ₹5,000 मासिक SIP के पूरे उदाहरण और आम एरर ठीक करने के तरीकों के साथ।"/>
+<meta property="og:image" content="https://assets.niveshsahayak.in/assets/posts/hi/15-xirr-excel-mutual-fund-returns-hi-cover.jpg"/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<!-- Chrome, Firefox OS and Opera -->
+<meta content='' name='theme-color'/>
+<!-- Windows Phone -->
+<meta content='' name='msapplication-navbutton-color'/>
+
+<link href='/favicon.ico' rel='icon' type='image/x-icon'/>
+
+
+
+
+
+
+
+
+
+
+
+
+<link href='data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;16&#39; fill=&#39;%230B3B5B&#39;/%3E%3Crect x=&#39;14&#39; y=&#39;38&#39; width=&#39;8&#39; height=&#39;12&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.35&#39;/%3E%3Crect x=&#39;28&#39; y=&#39;31&#39; width=&#39;8&#39; height=&#39;19&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.55&#39;/%3E%3Crect x=&#39;42&#39; y=&#39;24&#39; width=&#39;8&#39; height=&#39;26&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.85&#39;/%3E%3Cpath d=&#39;M12 36L25 25L33 31L49 15M40 15H49V24&#39; fill=&#39;none&#39; stroke=&#39;%23F5A524&#39; stroke-width=&#39;4&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
+<meta content='#0B3B5B' name='theme-color'/>
+
+
+<meta content='Love Rai' name='author'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap' rel='stylesheet'/>
+<script>//<![CDATA[
+  (function(){try{var t=localStorage.getItem('ns-theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  //]]></script>
+<link rel="stylesheet" href="/theme/8d4fea5d31.css"/>
+<style id='template-skin-1' type='text/css'>
+body#layout{background:#f4f6f9}
+body#layout .ns-topbar,body#layout .ns-header,body#layout .ns-hero,body#layout .ns-topics,body#layout .ns-box,body#layout .ns-footer,body#layout .ns-progress,body#layout .ns-skip{display:none}
+body#layout .ns-layout{display:flex;gap:16px;padding:16px}
+body#layout .ns-content{flex:2}
+body#layout .ns-side{flex:1}
+</style>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"Organization","name":"Nivesh Sahayak","url":"https://www.niveshsahayak.in/","description":"Investor education on mutual funds, SIPs and goal-based investing by Love Rai, AMFI Registered Mutual Fund Distributor (ARN-354017).","founder":{"@type":"Person","name":"Love Rai","jobTitle":"AMFI Registered Mutual Fund Distributor, ARN-354017"}}</script>
+<!-- ===== Nivesh Sahayak &#183; Head code (language + website files) &#8212; paste just BEFORE <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Excel में XIRR से अपनी SIP का असली रिटर्न निकालें (स्टेप बाय स्टेप)", "datePublished": "2026-12-31T09:00:00+05:30", "inLanguage": "hi", "mainEntityOfPage": "https://www.niveshsahayak.in/2026/12/xirr-excel-mutual-fund-returns-hi", "image": "https://assets.niveshsahayak.in/assets/posts/hi/15-xirr-excel-mutual-fund-returns-hi-cover.jpg", "author": {"@type": "Person", "name": "Love Rai"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5935207738848708" crossorigin="anonymous"></script>
+</head> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var d=document.documentElement, l=null;
+  try{ l=localStorage.getItem('ns-lang'); }catch(e){}
+  var own={en:'en-IN',hi:'hi',pa:'pa',bho:'bho'};
+  if(l && own[l]){
+    d.setAttribute('lang', own[l]);
+    d.className+=' ns-l-'+l+(l==='en'?'':' ns-lang-pending');
+  } else if(l && /^tr:/.test(l)){
+    d.className+=' ns-l-tr';
+  }
+  // Fail-safe: never keep content hidden for more than 3 seconds
+  setTimeout(function(){ d.className=d.className.replace(' ns-lang-pending',''); },3000);
+})();
+//]]>
+</script>
+<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap' rel='stylesheet'/>
+<style>
+/*<![CDATA[*/
+/* Hide the server-rendered post list until it is filtered to the chosen language */
+html.ns-lang-pending .ns-grid, html.ns-lang-pending .ns-pager, html.ns-lang-pending #PopularPosts1 .widget-content{visibility:hidden}
+/* Indian-script fonts */
+html.ns-l-hi, html.ns-l-bho{--font:'Inter','Noto Sans Devanagari',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Devanagari','Inter',system-ui,sans-serif}
+html.ns-l-pa{--font:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Gurmukhi','Inter',system-ui,sans-serif}
+[lang=hi],[lang=bho]{font-family:'Inter','Noto Sans Devanagari',system-ui,sans-serif}
+[lang=pa]{font-family:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif}
+html.ns-l-hi body, html.ns-l-pa body, html.ns-l-bho body{line-height:1.7}
+/* Letter-spacing breaks Hindi/Punjabi letter joins */
+html.ns-l-hi *, html.ns-l-pa *, html.ns-l-bho *{letter-spacing:0!important}
+/* Language & pairing labels are for the system only — never show them to readers */
+a[href*="/search/label/lang-"], a[href*="/search/label/pair-"],
+li:has(> a[href*="/search/label/lang-"]), li:has(> a[href*="/search/label/pair-"]){display:none!important}
+/*]]>*/
+</style>
+<script>
+//<![CDATA[
+/* Website files live on GitHub: github.com/raimayank7/niveshsahayak-theme
+   Main address: assets.niveshsahayak.in · backup: jsDelivr. The version number changes every 10 minutes so updates reach visitors quickly. */
+window.NS_ASSETS={base:'https://assets.niveshsahayak.in/assets/',backup:'https://cdn.jsdelivr.net/gh/raimayank7/niveshsahayak-theme@main/assets/',v:Math.floor(Date.now()/6e5)};
+document.write('<link rel="stylesheet" id="ns-css" href="'+NS_ASSETS.base+'ns.css?v='+NS_ASSETS.v+'" onerror="this.onerror=null;this.href=NS_ASSETS.backup+&#39;ns.css&#39;"/>');
+//]]>
+</script>
+<!-- ===== end head code ===== -->
+<noscript></noscript>
+
+
+
+</head>
+<body class='is-post'>
+<a class='ns-skip' href='#ns-main'>Skip to content</a>
+<div class='ns-progress' id='ns-progress'></div>
+<!-- ===== Compliance bar (keep visible: AMFI requires ARN display) ===== -->
+<div class='ns-topbar'>
+<div class='ns-wrap'>
+<span><span class='ns-badge-dot'></span>AMFI Registered Mutual Fund Distributor &#183; <strong>ARN-354017</strong></span>
+<span class='ns-topbar__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span>
+</div>
+</div>
+<!-- ===== Header ===== -->
+<header class='ns-header' id='ns-header'>
+<div class='ns-wrap ns-header__in'>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-h' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-h)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<nav aria-label='Main' class='ns-nav' id='ns-nav'>
+<!-- ===== NAV START &#8212; edit your menu links here ===== -->
+<ul>
+<li><a href='/'>Home</a></li>
+<li>
+<button aria-expanded='false' class='ns-nav__dd' type='button'>Learn <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M6 9l6 6 6-6'></path></svg></button>
+<div class='ns-dd'>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP & Systematic Investing</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving & ELSS</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+<li><a href='/search/label/Investor%20Awareness'>Investor Awareness</a></li>
+</ul>
+</div>
+</li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+</ul>
+<!-- ===== NAV END ===== -->
+</nav>
+<div class='ns-actions'>
+<button aria-controls='ns-search' aria-expanded='false' aria-label='Search' class='ns-icon-btn' id='ns-search-btn' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg></button>
+<button aria-label='Toggle dark mode' class='ns-icon-btn' id='ns-theme' type='button'><svg aria-hidden='true' class='ns-i-moon' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'></path></svg><svg aria-hidden='true' class='ns-i-sun' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4'></circle><path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path></svg></button>
+<a class='ns-btn ns-btn--sm ns-hide-sm' href='/p/contact'>Talk to us</a>
+<button aria-controls='ns-nav' aria-expanded='false' aria-label='Open menu' class='ns-icon-btn ns-burger' id='ns-burger' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M3 6h18M3 12h18M3 18h18'></path></svg></button>
+</div>
+</div>
+<div class='ns-search' hidden='hidden' id='ns-search'>
+<form action='/search' class='ns-wrap ns-search__form' method='get' role='search'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg>
+<input aria-label='Search articles' autocomplete='off' name='q' placeholder='Search articles — e.g. ELSS, SIP, NAV, exit load…' type='search'/>
+<button class='ns-btn' type='submit'>Search</button>
+</form>
+</div>
+</header>
+<div class='ns-wrap ns-layout' id='ns-main'>
+<main class='ns-content'>
+<div class='ns-main section' id='main' name='Main posts'><div class='widget Blog' data-version='2' id='Blog1'>
+<article class='ns-article'>
+<nav aria-label="Breadcrumb" class="ns-crumbs"><a href="/">Home</a><span>/</span><a href="/search/label/Excel%20for%20Money">Excel for Money</a><span>/</span><span aria-current="page" class="ns-crumbs__cur">Excel में XIRR से अपनी SIP का असली रिटर्न निकालें (स्टेप बाय स्टेप)</span></nav>
+<header class='ns-article__head'>
+<h1 class='ns-article__title'>Excel में XIRR से अपनी SIP का असली रिटर्न निकालें (स्टेप बाय स्टेप)</h1>
+<div class='ns-byline'>
+<span class='ns-avatar'>LR</span>
+<div class='ns-byline__who'><strong>Love Rai</strong><span>AMFI Registered MFD &#183; ARN-354017</span></div>
+<div class='ns-byline__meta'>
+<time datetime="2026-12-31T09:00:00+05:30">December 31, 2026</time>
+<span class='ns-dot'></span>
+<span class='ns-readtime'>Article</span>
+</div>
+</div>
+</header>
+<details class='ns-toc' hidden='hidden' open='open'><summary>In this article</summary><ol></ol></details>
+<div class='ns-prose post-body entry-content' id='post-body-5504414766680705284'>
+<p>अगर आप SIP के ज़रिए निवेश करते हैं, तो सीधे प्रतिशत मुनाफ़े के रूप में दिखाया गया "रिटर्न" आमतौर पर यह कम करके बताता है कि आपके पैसे ने असल में कैसा प्रदर्शन किया। सही पैमाना XIRR है, और आप इसे Excel या Google Sheets में सिर्फ़ एक फ़ॉर्मूले से लगभग पाँच मिनट में ख़ुद निकाल सकते हैं।</p>
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/hi/15-xirr-excel-mutual-fund-returns-hi-cover.jpg" alt="Excel में XIRR से अपनी SIP का असली रिटर्न निकालें (स्टेप बाय स्टेप)" width="1200" height="630" style="max-width:100%;height:auto" loading="lazy"></div>
+
+
+<p>यह गाइड एक पूरा उदाहरण समझाती है, बताती है कि इस संख्या का क्या मतलब है, और दिखाती है कि लोगों को सबसे ज़्यादा आने वाली एरर कैसे ठीक करें।</p>
+
+<h2>SIP के लिए सीधा प्रतिशत मुनाफ़ा गुमराह क्यों करता है</h2>
+
+<p>मान लीजिए आपने एक साल तक हर महीने ₹5,000 निवेश किए, कुल ₹60,000, और अब आपके निवेश की कीमत ₹63,400 है। मुनाफ़ा ₹3,400 है, जो आपकी लगाई रकम का 5.7% है। इसे ही अपना रिटर्न कह देने का मन करता है।</p>
+
+<p>दिक्कत यह है कि आपके ₹60,000 पूरे साल निवेश में नहीं रहे। पहले ₹5,000 ने लगभग ग्यारह महीने काम किया; आख़िरी ₹5,000 ने सिर्फ़ दस दिन। औसतन आपका पैसा लगभग छह महीने निवेश में रहा। औसतन आधे साल लगे पैसे पर ₹3,400 कमाना सालाना 5.7% से कहीं बेहतर नतीजा है।</p>
+
+<p>XIRR (extended internal rate of return) इस समस्या का हल है। यह आपकी लगाई या निकाली हर रकम को उसकी सही तारीख के साथ लेता है, और वह एक सालाना दर निकालता है जो आपके मौजूदा मूल्य को समझाती है। यही तरीका बैंक लोन के ब्याज के लिए इस्तेमाल करते हैं, और SIP जैसे अनियमित कैश फ़्लो पर रिटर्न मापने का यही मानक तरीका है।</p>
+
+<h2>शुरू करने से पहले आपको क्या चाहिए</h2>
+
+<ul>
+<li>हर SIP किस्त की तारीख और रकम (आपके अकाउंट स्टेटमेंट या CAS से)।</li>
+<li>किसी भी अतिरिक्त एकमुश्त (lumpsum) निवेश या निकासी की तारीख और रकम।</li>
+<li>आपके निवेश का मौजूदा मूल्य और आज की तारीख।</li>
+</ul>
+
+<p>आपके <a href="/2026/12/consolidated-account-statement-cas-hi">कंसोलिडेटेड अकाउंट स्टेटमेंट</a> में हर ट्रांज़ैक्शन उसकी तारीख के साथ दर्ज होता है, इसलिए इन्हें कॉपी करने की सबसे आसान जगह वही है।</p>
+
+<h2>स्टेप 1: दो कॉलम बनाएँ</h2>
+
+<p>एक नई शीट खोलें। कॉलम A में तारीखें डालें, और कॉलम B में रकम। एक नियम सबसे ज़रूरी है: <strong>जो पैसा आप लगाते हैं वह नेगेटिव (माइनस) है, जो पैसा आपको वापस मिलता है (या मौजूदा मूल्य) वह पॉज़िटिव है</strong>।</p>
+
+<p>यह रहा वह उदाहरण जिसे हम इस्तेमाल करेंगे: 2026 में हर महीने की 5 तारीख को ₹5,000 की SIP, और 15 दिसंबर 2026 को निवेश का मूल्य ₹63,400। ये आँकड़े मान लिए गए हैं, केवल समझाने के लिए।</p>
+
+<table>
+<thead><tr><th>पंक्ति (Row)</th><th>A: तारीख</th><th>B: रकम (₹)</th><th>मतलब</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>05-01-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>3</td><td>05-02-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>4</td><td>05-03-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>5</td><td>05-04-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>6</td><td>05-05-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>7</td><td>05-06-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>8</td><td>05-07-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>9</td><td>05-08-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>10</td><td>05-09-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>11</td><td>05-10-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>12</td><td>05-11-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>13</td><td>05-12-2026</td><td>-5,000</td><td>SIP किस्त</td></tr>
+<tr><td>14</td><td>15-12-2026</td><td>63,400</td><td>मौजूदा मूल्य</td></tr>
+</tbody>
+</table>
+
+<p>पंक्ति 1 में हेडिंग ("Date" और "Amount") डालें, ताकि डेटा पंक्ति 2 से शुरू हो।</p>
+
+<h2>स्टेप 2: XIRR फ़ॉर्मूला डालें</h2>
+
+<p>किसी भी ख़ाली सेल में टाइप करें:</p>
+
+<p><code>=XIRR(B2:B14, A2:A14)</code></p>
+
+<p>पहली रेंज रकम की है और दूसरी तारीखों की। Enter दबाएँ, फिर सेल को दो दशमलव वाले प्रतिशत में फ़ॉर्मेट करें (Excel में Home &gt; Number &gt; Percentage, या Google Sheets में Format &gt; Number &gt; Percent)।</p>
+
+<p>हमारे उदाहरण में जवाब लगभग <strong>11.88%</strong> आता है। यानी सीधा मुनाफ़ा भले 5.7% दिख रहा था, पैसा जितने समय निवेश में रहा, उस दौरान वह असल में लगभग 12% सालाना की दर से बढ़ा। Google Sheets में भी फ़ॉर्मूला बिल्कुल यही है।</p>
+
+<h2>स्टेप 3: इसे अपडेट रखें</h2>
+
+<p>हर महीने नई किस्त "मौजूदा मूल्य" वाली पंक्ति के ऊपर डालें, फिर आख़िरी पंक्ति में नया मूल्य और आज की तारीख अपडेट करें। तारीख अपने-आप अपडेट हो, इसके लिए आप आख़िरी पंक्ति की तारीख वाली सेल में <code>=TODAY()</code> इस्तेमाल कर सकते हैं। बस याद रखें कि उसके बगल वाला मूल्य आपको ख़ुद ही अपडेट करना होगा।</p>
+
+<h2>निकासी, अतिरिक्त निवेश और स्विच कैसे जोड़ें</h2>
+
+<ul>
+<li><strong>अतिरिक्त एकमुश्त निवेश:</strong> इसे निवेश की तारीख पर एक और नेगेटिव रकम के रूप में जोड़ें।</li>
+<li><strong>आंशिक निकासी:</strong> इसे पैसा मिलने की तारीख पर पॉज़िटिव रकम के रूप में जोड़ें। तब मौजूदा मूल्य वाली पंक्ति में सिर्फ़ बची हुई रकम दिखेगी।</li>
+<li><strong>IDCW भुगतान:</strong> अगर आपने पेआउट विकल्प चुना है, तो मिला हर भुगतान उसकी तारीख पर एक पॉज़िटिव रकम है।</li>
+<li><strong>फंड के बीच स्विच:</strong> अगर आप एक फंड को माप रहे हैं, तो स्विच आउट पॉज़िटिव रकम है और स्विच इन नेगेटिव रकम। अगर आप पूरा पोर्टफ़ोलियो माप रहे हैं, तो पोर्टफ़ोलियो के अंदर हुए स्विच को छोड़ा जा सकता है, क्योंकि पैसा कभी बाहर गया ही नहीं।</li>
+</ul>
+
+<h2>आम एरर और उन्हें कैसे ठीक करें</h2>
+
+<table>
+<thead><tr><th>समस्या</th><th>आम वजह</th><th>हल</th></tr></thead>
+<tbody>
+<tr><td>#NUM! एरर</td><td>सभी रकम एक ही चिह्न (sign) की हैं</td><td>निवेश को नेगेटिव और मौजूदा मूल्य को पॉज़िटिव बनाएँ</td></tr>
+<tr><td>#VALUE! एरर</td><td>कोई तारीख टेक्स्ट के रूप में सेव है</td><td>तारीख दोबारा डालें, या उसे बदलने के लिए =DATEVALUE() इस्तेमाल करें; जाँचें कि सेल का फ़ॉर्मेट तारीख (date) है</td></tr>
+<tr><td>बहुत ज़्यादा नतीजा, जैसे 300%</td><td>बहुत छोटी अवधि (कुछ हफ़्ते)</td><td>XIRR सालाना दर निकालता है; एक साल से कम की अवधि में इसे सावधानी से पढ़ें</td></tr>
+<tr><td>बदलाव करने के बाद नतीजा गलत लगता है</td><td>रेंज की लंबाई अलग है या कोई पंक्ति छूट गई है</td><td>पक्का करें कि दोनों रेंज एक ही पंक्तियों पर शुरू और ख़त्म हों</td></tr>
+<tr><td>तारीखें उल्टी पढ़ी जा रही हैं</td><td>शीट MM-DD-YYYY की उम्मीद करती है</td><td>लोकेल को India पर सेट करें (Google Sheets में File &gt; Settings) या तारीखें 5-Jan-2026 की तरह टाइप करें</td></tr>
+</tbody>
+</table>
+
+<h2>अपने XIRR को समझदारी से कैसे पढ़ें</h2>
+
+<p>XIRR एक अच्छा पैमाना है, लेकिन कुछ सावधानियाँ इसे सही तरह इस्तेमाल करने में मदद करती हैं:</p>
+
+<ul>
+<li><strong>छोटी अवधि में बहुत उतार-चढ़ाव होता है।</strong> कुछ महीनों में बाज़ार की चाल XIRR को बहुत ऊँचा या नेगेटिव भी दिखा सकती है। इक्विटी निवेश को महीनों नहीं, कई सालों में परखें।</li>
+<li><strong>एक जैसी चीज़ों की तुलना करें।</strong> अपने फंड के XIRR की तुलना उससे करें कि वही SIP उन्हीं तारीखों में फंड के बेंचमार्क में कितना कमाती, न कि किसी दोस्त के फंड से जो अलग समय पर खरीदा गया था।</li>
+<li><strong>यह पिछली संख्या है।</strong> XIRR बताता है कि क्या हुआ। यह इस बात का अनुमान नहीं है कि आगे क्या होगा।</li>
+<li><strong>टैक्स और एग्ज़िट लोड शामिल नहीं होते</strong>, जब तक आप उन्हें ख़ुद आख़िरी मूल्य से घटा न दें।</li>
+</ul>
+
+<p>अगर आप देखना चाहते हैं कि किसी मानी हुई दर पर भविष्य में SIP कैसे बढ़ सकती है, तो इसके बजाय इस साइट का <a href="/p/calculators">SIP कैलकुलेटर</a> इस्तेमाल करें। XIRR पीछे देखता है; कैलकुलेटर आगे देखता है।</p>
+
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/hi/15-xirr-excel-mutual-fund-returns-hi-takeaways.jpg" alt="मुख्य बातें: Excel में XIRR से अपनी SIP का असली रिटर्न निकालें (स्टेप बाय स्टेप)" width="1080" height="1103" style="max-width:100%;height:auto" loading="lazy"></div>
+<h2>मुख्य बातें</h2>
+
+<ul>
+<li>सीधा मुनाफ़ा SIP रिटर्न को कम बताता है, क्योंकि हर किस्त अलग समय के लिए निवेश में रहती है।</li>
+<li>XIRR रकम और तारीखों को एक सालाना दर में बदलता है: <code>=XIRR(amounts, dates)</code>।</li>
+<li>निवेश नेगेटिव होते हैं, मौजूदा मूल्य और निकासी पॉज़िटिव।</li>
+<li>ज़्यादातर एरर एक ही चिह्न वाली रकम या टेक्स्ट के रूप में सेव तारीखों से आती हैं।</li>
+<li>XIRR को लंबी अवधि में पढ़ें और उन्हीं तारीखों में बेंचमार्क से उसकी तुलना करें।</li>
+</ul>
+
+<h2>अक्सर पूछे जाने वाले सवाल</h2>
+
+<h3>क्या XIRR और CAGR एक ही हैं?</h3>
+<p>एक बार के एकमुश्त निवेश में, जिसके बाद कोई और कैश फ़्लो न हो, XIRR और CAGR एक ही जवाब देते हैं। SIP या अलग-अलग तारीखों पर किए गए निवेशों की किसी भी श्रृंखला पर CAGR लागू नहीं होता, और वहाँ XIRR ही सही पैमाना है।</p>
+
+<h3>क्या मैं अपने पूरे पोर्टफ़ोलियो का XIRR निकाल सकता हूँ?</h3>
+<p>हाँ। सभी फंड में किए गए हर निवेश और निकासी को उनकी तारीखों के साथ लिखें, और सभी फंड का कुल मौजूदा मूल्य आख़िरी पॉज़िटिव पंक्ति में डालें। नतीजा आपके पूरे पोर्टफ़ोलियो का सालाना रिटर्न होगा।</p>
+
+<h3>मेरा XIRR मेरे ऐप में दिखने वाले रिटर्न से अलग क्यों है?</h3>
+<p>ऐप आपके निवेश का मूल्य किसी दूसरी तारीख पर निकाल सकते हैं, IDCW भुगतान को शामिल या बाहर कर सकते हैं, या स्विच को अलग तरह से गिन सकते हैं। तुलना करने से पहले जाँच लें कि आपकी तारीखें, रकम और मूल्यांकन की तारीख उनसे मेल खाती हैं।</p>
+
+<p>SIP कैसे काम करती है, यह हमारी <a href="/2026/10/what-is-sip-hindi">SIP की शुरुआती गाइड</a> में और जानें, और हर साल SIP बढ़ाने से नतीजा कैसे बदलता है, यह <a href="/2026/12/sip-step-up-explained-hi">SIP स्टेप-अप की पूरी जानकारी</a> में पढ़ें।</p>
+
+<p class="ns-lang-links"><strong>यह लेख पढ़ें:</strong> <a href="/2026/12/xirr-excel-mutual-fund-returns">English</a> · हिन्दी · <a href="/2026/12/xirr-excel-mutual-fund-returns-bho">भोजपुरी</a> · <a href="/2026/12/xirr-excel-mutual-fund-returns-pa">ਪੰਜਾਬੀ</a></p>
+</div>
+<div class='ns-disclaimer' role='note'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'></circle><path d='M12 16v-4M12 8h.01'></path></svg>
+<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong> This article is for investor education only and is not investment advice or a recommendation of any scheme. Examples and figures are illustrative. Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017) and receives commission from AMCs on investments made through us. <a href='/p/disclaimer'>Full disclaimer</a>.</p>
+</div>
+<div class="ns-tags"><span>Filed under</span><a class="ns-chip" href="/search/label/Excel%20for%20Money">Excel for Money</a><a class="ns-chip" href="/search/label/SIP">SIP</a></div>
+<div class='ns-share'>
+<span class='ns-share__label'>Share</span>
+<button data-share='whatsapp' type='button'>WhatsApp</button>
+<button data-share='linkedin' type='button'>LinkedIn</button>
+<button data-share='x' type='button'>X</button>
+<button data-share='facebook' type='button'>Facebook</button>
+<button data-share='telegram' type='button'>Telegram</button>
+<button data-share='copy' type='button'>Copy link</button>
+<button data-share='native' type='button'>More&#8230;</button>
+</div>
+<nav aria-label="Pagination" class="ns-pager"><a class="ns-btn ns-btn--ghost" href="/2026/12/consolidated-account-statement-cas-hi">&#8592; Newer article</a><a class="ns-btn ns-pager__older" href="/2027/03/advance-tax-for-investors-hi">Older article &#8594;</a></nav>
+</article>
+</div></div>
+</main>
+<aside aria-label='Sidebar' class='ns-side'>
+<div class='ns-box ns-aboutbox'>
+<div class='ns-aboutbox__top'>
+<span class='ns-avatar ns-avatar--lg'>LR</span>
+<div><strong>Love Rai</strong><span>AMFI Registered Mutual Fund Distributor</span></div>
+</div>
+<p>I write simple, jargon-free guides to help families understand mutual funds, SIPs and goal-based investing &#8212; so every decision is an informed one.</p>
+<span class='ns-arn'>ARN <b>354017</b></span>
+<a class='ns-btn ns-btn--block' href='/p/about'>More about me</a>
+</div>
+<div class='ns-box'>
+<h3 class='ns-box__title'>Quick calculator</h3>
+<div class='ns-calc' data-mode='sip'></div>
+</div>
+<div class='sidebar section' id='sidebar' name='Sidebar gadgets'><div class='widget Label' data-version='2' id='Label1'>
+<h3 class='title'>
+Labels
+</h3>
+<div class='widget-content list-label-widget-content'>
+<ul><li><a class="label-name" href="/search/label/Become%20an%20MFD">Become an MFD</a></li><li><a class="label-name" href="/search/label/Debt%20Funds">Debt Funds</a></li><li><a class="label-name" href="/search/label/Excel%20for%20Money">Excel for Money</a></li><li><a class="label-name" href="/search/label/Fixed%20Income">Fixed Income</a></li><li><a class="label-name" href="/search/label/GST">GST</a></li><li><a class="label-name" href="/search/label/Goal%20Planning">Goal Planning</a></li><li><a class="label-name" href="/search/label/Insurance">Insurance</a></li><li><a class="label-name" href="/search/label/Investor%20Awareness">Investor Awareness</a></li><li><a class="label-name" href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a></li><li><a class="label-name" href="/search/label/SIP">SIP</a></li><li><a class="label-name" href="/search/label/Small%20Business">Small Business</a></li><li><a class="label-name" href="/search/label/Tax%20Saving">Tax Saving</a></li><li><a class="label-name" href="/search/label/Wealthy">Wealthy</a></li><li><a class="label-name" href="/search/label/ZFunds">ZFunds</a></li></ul>
+</div>
+</div><div class='widget PopularPosts' data-version='2' id='PopularPosts1'>
+<h3 class='title'>
+Popular Posts
+</h3>
+<div class='widget-content'>
+<div role='feed'>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-beginners-guide-to'>What is a SIP? A beginner&#8217;s guide to systematic investing</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-beginners-guide-to'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-hindi'>SIP क&#2381;य&#2366; ह&#2376;? व&#2381;यवस&#2381;थ&#2367;त न&#2367;व&#2375;श क&#2368; श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-hindi'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/11/how-does-wealthys-returns-calculator-hi'>Wealthy र&#2367;टर&#2381;न क&#2376;लक&#2369;ल&#2375;टर: &#8377;500 म&#2306;थल&#2368; SIP क&#2368; 10 स&#2366;ल क&#2368; बढ&#2364;त समझ&#2375;&#2306;</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/11/how-does-wealthys-returns-calculator-hi'>
+<img alt='Image' sizes='72px' src='/img/c96422c7f9a83328.png' srcset='/img/a9eb79cf10dc9706.png 72w, /img/0a74a7c1b57d629e.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-bhojpuri'>SIP क&#2366; ह? न&#2367;यम&#2367;त न&#2367;व&#2375;श ख&#2366;त&#2367;र श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-bhojpuri'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div></div>
+</aside>
+</div>
+<!-- ===== Footer ===== -->
+<footer class='ns-footer'>
+<div class='ns-wrap'>
+<div class='ns-footer__grid'>
+<div>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-f' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-f)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<p>An investor-education initiative by Love Rai. Simple explanations of mutual funds, SIPs and goal-based investing for Indian families.</p>
+<span class='ns-arn'>AMFI Registered MFD &#183; ARN <b>354017</b></span>
+</div>
+<div>
+<h4>Learn</h4>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+</ul>
+</div>
+<div>
+<h4>Nivesh Sahayak</h4>
+<ul>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/terms-of-use'>Terms of Use</a></li>
+<li><a href='/p/editorial-policy'>Editorial Policy</a></li>
+<li><a href='/p/disclaimer'>Disclaimer & Disclosures</a></li>
+<li><a href='/p/privacy-policy'>Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4>Investor resources</h4>
+<ul>
+<li><a href='https://www.amfiindia.com/' rel='noopener' target='_blank'>AMFI India &#8212; verify ARN</a></li>
+<li><a href='https://www.mutualfundssahihai.com/' rel='noopener' target='_blank'>Mutual Funds Sahi Hai</a></li>
+<li><a href='https://investor.sebi.gov.in/' rel='noopener' target='_blank'>SEBI Investor Website</a></li>
+<li><a href='https://scores.sebi.gov.in/' rel='noopener' target='_blank'>SEBI SCORES (grievances)</a></li>
+<li><a href='https://smartodr.in/' rel='noopener' target='_blank'>SMART ODR Portal</a></li>
+</ul>
+</div>
+</div>
+<div class='ns-legal'>
+<p class='ns-legal__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+<p><strong>Disclosure:</strong> Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017). Nivesh Sahayak is an investor-education initiative. We are not a SEBI Registered Investment Adviser and do not provide investment advice. Content on this website is for general information and education only and must not be read as a recommendation to buy, sell or hold any scheme. Any examples, figures or returns shown are illustrative; past performance may or may not be sustained in future. As a distributor, we receive commission from Asset Management Companies (AMCs) on investments made through us. Investors should consider their own risk profile and read the Scheme Information Document before investing. <a href='/p/disclaimer'>Read the full disclaimer</a>.</p>
+<div class='ns-legal__bottom'>
+<span>&#169; <span class='ns-year'>2026</span> Nivesh Sahayak &#183; Love Rai, ARN-354017. All rights reserved.</span>
+<span><a href='/p/disclaimer'>Disclaimer</a> &#183; <a href='/p/privacy-policy'>Privacy</a> &#183; <a href='/p/contact'>Grievances</a></span>
+</div>
+</div>
+</div>
+</footer>
+<script>//<![CDATA[
+/* =========================================================
+   EDIT YOUR CONTACT DETAILS HERE
+   whatsapp : country code + number, digits only. e.g. '919876543210'
+   email    : e.g. 'hello@niveshsahayak.in'
+   Leave a value empty ('') to hide that button/link.
+   ========================================================= */
+window.NS_CONFIG = {
+  whatsapp: '919465955460',
+  email: 'loveraimfd@gmail.com',
+  photo: '/img/da332f2593742cab.jpg',
+social: {
+    instagram: 'https://www.instagram.com/loveraimfd',
+    facebook: 'https://www.facebook.com/loveraimfd',
+    x: 'https://www.x.com/loveraimfd',
+    linkedin: 'https://www.linkedin.com/in/loveraimfd',
+  }
+};
+//]]></script>
+<script src="/theme/fc5d7eec72.js"></script>
+<script>//<![CDATA[
+(function(){var u=(window.NS_CONFIG||{}).photo;if(!u)return;document.querySelectorAll('.ns-avatar').forEach(function(el){var i=document.createElement('img');i.src=u;i.alt='Love Rai';i.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%;display:block';i.onerror=function(){el.textContent='LR';};el.textContent='';el.style.overflow='hidden';el.appendChild(i);});})();
+//]]></script>
+<link rel="stylesheet" href="/theme/c95e25c4f9.css"/>
+<script src="/theme/2c51e44e29.js"></script>
+<!-- ===== Nivesh Sahayak &#183; Body code (loads ns.js from GitHub) &#8212; paste just BEFORE </body> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var A=window.NS_ASSETS; if(!A) return;
+  function load(src,fail){ var s=document.createElement('script'); s.src=src; s.async=false; if(fail) s.onerror=fail; document.body.appendChild(s); }
+  load(A.base+'ns.js?v='+A.v, function(){ load(A.backup+'ns.js'); });
+})();
+//]]>
+</script>
+<!-- ===== end body code ===== -->
+
+
+
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html dir='ltr' lang="bho" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<!-- ==================================================================== Nivesh Sahayak &#8212; Custom Blogger Theme v1.0 For: Love Rai &#183; AMFI Registered Mutual Fund Distributor &#183; ARN-354017 Site: https://www.niveshsahayak.in Fonts: Plus Jakarta Sans, Inter, JetBrains Mono (Google Fonts) ==================================================================== -->
+<head>
+<script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.slice(0,-5)+location.search+location.hash)</script>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<title>Excel में रीऑर्डर अलर्ट वाला स्टॉक रजिस्टर बनाईं | Nivesh Sahayak</title>
+<link rel="canonical" href="https://www.niveshsahayak.in/2026/12/stock-register-excel-reorder-level-bho"/>
+<meta property="og:url" content="https://www.niveshsahayak.in/2026/12/stock-register-excel-reorder-level-bho"/>
+<meta property="og:title" content="Excel में रीऑर्डर अलर्ट वाला स्टॉक रजिस्टर बनाईं | Nivesh Sahayak"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="description" content="Excel भा Google Sheets में स्टॉक रजिस्टर बनाईं: माल आवे-जाए खातिर SUMIFS, रीऑर्डर लेवल के फॉर्मूला, लाल रीऑर्डर अलर्ट, रुपया में स्टॉक के कीमत।"/>
+<meta property="og:description" content="Excel भा Google Sheets में स्टॉक रजिस्टर बनाईं: माल आवे-जाए खातिर SUMIFS, रीऑर्डर लेवल के फॉर्मूला, लाल रीऑर्डर अलर्ट, रुपया में स्टॉक के कीमत।"/>
+<meta property="og:image" content="https://assets.niveshsahayak.in/assets/posts/bho/59-stock-register-excel-reorder-level-bho-cover.jpg"/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<!-- Chrome, Firefox OS and Opera -->
+<meta content='' name='theme-color'/>
+<!-- Windows Phone -->
+<meta content='' name='msapplication-navbutton-color'/>
+
+<link href='/favicon.ico' rel='icon' type='image/x-icon'/>
+
+
+
+
+
+
+
+
+
+
+
+
+<link href='data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;16&#39; fill=&#39;%230B3B5B&#39;/%3E%3Crect x=&#39;14&#39; y=&#39;38&#39; width=&#39;8&#39; height=&#39;12&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.35&#39;/%3E%3Crect x=&#39;28&#39; y=&#39;31&#39; width=&#39;8&#39; height=&#39;19&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.55&#39;/%3E%3Crect x=&#39;42&#39; y=&#39;24&#39; width=&#39;8&#39; height=&#39;26&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.85&#39;/%3E%3Cpath d=&#39;M12 36L25 25L33 31L49 15M40 15H49V24&#39; fill=&#39;none&#39; stroke=&#39;%23F5A524&#39; stroke-width=&#39;4&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
+<meta content='#0B3B5B' name='theme-color'/>
+
+
+<meta content='Love Rai' name='author'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap' rel='stylesheet'/>
+<script>//<![CDATA[
+  (function(){try{var t=localStorage.getItem('ns-theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  //]]></script>
+<link rel="stylesheet" href="/theme/8d4fea5d31.css"/>
+<style id='template-skin-1' type='text/css'>
+body#layout{background:#f4f6f9}
+body#layout .ns-topbar,body#layout .ns-header,body#layout .ns-hero,body#layout .ns-topics,body#layout .ns-box,body#layout .ns-footer,body#layout .ns-progress,body#layout .ns-skip{display:none}
+body#layout .ns-layout{display:flex;gap:16px;padding:16px}
+body#layout .ns-content{flex:2}
+body#layout .ns-side{flex:1}
+</style>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"Organization","name":"Nivesh Sahayak","url":"https://www.niveshsahayak.in/","description":"Investor education on mutual funds, SIPs and goal-based investing by Love Rai, AMFI Registered Mutual Fund Distributor (ARN-354017).","founder":{"@type":"Person","name":"Love Rai","jobTitle":"AMFI Registered Mutual Fund Distributor, ARN-354017"}}</script>
+<!-- ===== Nivesh Sahayak &#183; Head code (language + website files) &#8212; paste just BEFORE <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Excel में रीऑर्डर अलर्ट वाला स्टॉक रजिस्टर बनाईं", "datePublished": "2026-08-03T09:00:00+05:30", "inLanguage": "bho", "mainEntityOfPage": "https://www.niveshsahayak.in/2026/12/stock-register-excel-reorder-level-bho", "image": "https://assets.niveshsahayak.in/assets/posts/bho/59-stock-register-excel-reorder-level-bho-cover.jpg", "author": {"@type": "Person", "name": "Love Rai"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5935207738848708" crossorigin="anonymous"></script>
+</head> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var d=document.documentElement, l=null;
+  try{ l=localStorage.getItem('ns-lang'); }catch(e){}
+  var own={en:'en-IN',hi:'hi',pa:'pa',bho:'bho'};
+  if(l && own[l]){
+    d.setAttribute('lang', own[l]);
+    d.className+=' ns-l-'+l+(l==='en'?'':' ns-lang-pending');
+  } else if(l && /^tr:/.test(l)){
+    d.className+=' ns-l-tr';
+  }
+  // Fail-safe: never keep content hidden for more than 3 seconds
+  setTimeout(function(){ d.className=d.className.replace(' ns-lang-pending',''); },3000);
+})();
+//]]>
+</script>
+<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap' rel='stylesheet'/>
+<style>
+/*<![CDATA[*/
+/* Hide the server-rendered post list until it is filtered to the chosen language */
+html.ns-lang-pending .ns-grid, html.ns-lang-pending .ns-pager, html.ns-lang-pending #PopularPosts1 .widget-content{visibility:hidden}
+/* Indian-script fonts */
+html.ns-l-hi, html.ns-l-bho{--font:'Inter','Noto Sans Devanagari',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Devanagari','Inter',system-ui,sans-serif}
+html.ns-l-pa{--font:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Gurmukhi','Inter',system-ui,sans-serif}
+[lang=hi],[lang=bho]{font-family:'Inter','Noto Sans Devanagari',system-ui,sans-serif}
+[lang=pa]{font-family:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif}
+html.ns-l-hi body, html.ns-l-pa body, html.ns-l-bho body{line-height:1.7}
+/* Letter-spacing breaks Hindi/Punjabi letter joins */
+html.ns-l-hi *, html.ns-l-pa *, html.ns-l-bho *{letter-spacing:0!important}
+/* Language & pairing labels are for the system only — never show them to readers */
+a[href*="/search/label/lang-"], a[href*="/search/label/pair-"],
+li:has(> a[href*="/search/label/lang-"]), li:has(> a[href*="/search/label/pair-"]){display:none!important}
+/*]]>*/
+</style>
+<script>
+//<![CDATA[
+/* Website files live on GitHub: github.com/raimayank7/niveshsahayak-theme
+   Main address: assets.niveshsahayak.in · backup: jsDelivr. The version number changes every 10 minutes so updates reach visitors quickly. */
+window.NS_ASSETS={base:'https://assets.niveshsahayak.in/assets/',backup:'https://cdn.jsdelivr.net/gh/raimayank7/niveshsahayak-theme@main/assets/',v:Math.floor(Date.now()/6e5)};
+document.write('<link rel="stylesheet" id="ns-css" href="'+NS_ASSETS.base+'ns.css?v='+NS_ASSETS.v+'" onerror="this.onerror=null;this.href=NS_ASSETS.backup+&#39;ns.css&#39;"/>');
+//]]>
+</script>
+<!-- ===== end head code ===== -->
+<noscript></noscript>
+
+
+
+</head>
+<body class='is-post'>
+<a class='ns-skip' href='#ns-main'>Skip to content</a>
+<div class='ns-progress' id='ns-progress'></div>
+<!-- ===== Compliance bar (keep visible: AMFI requires ARN display) ===== -->
+<div class='ns-topbar'>
+<div class='ns-wrap'>
+<span><span class='ns-badge-dot'></span>AMFI Registered Mutual Fund Distributor &#183; <strong>ARN-354017</strong></span>
+<span class='ns-topbar__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span>
+</div>
+</div>
+<!-- ===== Header ===== -->
+<header class='ns-header' id='ns-header'>
+<div class='ns-wrap ns-header__in'>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-h' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-h)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<nav aria-label='Main' class='ns-nav' id='ns-nav'>
+<!-- ===== NAV START &#8212; edit your menu links here ===== -->
+<ul>
+<li><a href='/'>Home</a></li>
+<li>
+<button aria-expanded='false' class='ns-nav__dd' type='button'>Learn <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M6 9l6 6 6-6'></path></svg></button>
+<div class='ns-dd'>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP & Systematic Investing</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving & ELSS</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+<li><a href='/search/label/Investor%20Awareness'>Investor Awareness</a></li>
+</ul>
+</div>
+</li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+</ul>
+<!-- ===== NAV END ===== -->
+</nav>
+<div class='ns-actions'>
+<button aria-controls='ns-search' aria-expanded='false' aria-label='Search' class='ns-icon-btn' id='ns-search-btn' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg></button>
+<button aria-label='Toggle dark mode' class='ns-icon-btn' id='ns-theme' type='button'><svg aria-hidden='true' class='ns-i-moon' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'></path></svg><svg aria-hidden='true' class='ns-i-sun' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4'></circle><path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path></svg></button>
+<a class='ns-btn ns-btn--sm ns-hide-sm' href='/p/contact'>Talk to us</a>
+<button aria-controls='ns-nav' aria-expanded='false' aria-label='Open menu' class='ns-icon-btn ns-burger' id='ns-burger' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M3 6h18M3 12h18M3 18h18'></path></svg></button>
+</div>
+</div>
+<div class='ns-search' hidden='hidden' id='ns-search'>
+<form action='/search' class='ns-wrap ns-search__form' method='get' role='search'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg>
+<input aria-label='Search articles' autocomplete='off' name='q' placeholder='Search articles — e.g. ELSS, SIP, NAV, exit load…' type='search'/>
+<button class='ns-btn' type='submit'>Search</button>
+</form>
+</div>
+</header>
+<div class='ns-wrap ns-layout' id='ns-main'>
+<main class='ns-content'>
+<div class='ns-main section' id='main' name='Main posts'><div class='widget Blog' data-version='2' id='Blog1'>
+<article class='ns-article'>
+<nav aria-label="Breadcrumb" class="ns-crumbs"><a href="/">Home</a><span>/</span><a href="/search/label/Excel%20for%20Money">Excel for Money</a><span>/</span><span aria-current="page" class="ns-crumbs__cur">Excel में रीऑर्डर अलर्ट वाला स्टॉक रजिस्टर बनाईं</span></nav>
+<header class='ns-article__head'>
+<h1 class='ns-article__title'>Excel में रीऑर्डर अलर्ट वाला स्टॉक रजिस्टर बनाईं</h1>
+<div class='ns-byline'>
+<span class='ns-avatar'>LR</span>
+<div class='ns-byline__who'><strong>Love Rai</strong><span>AMFI Registered MFD &#183; ARN-354017</span></div>
+<div class='ns-byline__meta'>
+<time datetime="2026-08-03T09:00:00+05:30">August 03, 2026</time>
+<span class='ns-dot'></span>
+<span class='ns-readtime'>Article</span>
+</div>
+</div>
+</header>
+<details class='ns-toc' hidden='hidden' open='open'><summary>In this article</summary><ol></ol></details>
+<div class='ns-prose post-body entry-content' id='post-body-5504414766680705284'>
+<p>Excel में सीधा-सादा स्टॉक रजिस्टर खातिर बस दू गो शीट चाहीं: एगो जवना में रउआ हर आवे-जाए वाला सामान दर्ज करीं, आ एगो सामान के लिस्ट जवन SUMIFS से ओह एंट्री के जोड़ेला आ क्लोजिंग स्टॉक निकालेला। एगो रीऑर्डर लेवल (औसत रोज के खपत × सप्लायर के लीड टाइम + सेफ्टी स्टॉक) आ एगो कंडीशनल फॉर्मेटिंग नियम जोड़ दीं, त जवन-जवन सामान मँगावे के बा, ऊ अपने-आप लाल हो जाई। ई गाइड पूरा रजिस्टर एक-एक कदम बनावत बा, अइसन फॉर्मूला के साथे जवन Excel आ Google Sheets दूनो में चलेला।</p>
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/bho/59-stock-register-excel-reorder-level-bho-cover.jpg" alt="Excel में रीऑर्डर अलर्ट वाला स्टॉक रजिस्टर बनाईं" width="1200" height="630" style="max-width:100%;height:auto" loading="lazy"></div>
+
+
+<h2>स्टॉक रजिस्टर काहे ज़रूरी बा</h2>
+<p>तेजी से बिके वाला सामान खतम हो गइल त बिक्री छूट जाला आ कबो-कबो ग्राहक भी। धीरे बिके वाला सामान बहुत जादे रखला से ऊ नकद फँस जाला जवना से सप्लायर भा किराया के भुगतान हो सकत रहे। स्टॉक रजिस्टर दूनो समस्या पहिलहीं देखा देला। ई ओह मूल बही में से भी एगो बा जवन हर दुकान के रखे के चाहीं; बाकी के बारे में <a href="/2026/12/bookkeeping-basics-small-shop-bho">छोटका दुकान खातिर हिसाब-किताब</a> देखीं।</p>
+
+<h2>पहिला कदम: Moves शीट (हर एंट्री इहें जाई)</h2>
+<p><strong>Moves</strong> नाम से एगो शीट बनाईं आ पंक्ति 1 में ई हेडिंग लिखीं:</p>
+<table>
+<thead><tr><th>कॉलम</th><th>हेडिंग</th><th>का भरीं</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>Date</td><td>माल आवे भा बिके के तारीख</td></tr>
+<tr><td>B</td><td>Code</td><td>सामान के कोड, लिस्ट से चुनल</td></tr>
+<tr><td>C</td><td>Type</td><td>In भा Out</td></tr>
+<tr><td>D</td><td>Qty</td><td>मात्रा, हमेशा पॉजिटिव नंबर</td></tr>
+<tr><td>E</td><td>Reference</td><td>बिल नंबर, चालान नंबर भा कवनो नोट</td></tr>
+</tbody>
+</table>
+<p>खरीद आ बिक्री के वापसी "In" ह; बिक्री, खरीद के वापसी, टूट-फूट आ गिनती में मिलल कमी "Out" ह। Qty में कबो माइनस के निशान मत लिखीं; दिशा Type कॉलम तय करेला।</p>
+
+<h3>गलत एंट्री के पहिलहीं रोकीं</h3>
+<p>जादेतर स्टॉक रजिस्टर फॉर्मूला से ना, टाइपिंग के गलती से गड़बड़ाला। Data &gt; Data validation इस्तेमाल करीं (Google Sheets में: Data &gt; Data validation, फेर "Add rule"):</p>
+<ul>
+<li><strong>कॉलम A:</strong> खाली सही तारीख के इजाजत दीं, ताकि "31/11" भा टेक्स्ट ना घुस पावे।</li>
+<li><strong>कॉलम B:</strong> रेंज <code>=Items!$A$2:$A$500</code> से एगो लिस्ट, ताकि खाली पहिले से बनल कोड चुनल जा सके। ना त कवनो कोड में एगो फालतू स्पेस टाइप हो गइल, त हर फॉर्मूला ओकरा के छोड़ दी।</li>
+<li><strong>कॉलम C:</strong> दू गो वैल्यू <code>In,Out</code> वाला लिस्ट।</li>
+<li><strong>कॉलम D:</strong> 0 से बड़ पूरा नंबर (भा दशमलव, अगर रउआ वजन भा लंबाई से बेचेनी)।</li>
+</ul>
+
+<h2>दूसरा कदम: Items शीट (असली रजिस्टर)</h2>
+<p><strong>Items</strong> नाम से एगो शीट बनाईं। कोड, नाम, यूनिट, ओपनिंग स्टॉक, लीड टाइम, सेफ्टी स्टॉक आ लागत टाइप करीं; बाकी सब फॉर्मूला बा। पंक्ति 2 के फॉर्मूला:</p>
+<table>
+<thead><tr><th>कॉलम</th><th>हेडिंग</th><th>पंक्ति 2 में फॉर्मूला</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>कोड</td><td>(टाइप करीं, जइसे P101)</td></tr>
+<tr><td>B</td><td>सामान</td><td>(टाइप करीं)</td></tr>
+<tr><td>C</td><td>यूनिट</td><td>(टाइप करीं: pcs, bag, kg)</td></tr>
+<tr><td>D</td><td>ओपनिंग स्टॉक</td><td>(टाइप करीं, पिछला असली गिनती से)</td></tr>
+<tr><td>E</td><td>कुल आइल (In)</td><td><code>=SUMIFS(Moves!$D$2:$D$5000,Moves!$B$2:$B$5000,$A2,Moves!$C$2:$C$5000,"In")</code></td></tr>
+<tr><td>F</td><td>कुल गइल (Out)</td><td><code>=SUMIFS(Moves!$D$2:$D$5000,Moves!$B$2:$B$5000,$A2,Moves!$C$2:$C$5000,"Out")</code></td></tr>
+<tr><td>G</td><td>क्लोजिंग स्टॉक</td><td><code>=N(D2)+E2-F2</code></td></tr>
+<tr><td>H</td><td>औसत रोज के खपत (पिछला 30 दिन)</td><td><code>=SUMIFS(Moves!$D$2:$D$5000,Moves!$B$2:$B$5000,$A2,Moves!$C$2:$C$5000,"Out",Moves!$A$2:$A$5000,"&gt;"&amp;(TODAY()-30))/30</code></td></tr>
+<tr><td>I</td><td>लीड टाइम (दिन)</td><td>(टाइप करीं: सप्लायर के डिलीवरी में केतना दिन लागेला)</td></tr>
+<tr><td>J</td><td>सेफ्टी स्टॉक</td><td>(टाइप करीं: देरी भा अचानक भीड़ खातिर अतिरिक्त माल)</td></tr>
+<tr><td>K</td><td>रीऑर्डर लेवल</td><td><code>=ROUNDUP(ROUND(H2*N(I2)+N(J2),6),0)</code></td></tr>
+<tr><td>L</td><td>स्टेटस</td><td><code>=IF($A2="","",IF(G2&lt;0,"Check entries",IF(G2&lt;=K2,"Reorder","OK")))</code></td></tr>
+<tr><td>M</td><td>प्रति यूनिट लागत (₹)</td><td>(टाइप करीं)</td></tr>
+<tr><td>N</td><td>स्टॉक के कीमत (₹)</td><td><code>=G2*N(M2)</code></td></tr>
+<tr><td>O</td><td>केतना दिन के स्टॉक बचल</td><td><code>=IF(H2&gt;0,G2/H2,"")</code></td></tr>
+</tbody>
+</table>
+<p>जेतना सामान बा, ओतना पंक्ति ले पंक्ति 2 के नीचे कॉपी करीं। कुछ बात:</p>
+<ul>
+<li>रेंज पूरा कॉलम के जगह पंक्ति 5000 पर रुकेला, जवना से फाइल तेज चलेला। जब Moves 5000 पंक्ति के लगे पहुँचे, त रेंज बढ़ा दीं भा नया साल के फाइल शुरू करीं।</li>
+<li>N() खाली सेल के शून्य मानेला, एहसे बिना लीड टाइम भा लागत वाला नया सामान पर एरर ना आवे।</li>
+<li>ROUNDUP के भीतर वाला ROUND दशमलव के छोटहन बचल अंक हटा देला, ताकि 17.000000001 बढ़ के 18 ना हो जाव।</li>
+<li>स्टेटस में "Check entries" के मतलब बा कि जेतना आइल ओकरा से जादे गइल, जवन लगभग हमेशा छूटल खरीद एंट्री भा गलत कोड से होला।</li>
+</ul>
+
+<h2>रीऑर्डर लेवल, समझ लीं</h2>
+<p>रीऑर्डर लेवल ऊ स्टॉक ह जवना पर रउआ ऑर्डर दे देवे के चाहीं, ताकि माल खतम होखे से पहिले नया माल आ जाव:</p>
+<p><strong>रीऑर्डर लेवल = औसत रोज के खपत × दिन में लीड टाइम + सेफ्टी स्टॉक</strong></p>
+<p>अगर रउआ रोज 5 गो पाइप बेचेनी आ सप्लायर 7 दिन लेला, त इंतजार में रउआ 35 पाइप बेच देब। देरी खातिर 15 के सेफ्टी स्टॉक जोड़ीं, त जब स्टॉक 50 पर आ जाव तब ऑर्डर दे देवे के चाहीं। बिना बिक्री के इतिहास वाला नया सामान खातिर औसत खपत शून्य होला, एहसे जब ले बिक्री ना बढ़े, रीऑर्डर लेवल सेफ्टी स्टॉक के बराबर रहेला।</p>
+
+<h2>उदाहरण: एगो हार्डवेयर दुकान</h2>
+<p>नीचे के मात्रा, लीड टाइम आ लागत खाली समझावे खातिर मानल बा।</p>
+<table>
+<thead><tr><th>सामान</th><th>ओपनिंग</th><th>आइल</th><th>गइल</th><th>क्लोजिंग</th><th>पिछला 30 दिन में गइल</th><th>औसत रोज के खपत</th><th>लीड टाइम</th><th>सेफ्टी</th><th>रीऑर्डर लेवल</th><th>स्टेटस</th></tr></thead>
+<tbody>
+<tr><td>PVC पाइप 1 इंच (pcs)</td><td>120</td><td>200</td><td>236</td><td>84</td><td>150</td><td>5.0</td><td>7</td><td>15</td><td>50</td><td>OK</td></tr>
+<tr><td>वॉल पुट्टी 20 kg (bag)</td><td>40</td><td>60</td><td>85</td><td>15</td><td>66</td><td>2.2</td><td>5</td><td>6</td><td>17</td><td>Reorder</td></tr>
+<tr><td>पेंट ब्रश 2 इंच (pcs)</td><td>60</td><td>0</td><td>22</td><td>38</td><td>18</td><td>0.6</td><td>10</td><td>5</td><td>11</td><td>OK</td></tr>
+</tbody>
+</table>
+<p>वॉल पुट्टी के 15 बोरा बा आ रीऑर्डर लेवल 17 (2.2 × 5 + 6) बा, एहसे एकरा के आजे मँगावे के बा; रोज 2.2 बोरा के हिसाब से 15 बोरा लगभग 6.8 दिन चली। पाइप के लगभग 16.8 दिन के स्टॉक बा, ब्रश के लगभग 63 दिन के।</p>
+<p>प्रति पाइप ₹180, प्रति बोरा ₹650 आ प्रति ब्रश ₹45 के लागत पर स्टॉक के कीमत ₹15,120 + ₹9,750 + ₹1,710 = <strong>₹26,580</strong> बा। ई कुल कबो भी देखे खातिर Q1 में "Total stock value" आ Q2 में <code>=SUM(N2:N500)</code> टाइप करीं (सामान वाला पंक्ति से बाहर, ताकि कुल अपना के ना जोड़े)।</p>
+
+<h2>तीसरा कदम: रीऑर्डर वाला सामान के लाल करीं</h2>
+<ol>
+<li>Items शीट पर A2:O500 चुनीं।</li>
+<li>Excel: Home &gt; Conditional Formatting &gt; New Rule &gt; "Use a formula to determine which cells to format"। Google Sheets: Format &gt; Conditional formatting &gt; "Custom formula is"।</li>
+<li><code>=AND($A2&lt;&gt;"",$G2&lt;=$K2)</code> डालीं आ हल्का लाल रंग (fill) चुनीं।</li>
+</ol>
+<p>G आ K से पहिले के डॉलर निशान से पूरा पंक्ति के रंग बदलेला, खाली एगो सेल के ना। एगो दूसरा नियम, <code>=COUNTIF($A$2:$A$500,$A2)&gt;1</code>, नारंगी रंग के साथे जोड़ीं, ताकि सामान के लिस्ट में दू बेर डालल कोड पकड़ा जाव, जवना से ड्रॉपडाउन आ जोड़ पर भरोसा ना रह जाई।</p>
+
+<h2>रजिस्टर के ईमानदार रखीं</h2>
+<ul>
+<li><strong>रोज एंट्री करीं।</strong> हफ्ता में एक बेर अपडेट होखे वाला रजिस्टर अंदाजा ह, रिकॉर्ड ना।</li>
+<li><strong>हर महीना असली गिनती करीं,</strong> भा हर हफ्ता बारी-बारी से कुछ सामान गिनीं। कवनो फरक के नोट के साथे "Out" (कमी) भा "In" (अधिक) के रूप में डालीं।</li>
+<li><strong>धीरे बिके वाला सामान के देखत रहीं।</strong> जवना सामान के कई महीना के स्टॉक बचल बा, ऊ नकद फँसा देला; देखीं <a href="/2026/12/cash-flow-for-small-business-bho">स्टॉक के दिन आ कैश फ्लो</a>।</li>
+<li><strong>सही लागत से दाम तय करीं।</strong> दाम तय करत घरी लैंडेड कॉस्ट इस्तेमाल करीं; देखीं <a href="/2026/12/markup-vs-margin-pricing-bho">मार्कअप बनाम मार्जिन</a>।</li>
+</ul>
+<p>अगर स्प्रेडशीट छोट पड़े लागे, त अइसन बिलिंग ऐप जवन हर बिल के साथे स्टॉक अपडेट करेला, दोहरा एंट्री से बचा देला; हमनी के मुफ्त <a href="https://app.niveshsahayak.in/" target="_blank" rel="noopener">NSBiz</a> ऐप एगो विकल्प बा।</p>
+
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/bho/59-stock-register-excel-reorder-level-bho-takeaways.jpg" alt="मुख्य बात: Excel में रीऑर्डर अलर्ट वाला स्टॉक रजिस्टर बनाईं" width="1080" height="1063" style="max-width:100%;height:auto" loading="lazy"></div>
+<h2>मुख्य बात</h2>
+<ul>
+<li>हर आवक आ जावक एगो Moves शीट में दर्ज करीं; SUMIFS के सामान के हिसाब से जोड़े दीं।</li>
+<li>क्लोजिंग स्टॉक = ओपनिंग + आइल - गइल।</li>
+<li>रीऑर्डर लेवल = रोज के खपत × लीड टाइम + सेफ्टी स्टॉक; उदाहरण में 2.2 × 5 + 6 = 17 बोरा।</li>
+<li>कोड, टाइप, तारीख आ मात्रा पर डेटा वैलिडेशन से जादेतर गलती रुक जाला।</li>
+<li>एगो कंडीशनल फॉर्मेटिंग नियम हर रीऑर्डर वाला सामान के अपने-आप लाल कर देला।</li>
+</ul>
+
+<h2>अक्सर पूछल जाए वाला सवाल</h2>
+<h3>जवन सामान हम पक्का बेचले बानी, ओकरा खातिर SUMIFS शून्य काहे देखावत बा?</h3>
+<p>आमतौर पर Moves में कोड Items शीट से तनी अलग होला, जइसे एगो फालतू स्पेस भा शून्य के जगह अंग्रेजी के O अक्षर टाइप हो गइल। पहिला कदम वाला ड्रॉपडाउन लिस्ट एकरा के रोकेला। ईहो जाँच लीं कि Type में ठीक-ठीक In भा Out लिखल बा।</p>
+<h3>का हम एकरा के Google Sheets में इस्तेमाल कर सकीले?</h3>
+<p>हँ। SUMIFS, TODAY, ROUNDUP, N, COUNTIF आ कस्टम-फॉर्मूला वाला कंडीशनल फॉर्मेटिंग सब एके तरह काम करेला।</p>
+<h3>सेफ्टी स्टॉक कइसे चुनीं?</h3>
+<p>शुरुआत कुछ दिन के औसत खपत से करीं, आ ओह सामान खातिर जादे रखीं जेकर सप्लायर भरोसेमंद नइखे भा जेकर माँग मौसम में अचानक बढ़ जाला, फेर कुछ महीना के अनुभव के बाद ठीक कर लीं।</p>
+
+<p class="ns-lang-links"><strong>ई लेख पढ़ीं:</strong> <a href="/2026/12/stock-register-excel-reorder-level">English</a> · <a href="/2026/12/stock-register-excel-reorder-level-hi">हिन्दी</a> · भोजपुरी · <a href="/2026/12/stock-register-excel-reorder-level-pa">ਪੰਜਾਬੀ</a></p>
+</div>
+<div class='ns-disclaimer' role='note'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'></circle><path d='M12 16v-4M12 8h.01'></path></svg>
+<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong> This article is for investor education only and is not investment advice or a recommendation of any scheme. Examples and figures are illustrative. Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017) and receives commission from AMCs on investments made through us. <a href='/p/disclaimer'>Full disclaimer</a>.</p>
+</div>
+<div class="ns-tags"><span>Filed under</span><a class="ns-chip" href="/search/label/Excel%20for%20Money">Excel for Money</a><a class="ns-chip" href="/search/label/Small%20Business">Small Business</a></div>
+<div class='ns-share'>
+<span class='ns-share__label'>Share</span>
+<button data-share='whatsapp' type='button'>WhatsApp</button>
+<button data-share='linkedin' type='button'>LinkedIn</button>
+<button data-share='x' type='button'>X</button>
+<button data-share='facebook' type='button'>Facebook</button>
+<button data-share='telegram' type='button'>Telegram</button>
+<button data-share='copy' type='button'>Copy link</button>
+<button data-share='native' type='button'>More&#8230;</button>
+</div>
+<nav aria-label="Pagination" class="ns-pager"><a class="ns-btn ns-btn--ghost" href="/2027/04/cumulative-vs-non-cumulative-fd-bho">&#8592; Newer article</a><a class="ns-btn ns-pager__older" href="/2026/12/liquid-funds-vs-savings-account-bho">Older article &#8594;</a></nav>
+</article>
+</div></div>
+</main>
+<aside aria-label='Sidebar' class='ns-side'>
+<div class='ns-box ns-aboutbox'>
+<div class='ns-aboutbox__top'>
+<span class='ns-avatar ns-avatar--lg'>LR</span>
+<div><strong>Love Rai</strong><span>AMFI Registered Mutual Fund Distributor</span></div>
+</div>
+<p>I write simple, jargon-free guides to help families understand mutual funds, SIPs and goal-based investing &#8212; so every decision is an informed one.</p>
+<span class='ns-arn'>ARN <b>354017</b></span>
+<a class='ns-btn ns-btn--block' href='/p/about'>More about me</a>
+</div>
+<div class='ns-box'>
+<h3 class='ns-box__title'>Quick calculator</h3>
+<div class='ns-calc' data-mode='sip'></div>
+</div>
+<div class='sidebar section' id='sidebar' name='Sidebar gadgets'><div class='widget Label' data-version='2' id='Label1'>
+<h3 class='title'>
+Labels
+</h3>
+<div class='widget-content list-label-widget-content'>
+<ul><li><a class="label-name" href="/search/label/Become%20an%20MFD">Become an MFD</a></li><li><a class="label-name" href="/search/label/Debt%20Funds">Debt Funds</a></li><li><a class="label-name" href="/search/label/Excel%20for%20Money">Excel for Money</a></li><li><a class="label-name" href="/search/label/Fixed%20Income">Fixed Income</a></li><li><a class="label-name" href="/search/label/GST">GST</a></li><li><a class="label-name" href="/search/label/Goal%20Planning">Goal Planning</a></li><li><a class="label-name" href="/search/label/Insurance">Insurance</a></li><li><a class="label-name" href="/search/label/Investor%20Awareness">Investor Awareness</a></li><li><a class="label-name" href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a></li><li><a class="label-name" href="/search/label/SIP">SIP</a></li><li><a class="label-name" href="/search/label/Small%20Business">Small Business</a></li><li><a class="label-name" href="/search/label/Tax%20Saving">Tax Saving</a></li><li><a class="label-name" href="/search/label/Wealthy">Wealthy</a></li><li><a class="label-name" href="/search/label/ZFunds">ZFunds</a></li></ul>
+</div>
+</div><div class='widget PopularPosts' data-version='2' id='PopularPosts1'>
+<h3 class='title'>
+Popular Posts
+</h3>
+<div class='widget-content'>
+<div role='feed'>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-beginners-guide-to'>What is a SIP? A beginner&#8217;s guide to systematic investing</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-beginners-guide-to'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-hindi'>SIP क&#2381;य&#2366; ह&#2376;? व&#2381;यवस&#2381;थ&#2367;त न&#2367;व&#2375;श क&#2368; श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-hindi'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/11/how-does-wealthys-returns-calculator-hi'>Wealthy र&#2367;टर&#2381;न क&#2376;लक&#2369;ल&#2375;टर: &#8377;500 म&#2306;थल&#2368; SIP क&#2368; 10 स&#2366;ल क&#2368; बढ&#2364;त समझ&#2375;&#2306;</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/11/how-does-wealthys-returns-calculator-hi'>
+<img alt='Image' sizes='72px' src='/img/c96422c7f9a83328.png' srcset='/img/a9eb79cf10dc9706.png 72w, /img/0a74a7c1b57d629e.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-bhojpuri'>SIP क&#2366; ह? न&#2367;यम&#2367;त न&#2367;व&#2375;श ख&#2366;त&#2367;र श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-bhojpuri'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div></div>
+</aside>
+</div>
+<!-- ===== Footer ===== -->
+<footer class='ns-footer'>
+<div class='ns-wrap'>
+<div class='ns-footer__grid'>
+<div>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-f' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-f)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<p>An investor-education initiative by Love Rai. Simple explanations of mutual funds, SIPs and goal-based investing for Indian families.</p>
+<span class='ns-arn'>AMFI Registered MFD &#183; ARN <b>354017</b></span>
+</div>
+<div>
+<h4>Learn</h4>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+</ul>
+</div>
+<div>
+<h4>Nivesh Sahayak</h4>
+<ul>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/terms-of-use'>Terms of Use</a></li>
+<li><a href='/p/editorial-policy'>Editorial Policy</a></li>
+<li><a href='/p/disclaimer'>Disclaimer & Disclosures</a></li>
+<li><a href='/p/privacy-policy'>Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4>Investor resources</h4>
+<ul>
+<li><a href='https://www.amfiindia.com/' rel='noopener' target='_blank'>AMFI India &#8212; verify ARN</a></li>
+<li><a href='https://www.mutualfundssahihai.com/' rel='noopener' target='_blank'>Mutual Funds Sahi Hai</a></li>
+<li><a href='https://investor.sebi.gov.in/' rel='noopener' target='_blank'>SEBI Investor Website</a></li>
+<li><a href='https://scores.sebi.gov.in/' rel='noopener' target='_blank'>SEBI SCORES (grievances)</a></li>
+<li><a href='https://smartodr.in/' rel='noopener' target='_blank'>SMART ODR Portal</a></li>
+</ul>
+</div>
+</div>
+<div class='ns-legal'>
+<p class='ns-legal__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+<p><strong>Disclosure:</strong> Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017). Nivesh Sahayak is an investor-education initiative. We are not a SEBI Registered Investment Adviser and do not provide investment advice. Content on this website is for general information and education only and must not be read as a recommendation to buy, sell or hold any scheme. Any examples, figures or returns shown are illustrative; past performance may or may not be sustained in future. As a distributor, we receive commission from Asset Management Companies (AMCs) on investments made through us. Investors should consider their own risk profile and read the Scheme Information Document before investing. <a href='/p/disclaimer'>Read the full disclaimer</a>.</p>
+<div class='ns-legal__bottom'>
+<span>&#169; <span class='ns-year'>2026</span> Nivesh Sahayak &#183; Love Rai, ARN-354017. All rights reserved.</span>
+<span><a href='/p/disclaimer'>Disclaimer</a> &#183; <a href='/p/privacy-policy'>Privacy</a> &#183; <a href='/p/contact'>Grievances</a></span>
+</div>
+</div>
+</div>
+</footer>
+<script>//<![CDATA[
+/* =========================================================
+   EDIT YOUR CONTACT DETAILS HERE
+   whatsapp : country code + number, digits only. e.g. '919876543210'
+   email    : e.g. 'hello@niveshsahayak.in'
+   Leave a value empty ('') to hide that button/link.
+   ========================================================= */
+window.NS_CONFIG = {
+  whatsapp: '919465955460',
+  email: 'loveraimfd@gmail.com',
+  photo: '/img/da332f2593742cab.jpg',
+social: {
+    instagram: 'https://www.instagram.com/loveraimfd',
+    facebook: 'https://www.facebook.com/loveraimfd',
+    x: 'https://www.x.com/loveraimfd',
+    linkedin: 'https://www.linkedin.com/in/loveraimfd',
+  }
+};
+//]]></script>
+<script src="/theme/fc5d7eec72.js"></script>
+<script>//<![CDATA[
+(function(){var u=(window.NS_CONFIG||{}).photo;if(!u)return;document.querySelectorAll('.ns-avatar').forEach(function(el){var i=document.createElement('img');i.src=u;i.alt='Love Rai';i.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%;display:block';i.onerror=function(){el.textContent='LR';};el.textContent='';el.style.overflow='hidden';el.appendChild(i);});})();
+//]]></script>
+<link rel="stylesheet" href="/theme/c95e25c4f9.css"/>
+<script src="/theme/2c51e44e29.js"></script>
+<!-- ===== Nivesh Sahayak &#183; Body code (loads ns.js from GitHub) &#8212; paste just BEFORE </body> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var A=window.NS_ASSETS; if(!A) return;
+  function load(src,fail){ var s=document.createElement('script'); s.src=src; s.async=false; if(fail) s.onerror=fail; document.body.appendChild(s); }
+  load(A.base+'ns.js?v='+A.v, function(){ load(A.backup+'ns.js'); });
+})();
+//]]>
+</script>
+<!-- ===== end body code ===== -->
+
+
+
+</body>
+</html>

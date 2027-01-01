@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html dir='ltr' lang="hi" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<!-- ==================================================================== Nivesh Sahayak &#8212; Custom Blogger Theme v1.0 For: Love Rai &#183; AMFI Registered Mutual Fund Distributor &#183; ARN-354017 Site: https://www.niveshsahayak.in Fonts: Plus Jakarta Sans, Inter, JetBrains Mono (Google Fonts) ==================================================================== -->
+<head>
+<script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.slice(0,-5)+location.search+location.hash)</script>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<title>Excel में पिवट टेबल से हर महीने का ख़र्च ट्रैक करें | Nivesh Sahayak</title>
+<link rel="canonical" href="https://www.niveshsahayak.in/2027/04/spending-pivot-table-excel-hi"/>
+<meta property="og:url" content="https://www.niveshsahayak.in/2027/04/spending-pivot-table-excel-hi"/>
+<meta property="og:title" content="Excel में पिवट टेबल से हर महीने का ख़र्च ट्रैक करें | Nivesh Sahayak"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="description" content="Excel में पिवट टेबल से मासिक ख़र्च की रिपोर्ट बनाएँ: ख़र्च की साफ़ टेबल, महीने का कॉलम, कैटेगरी के हिसाब से जोड़, प्रतिशत और बजट से मिलान।"/>
+<meta property="og:description" content="Excel में पिवट टेबल से मासिक ख़र्च की रिपोर्ट बनाएँ: ख़र्च की साफ़ टेबल, महीने का कॉलम, कैटेगरी के हिसाब से जोड़, प्रतिशत और बजट से मिलान।"/>
+<meta property="og:image" content="https://assets.niveshsahayak.in/assets/posts/hi/453-spending-pivot-table-excel-hi-cover.jpg"/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<!-- Chrome, Firefox OS and Opera -->
+<meta content='' name='theme-color'/>
+<!-- Windows Phone -->
+<meta content='' name='msapplication-navbutton-color'/>
+
+<link href='/favicon.ico' rel='icon' type='image/x-icon'/>
+
+
+
+
+
+
+
+
+
+
+
+
+<link href='data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;16&#39; fill=&#39;%230B3B5B&#39;/%3E%3Crect x=&#39;14&#39; y=&#39;38&#39; width=&#39;8&#39; height=&#39;12&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.35&#39;/%3E%3Crect x=&#39;28&#39; y=&#39;31&#39; width=&#39;8&#39; height=&#39;19&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.55&#39;/%3E%3Crect x=&#39;42&#39; y=&#39;24&#39; width=&#39;8&#39; height=&#39;26&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.85&#39;/%3E%3Cpath d=&#39;M12 36L25 25L33 31L49 15M40 15H49V24&#39; fill=&#39;none&#39; stroke=&#39;%23F5A524&#39; stroke-width=&#39;4&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
+<meta content='#0B3B5B' name='theme-color'/>
+
+
+<meta content='Love Rai' name='author'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap' rel='stylesheet'/>
+<script>//<![CDATA[
+  (function(){try{var t=localStorage.getItem('ns-theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  //]]></script>
+<link rel="stylesheet" href="/theme/8d4fea5d31.css"/>
+<style id='template-skin-1' type='text/css'>
+body#layout{background:#f4f6f9}
+body#layout .ns-topbar,body#layout .ns-header,body#layout .ns-hero,body#layout .ns-topics,body#layout .ns-box,body#layout .ns-footer,body#layout .ns-progress,body#layout .ns-skip{display:none}
+body#layout .ns-layout{display:flex;gap:16px;padding:16px}
+body#layout .ns-content{flex:2}
+body#layout .ns-side{flex:1}
+</style>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"Organization","name":"Nivesh Sahayak","url":"https://www.niveshsahayak.in/","description":"Investor education on mutual funds, SIPs and goal-based investing by Love Rai, AMFI Registered Mutual Fund Distributor (ARN-354017).","founder":{"@type":"Person","name":"Love Rai","jobTitle":"AMFI Registered Mutual Fund Distributor, ARN-354017"}}</script>
+<!-- ===== Nivesh Sahayak &#183; Head code (language + website files) &#8212; paste just BEFORE <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Excel में पिवट टेबल से हर महीने का ख़र्च ट्रैक करें", "datePublished": "2026-11-15T09:00:00+05:30", "inLanguage": "hi", "mainEntityOfPage": "https://www.niveshsahayak.in/2027/04/spending-pivot-table-excel-hi", "image": "https://assets.niveshsahayak.in/assets/posts/hi/453-spending-pivot-table-excel-hi-cover.jpg", "author": {"@type": "Person", "name": "Love Rai"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5935207738848708" crossorigin="anonymous"></script>
+</head> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var d=document.documentElement, l=null;
+  try{ l=localStorage.getItem('ns-lang'); }catch(e){}
+  var own={en:'en-IN',hi:'hi',pa:'pa',bho:'bho'};
+  if(l && own[l]){
+    d.setAttribute('lang', own[l]);
+    d.className+=' ns-l-'+l+(l==='en'?'':' ns-lang-pending');
+  } else if(l && /^tr:/.test(l)){
+    d.className+=' ns-l-tr';
+  }
+  // Fail-safe: never keep content hidden for more than 3 seconds
+  setTimeout(function(){ d.className=d.className.replace(' ns-lang-pending',''); },3000);
+})();
+//]]>
+</script>
+<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap' rel='stylesheet'/>
+<style>
+/*<![CDATA[*/
+/* Hide the server-rendered post list until it is filtered to the chosen language */
+html.ns-lang-pending .ns-grid, html.ns-lang-pending .ns-pager, html.ns-lang-pending #PopularPosts1 .widget-content{visibility:hidden}
+/* Indian-script fonts */
+html.ns-l-hi, html.ns-l-bho{--font:'Inter','Noto Sans Devanagari',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Devanagari','Inter',system-ui,sans-serif}
+html.ns-l-pa{--font:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Gurmukhi','Inter',system-ui,sans-serif}
+[lang=hi],[lang=bho]{font-family:'Inter','Noto Sans Devanagari',system-ui,sans-serif}
+[lang=pa]{font-family:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif}
+html.ns-l-hi body, html.ns-l-pa body, html.ns-l-bho body{line-height:1.7}
+/* Letter-spacing breaks Hindi/Punjabi letter joins */
+html.ns-l-hi *, html.ns-l-pa *, html.ns-l-bho *{letter-spacing:0!important}
+/* Language & pairing labels are for the system only — never show them to readers */
+a[href*="/search/label/lang-"], a[href*="/search/label/pair-"],
+li:has(> a[href*="/search/label/lang-"]), li:has(> a[href*="/search/label/pair-"]){display:none!important}
+/*]]>*/
+</style>
+<script>
+//<![CDATA[
+/* Website files live on GitHub: github.com/raimayank7/niveshsahayak-theme
+   Main address: assets.niveshsahayak.in · backup: jsDelivr. The version number changes every 10 minutes so updates reach visitors quickly. */
+window.NS_ASSETS={base:'https://assets.niveshsahayak.in/assets/',backup:'https://cdn.jsdelivr.net/gh/raimayank7/niveshsahayak-theme@main/assets/',v:Math.floor(Date.now()/6e5)};
+document.write('<link rel="stylesheet" id="ns-css" href="'+NS_ASSETS.base+'ns.css?v='+NS_ASSETS.v+'" onerror="this.onerror=null;this.href=NS_ASSETS.backup+&#39;ns.css&#39;"/>');
+//]]>
+</script>
+<!-- ===== end head code ===== -->
+<noscript></noscript>
+
+
+
+</head>
+<body class='is-post'>
+<a class='ns-skip' href='#ns-main'>Skip to content</a>
+<div class='ns-progress' id='ns-progress'></div>
+<!-- ===== Compliance bar (keep visible: AMFI requires ARN display) ===== -->
+<div class='ns-topbar'>
+<div class='ns-wrap'>
+<span><span class='ns-badge-dot'></span>AMFI Registered Mutual Fund Distributor &#183; <strong>ARN-354017</strong></span>
+<span class='ns-topbar__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span>
+</div>
+</div>
+<!-- ===== Header ===== -->
+<header class='ns-header' id='ns-header'>
+<div class='ns-wrap ns-header__in'>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-h' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-h)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<nav aria-label='Main' class='ns-nav' id='ns-nav'>
+<!-- ===== NAV START &#8212; edit your menu links here ===== -->
+<ul>
+<li><a href='/'>Home</a></li>
+<li>
+<button aria-expanded='false' class='ns-nav__dd' type='button'>Learn <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M6 9l6 6 6-6'></path></svg></button>
+<div class='ns-dd'>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP & Systematic Investing</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving & ELSS</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+<li><a href='/search/label/Investor%20Awareness'>Investor Awareness</a></li>
+</ul>
+</div>
+</li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+</ul>
+<!-- ===== NAV END ===== -->
+</nav>
+<div class='ns-actions'>
+<button aria-controls='ns-search' aria-expanded='false' aria-label='Search' class='ns-icon-btn' id='ns-search-btn' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg></button>
+<button aria-label='Toggle dark mode' class='ns-icon-btn' id='ns-theme' type='button'><svg aria-hidden='true' class='ns-i-moon' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'></path></svg><svg aria-hidden='true' class='ns-i-sun' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4'></circle><path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path></svg></button>
+<a class='ns-btn ns-btn--sm ns-hide-sm' href='/p/contact'>Talk to us</a>
+<button aria-controls='ns-nav' aria-expanded='false' aria-label='Open menu' class='ns-icon-btn ns-burger' id='ns-burger' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M3 6h18M3 12h18M3 18h18'></path></svg></button>
+</div>
+</div>
+<div class='ns-search' hidden='hidden' id='ns-search'>
+<form action='/search' class='ns-wrap ns-search__form' method='get' role='search'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg>
+<input aria-label='Search articles' autocomplete='off' name='q' placeholder='Search articles — e.g. ELSS, SIP, NAV, exit load…' type='search'/>
+<button class='ns-btn' type='submit'>Search</button>
+</form>
+</div>
+</header>
+<div class='ns-wrap ns-layout' id='ns-main'>
+<main class='ns-content'>
+<div class='ns-main section' id='main' name='Main posts'><div class='widget Blog' data-version='2' id='Blog1'>
+<article class='ns-article'>
+<nav aria-label="Breadcrumb" class="ns-crumbs"><a href="/">Home</a><span>/</span><a href="/search/label/Excel%20for%20Money">Excel for Money</a><span>/</span><span aria-current="page" class="ns-crumbs__cur">Excel में पिवट टेबल से हर महीने का ख़र्च ट्रैक करें</span></nav>
+<header class='ns-article__head'>
+<h1 class='ns-article__title'>Excel में पिवट टेबल से हर महीने का ख़र्च ट्रैक करें</h1>
+<div class='ns-byline'>
+<span class='ns-avatar'>LR</span>
+<div class='ns-byline__who'><strong>Love Rai</strong><span>AMFI Registered MFD &#183; ARN-354017</span></div>
+<div class='ns-byline__meta'>
+<time datetime="2026-11-15T09:00:00+05:30">November 15, 2026</time>
+<span class='ns-dot'></span>
+<span class='ns-readtime'>Article</span>
+</div>
+</div>
+</header>
+<details class='ns-toc' hidden='hidden' open='open'><summary>In this article</summary><ol></ol></details>
+<div class='ns-prose post-body entry-content' id='post-body-5504414766680705284'>
+<p>पिवट टेबल ख़र्चों की एक सीधी-सादी सूची को कुछ ही क्लिक में महीने और कैटेगरी के हिसाब से बनी रिपोर्ट में बदल देती है, और इसमें कोई फ़ॉर्मूला कॉपी नहीं करना पड़ता। आप ख़र्च हुए हर रुपये की एक टेबल रखते हैं, उसमें महीने का एक कॉलम जोड़ते हैं, और पिवट टेबल उसे कैटेगरी और महीने के हिसाब से जोड़ देती है। नई एंट्री जोड़ने पर एक बार रिफ़्रेश करने से पूरी रिपोर्ट अपडेट हो जाती है।</p>
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/hi/453-spending-pivot-table-excel-hi-cover.jpg" alt="Excel में पिवट टेबल से हर महीने का ख़र्च ट्रैक करें" width="1200" height="630" style="max-width:100%;height:auto" loading="lazy"></div>
+
+
+<h2>ख़र्च के लिए पिवट टेबल ही क्यों</h2>
+<p>50-30-20 नियम वाली फ़ैमिली बजट शीट में मासिक सारांश <code>SUMIFS</code> से बनता है। जब आपकी कैटेगरी तय हों, तब यह अच्छा काम करता है। पिवट टेबल तब ज़्यादा काम की है जब आप उसी डेटा को अलग-अलग तरह से देखना चाहें:</p>
+<ul>
+<li>हर कैटेगरी का ख़र्च, महीने-दर-महीने, साथ-साथ।</li>
+<li>महीने के ख़र्च में हर कैटेगरी का हिस्सा, प्रतिशत में।</li>
+<li>भुगतान के तरीके (नक़द, UPI, कार्ड) या परिवार के सदस्य के हिसाब से ख़र्च।</li>
+<li>कोई नई कैटेगरी पहली बार इस्तेमाल करते ही अपने आप दिखने लगती है।</li>
+</ul>
+<p>पिवट टेबल आपका डेटा नहीं बदलती। यह सिर्फ़ उसे पढ़ती है, इसलिए आप बेफ़िक्र होकर प्रयोग कर सकते हैं।</p>
+
+<h2>कदम 1: ख़र्च की एक साफ़ टेबल बनाएँ</h2>
+<p>पिवट टेबल के लिए Microsoft का अपना मार्गदर्शन सीधा है: डेटा कॉलम में हो, हेडर की एक ही पंक्ति हो, हर हेडिंग अलग हो, कोई हेडिंग ख़ाली न हो और कोई सेल मर्ज न हो। <code>Spend</code> नाम की एक शीट बनाएँ, जिसकी पंक्ति 1 में ये कॉलम हों:</p>
+<p><code>Date | Description | Category | Paid by | Amount | Month</code></p>
+<ol>
+<li>कुछ पंक्तियाँ भरें, फिर डेटा के किसी भी सेल पर क्लिक करें और <strong>Insert &gt; Table</strong> चुनें (कीबोर्ड: <code>Ctrl+T</code>)। "My table has headers" पर टिक करें।</li>
+<li><strong>Table Design</strong> टैब पर टेबल का नाम बदलकर <code>Spend</code> करें।</li>
+<li>Month कॉलम की पहली पंक्ति में <code>=TEXT([@Date],"yyyy-mm")</code> टाइप करें। टेबल इसे अपने आप नीचे तक और हर नई पंक्ति के लिए कॉपी कर देती है।</li>
+<li>पक्का करें कि Amount कॉलम में नंबर हों, टेक्स्ट नहीं। अगर आप बैंक स्टेटमेंट से पेस्ट करते हैं, तो टेक्स्ट के रूप में आए ₹ के निशान और कॉमा हटा दें।</li>
+</ol>
+<p>Month कॉलम में <code>2027-01</code>, <code>2027-02</code> वग़ैरह दिखता है। चूँकि इसमें साल पहले आता है, इसलिए महीने सही क्रम में लगते हैं और जनवरी 2027 कभी जनवरी 2028 के साथ नहीं मिलता। अगर आपका Excel किसी दूसरी भाषा में है, तो <code>TEXT</code> में तारीख़ के कोड अलग हो सकते हैं; जाँच लें कि कॉलम में महीना सही दिख रहा है।</p>
+<p>कैटेगरी के नाम एक जैसे रखने के लिए एक ड्रॉप-डाउन जोड़ें: <code>Lists</code> नाम की शीट पर A2:A20 में अपनी कैटेगरी लिखें, Category कॉलम चुनें, <strong>Data &gt; Data Validation</strong> चुनें, <strong>List</strong> लें, और सोर्स <code>=Lists!$A$2:$A$20</code> रखें। वरना "राशन", "राशन " और "रासन" तीन अलग-अलग पंक्तियों में दिखेंगे।</p>
+
+<h2>कदम 2: पिवट टेबल डालें</h2>
+<ol>
+<li><code>Spend</code> टेबल के अंदर किसी भी सेल पर क्लिक करें।</li>
+<li><strong>Insert &gt; PivotTable</strong> चुनें। सोर्स में टेबल का नाम दिखता है।</li>
+<li><strong>New Worksheet</strong> चुनें और <strong>OK</strong> पर क्लिक करें। नई शीट का नाम बदलकर <code>Pivot</code> करें।</li>
+<li><strong>PivotTable Fields</strong> पैन में <strong>Category</strong> को Rows में, <strong>Month</strong> को Columns में और <strong>Amount</strong> को Values में खींचें।</li>
+</ol>
+<p>Values में "Sum of Amount" लिखा होना चाहिए। अगर "Count of Amount" लिखा है, तो कुछ रक़में टेक्स्ट के रूप में दर्ज हैं: उन्हें टेबल में ठीक करें, फिर रिफ़्रेश करें। आप <strong>Value Field Settings</strong> में <strong>Summarize Values By</strong> के नीचे भी हिसाब का तरीका बदल सकते हैं।</p>
+<p>अगर आप Month कॉलम नहीं जोड़ना चाहते, तो इसकी जगह Date को Columns में खींच सकते हैं। Excel तारीख़ों को अपने आप ग्रुप कर सकता है; अगर न करे, तो पिवट में किसी तारीख़ पर राइट-क्लिक करें, <strong>Group</strong> चुनें, और जो अवधि चाहिए वह चुनें, जैसे महीने और साल। Month कॉलम ज़्यादा आसान है और हर वर्ज़न में एक जैसा काम करता है।</p>
+
+<h2>उदाहरण: मीना की जनवरी और फ़रवरी</h2>
+<p>मीना (एक उदाहरण बचतकर्ता) के घर का हर भुगतान दर्ज होता है। सभी आँकड़े माने गए हैं, सिर्फ़ समझाने के लिए। यह मीना की <code>Spend</code> टेबल का एक हिस्सा है:</p>
+<table>
+<thead><tr><th>Date</th><th>Description</th><th>Category</th><th>Paid by</th><th>Amount</th><th>Month</th></tr></thead>
+<tbody>
+<tr><td>02-01-2027</td><td>मकान का किराया</td><td>मकान</td><td>बैंक</td><td>15,000</td><td>2027-01</td></tr>
+<tr><td>04-01-2027</td><td>सब्ज़ियाँ</td><td>राशन</td><td>नक़द</td><td>2,400</td><td>2027-01</td></tr>
+<tr><td>07-01-2027</td><td>बिजली का बिल</td><td>बिजली-पानी</td><td>बैंक</td><td>1,850</td><td>2027-01</td></tr>
+<tr><td>12-01-2027</td><td>महीने का किराना</td><td>राशन</td><td>UPI</td><td>5,600</td><td>2027-01</td></tr>
+<tr><td>18-01-2027</td><td>पेट्रोल</td><td>आना-जाना</td><td>कार्ड</td><td>2,200</td><td>2027-01</td></tr>
+<tr><td>25-01-2027</td><td>बाहर खाना</td><td>बाहर खाना</td><td>UPI</td><td>1,500</td><td>2027-01</td></tr>
+<tr><td>02-02-2027</td><td>मकान का किराया</td><td>मकान</td><td>बैंक</td><td>15,000</td><td>2027-02</td></tr>
+<tr><td>08-02-2027</td><td>महीने का किराना</td><td>राशन</td><td>UPI</td><td>6,300</td><td>2027-02</td></tr>
+<tr><td>10-02-2027</td><td>बिजली का बिल</td><td>बिजली-पानी</td><td>बैंक</td><td>1,600</td><td>2027-02</td></tr>
+<tr><td>14-02-2027</td><td>शादी का तोहफ़ा</td><td>उपहार</td><td>UPI</td><td>5,100</td><td>2027-02</td></tr>
+<tr><td>20-02-2027</td><td>पेट्रोल</td><td>आना-जाना</td><td>कार्ड</td><td>2,500</td><td>2027-02</td></tr>
+<tr><td>27-02-2027</td><td>बाहर खाना</td><td>बाहर खाना</td><td>UPI</td><td>2,900</td><td>2027-02</td></tr>
+</tbody>
+</table>
+<p>कदम 2 में बनी पिवट टेबल यह दिखाती है:</p>
+<table>
+<thead><tr><th>Sum of Amount</th><th>2027-01</th><th>2027-02</th><th>Grand Total</th></tr></thead>
+<tbody>
+<tr><td>आना-जाना</td><td>₹2,200</td><td>₹2,500</td><td>₹4,700</td></tr>
+<tr><td>उपहार</td><td>(blank)</td><td>₹5,100</td><td>₹5,100</td></tr>
+<tr><td>बाहर खाना</td><td>₹1,500</td><td>₹2,900</td><td>₹4,400</td></tr>
+<tr><td>बिजली-पानी</td><td>₹1,850</td><td>₹1,600</td><td>₹3,450</td></tr>
+<tr><td>मकान</td><td>₹15,000</td><td>₹15,000</td><td>₹30,000</td></tr>
+<tr><td>राशन</td><td>₹8,000</td><td>₹6,300</td><td>₹14,300</td></tr>
+<tr><td>Grand Total</td><td>₹28,550</td><td>₹33,400</td><td>₹61,950</td></tr>
+</tbody>
+</table>
+<p>फ़रवरी में जनवरी से ₹4,850 ज़्यादा ख़र्च हुए। लगभग पूरा फ़र्क दो चीज़ों से समझ आता है: ₹5,100 का शादी का तोहफ़ा और बाहर खाने पर ₹1,400 ज़्यादा, जिसकी कुछ भरपाई राशन पर ₹1,700 कम ख़र्च से हुई। पिवट टेबल ऐसे जवाब सेकंडों में दे देती है। जनवरी में उपहार के सामने ख़ाली जगह की जगह 0 दिखाने के लिए <strong>PivotTable Options</strong> खोलें और "For empty cells show" में 0 भरें।</p>
+
+<h2>कदम 3: हिस्सा देखें, फ़िल्टर करें और रिफ़्रेश करें</h2>
+<h3>हर महीने में प्रतिशत</h3>
+<p>Amount को दूसरी बार Values में खींचें। उसकी <strong>Value Field Settings</strong> खोलें, <strong>Show Values As</strong> में जाएँ और <strong>% of Column Total</strong> चुनें। मीना के मामले में मकान जनवरी के ख़र्च का लगभग 52.5% और फ़रवरी के ख़र्च का 44.9% था, जबकि बाहर खाने का हिस्सा लगभग 5.3% से बढ़कर 8.7% हो गया।</p>
+<h3>झटपट फ़िल्टर के लिए स्लाइसर</h3>
+<p>पिवट टेबल में क्लिक करें, <strong>Insert &gt; Slicer</strong> चुनें और <strong>Paid by</strong> पर टिक करें। अब "UPI" पर क्लिक करने से सिर्फ़ UPI वाला ख़र्च दिखता है; स्लाइसर पर <strong>Clear Filter</strong> बटन सब कुछ वापस ले आता है।</p>
+<h3>नई एंट्री के बाद रिफ़्रेश करें</h3>
+<p>पिवट टेबल अपने आप अपडेट नहीं होती। पंक्तियाँ जोड़ने के बाद उसके अंदर राइट-क्लिक करके <strong>Refresh</strong> चुनें, या अगर कई पिवट टेबल हैं तो <strong>PivotTable Analyze</strong> टैब पर <strong>Refresh All</strong> इस्तेमाल करें। चूँकि सोर्स एक टेबल है, इसलिए नई पंक्तियाँ अपने आप शामिल हो जाती हैं।</p>
+
+<h2>कदम 4: अपने बजट से मिलान करें</h2>
+<p><code>Budget</code> नाम की शीट पर कॉलम A में कैटेगरी, कॉलम B में अपना मासिक बजट और सेल E1 में जाँचने वाला महीना डालें (<code>2027-02</code> टेक्स्ट के रूप में टाइप करें)। C2 में पिवट से असली आँकड़ा निकालें:</p>
+<p><code>=IFERROR(GETPIVOTDATA("Sum of Amount",Pivot!$A$3,"Category",A2,"Month",$E$1),0)</code></p>
+<p>यहाँ "Sum of Amount" वैल्यू फ़ील्ड का वह नाम है जो पिवट में दिखता है, और <code>Pivot!$A$3</code> पिवट टेबल के अंदर का कोई भी सेल है। अगर उस महीने किसी कैटेगरी में कोई ख़र्च नहीं हुआ, तो <code>IFERROR</code> 0 देता है। D2 में <code>=B2-C2</code> बताता है कि कितना बचा है; नेगेटिव आँकड़े का मतलब है कि आपने बजट से ज़्यादा ख़र्च किया। अगर मीना का बाहर खाने का बजट ₹2,000 था, तो फ़रवरी के लिए D2 में -900 दिखता है।</p>
+<p>कुछ छूटा तो नहीं, यह जाँचने के लिए पिवट के महीने के जोड़ की तुलना <code>=SUMIFS(Spend[Amount],Spend[Month],$E$1)</code> से करें। दोनों मेल खाने चाहिए। अगर फ़ॉर्मूला टाइप करते समय आप पिवट के किसी सेल पर क्लिक करते हैं, तो Excel आपके लिए <code>GETPIVOTDATA</code> फ़ॉर्मूला लिख देता है; आप इसे <strong>PivotTable Analyze &gt; PivotTable &gt; Options</strong> में "Generate GetPivotData" से टिक हटाकर बंद कर सकते हैं।</p>
+
+<h2>आम दिक्कतें और उनके हल</h2>
+<ul>
+<li><strong>जोड़ की जगह गिनती:</strong> रक़में टेक्स्ट के रूप में दर्ज हैं। उन्हें नंबर में बदलें और रिफ़्रेश करें।</li>
+<li><strong>एक ही कैटेगरी दो बार:</strong> स्पेलिंग या फ़ालतू स्पेस। ड्रॉप-डाउन इस्तेमाल करें और पुरानी पंक्तियाँ ठीक करें।</li>
+<li><strong>नई पंक्तियाँ ग़ायब:</strong> एंट्री टेबल के अंदर की बजाय उसके नीचे टाइप की गई, या रिफ़्रेश नहीं किया।</li>
+<li><strong>ट्रांसफ़र को ख़र्च गिनना:</strong> बचत में पैसा डालना या कार्ड का बिल भरना ख़र्च नहीं है। इन्हें Spend टेबल से बाहर रखें, या इन्हें अलग कैटेगरी देकर फ़िल्टर से हटा दें।</li>
+</ul>
+<p>अगर हर एंट्री टाइप करना ही सबसे मुश्किल काम है, तो NSBudget, जो Nivesh Sahayak का मुफ़्त बजट ऐप है, बैंक के SMS पढ़ सकता है और बैंक स्टेटमेंट इम्पोर्ट कर सकता है, और आपके फ़ोन पर कैटेगरी के हिसाब से ख़र्च दिखाता है। तरीका जो भी हो, जब मासिक आँकड़े साफ़ हो जाएँ, तो बचत को <a href="/2026/12/net-worth-tracker-excel-hi">तिमाही नेट वर्थ ट्रैकर</a> में डालें और पूरे साल की तस्वीर <a href="/2027/01/yearly-money-review-january-hi">जनवरी की मनी रिव्यू</a> में देखें।</p>
+
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/hi/453-spending-pivot-table-excel-hi-takeaways.jpg" alt="मुख्य बातें: Excel में पिवट टेबल से हर महीने का ख़र्च ट्रैक करें" width="1080" height="1151" style="max-width:100%;height:auto" loading="lazy"></div>
+<h2>मुख्य बातें</h2>
+<ul>
+<li>हर ख़र्च एक Excel टेबल में रखें, हेडर की एक ही पंक्ति हो और कोई सेल मर्ज न हो।</li>
+<li>TEXT(date,"yyyy-mm") से Month कॉलम जोड़ें ताकि महीने सही क्रम और ग्रुप में आएँ।</li>
+<li>मासिक रिपोर्ट के लिए Category को Rows, Month को Columns और Amount को Values में रखें।</li>
+<li>महीने के ख़र्च में हर कैटेगरी का हिस्सा देखने के लिए % of Column Total इस्तेमाल करें।</li>
+<li>पंक्तियाँ जोड़कर रिफ़्रेश करें, और बजट से मिलान के लिए GETPIVOTDATA इस्तेमाल करें।</li>
+</ul>
+
+<h2>अक्सर पूछे जाने वाले सवाल</h2>
+<h3>क्या यह Google Sheets में काम करता है?</h3>
+<p>Google Sheets में भी Insert के नीचे पिवट टेबल हैं, जिनमें साइड पैनल में Rows, Columns और Values होते हैं। मेन्यू अलग हैं, और टेबल रेफ़रेंस का <code>[@Date]</code> वाला तरीका Excel का है, इसलिए वहाँ <code>=TEXT(A2,"yyyy-mm")</code> जैसा सामान्य सेल रेफ़रेंस इस्तेमाल करें।</p>
+<h3>क्या आय भी उसी टेबल में डालनी चाहिए?</h3>
+<p>आप एक Type कॉलम (Spend या Income) जोड़कर उसे फ़िल्टर की तरह इस्तेमाल कर सकते हैं, लेकिन ज़्यादातर लोगों को आय अलग टेबल में रखना और Budget शीट पर जोड़ की तुलना करना ज़्यादा साफ़ लगता है।</p>
+<h3>कितनी कैटेगरी रखनी चाहिए?</h3>
+<p>ज़्यादातर परिवारों के लिए दस से पंद्रह काफ़ी हैं। बहुत सारी छोटी-छोटी कैटेगरी रिपोर्ट को पढ़ना मुश्किल बना देती हैं; किसी कैटेगरी को बाद में बाँटा भी जा सकता है।</p>
+
+<p class="ns-lang-links"><strong>यह लेख पढ़ें:</strong> <a href="/2027/04/spending-pivot-table-excel">English</a> · हिन्दी · <a href="/2027/04/spending-pivot-table-excel-bho">भोजपुरी</a> · <a href="/2027/04/spending-pivot-table-excel-pa">ਪੰਜਾਬੀ</a></p>
+</div>
+<div class='ns-disclaimer' role='note'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'></circle><path d='M12 16v-4M12 8h.01'></path></svg>
+<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong> This article is for investor education only and is not investment advice or a recommendation of any scheme. Examples and figures are illustrative. Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017) and receives commission from AMCs on investments made through us. <a href='/p/disclaimer'>Full disclaimer</a>.</p>
+</div>
+<div class="ns-tags"><span>Filed under</span><a class="ns-chip" href="/search/label/Excel%20for%20Money">Excel for Money</a></div>
+<div class='ns-share'>
+<span class='ns-share__label'>Share</span>
+<button data-share='whatsapp' type='button'>WhatsApp</button>
+<button data-share='linkedin' type='button'>LinkedIn</button>
+<button data-share='x' type='button'>X</button>
+<button data-share='facebook' type='button'>Facebook</button>
+<button data-share='telegram' type='button'>Telegram</button>
+<button data-share='copy' type='button'>Copy link</button>
+<button data-share='native' type='button'>More&#8230;</button>
+</div>
+<nav aria-label="Pagination" class="ns-pager"><a class="ns-btn ns-btn--ghost" href="/2027/04/dormant-inoperative-bank-accounts-hi">&#8592; Newer article</a><a class="ns-btn ns-pager__older" href="/2027/04/bank-lockers-rent-agreement-compensation-hi">Older article &#8594;</a></nav>
+</article>
+</div></div>
+</main>
+<aside aria-label='Sidebar' class='ns-side'>
+<div class='ns-box ns-aboutbox'>
+<div class='ns-aboutbox__top'>
+<span class='ns-avatar ns-avatar--lg'>LR</span>
+<div><strong>Love Rai</strong><span>AMFI Registered Mutual Fund Distributor</span></div>
+</div>
+<p>I write simple, jargon-free guides to help families understand mutual funds, SIPs and goal-based investing &#8212; so every decision is an informed one.</p>
+<span class='ns-arn'>ARN <b>354017</b></span>
+<a class='ns-btn ns-btn--block' href='/p/about'>More about me</a>
+</div>
+<div class='ns-box'>
+<h3 class='ns-box__title'>Quick calculator</h3>
+<div class='ns-calc' data-mode='sip'></div>
+</div>
+<div class='sidebar section' id='sidebar' name='Sidebar gadgets'><div class='widget Label' data-version='2' id='Label1'>
+<h3 class='title'>
+Labels
+</h3>
+<div class='widget-content list-label-widget-content'>
+<ul><li><a class="label-name" href="/search/label/Become%20an%20MFD">Become an MFD</a></li><li><a class="label-name" href="/search/label/Debt%20Funds">Debt Funds</a></li><li><a class="label-name" href="/search/label/Excel%20for%20Money">Excel for Money</a></li><li><a class="label-name" href="/search/label/Fixed%20Income">Fixed Income</a></li><li><a class="label-name" href="/search/label/GST">GST</a></li><li><a class="label-name" href="/search/label/Goal%20Planning">Goal Planning</a></li><li><a class="label-name" href="/search/label/Insurance">Insurance</a></li><li><a class="label-name" href="/search/label/Investor%20Awareness">Investor Awareness</a></li><li><a class="label-name" href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a></li><li><a class="label-name" href="/search/label/SIP">SIP</a></li><li><a class="label-name" href="/search/label/Small%20Business">Small Business</a></li><li><a class="label-name" href="/search/label/Tax%20Saving">Tax Saving</a></li><li><a class="label-name" href="/search/label/Wealthy">Wealthy</a></li><li><a class="label-name" href="/search/label/ZFunds">ZFunds</a></li></ul>
+</div>
+</div><div class='widget PopularPosts' data-version='2' id='PopularPosts1'>
+<h3 class='title'>
+Popular Posts
+</h3>
+<div class='widget-content'>
+<div role='feed'>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-beginners-guide-to'>What is a SIP? A beginner&#8217;s guide to systematic investing</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-beginners-guide-to'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-hindi'>SIP क&#2381;य&#2366; ह&#2376;? व&#2381;यवस&#2381;थ&#2367;त न&#2367;व&#2375;श क&#2368; श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-hindi'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/11/how-does-wealthys-returns-calculator-hi'>Wealthy र&#2367;टर&#2381;न क&#2376;लक&#2369;ल&#2375;टर: &#8377;500 म&#2306;थल&#2368; SIP क&#2368; 10 स&#2366;ल क&#2368; बढ&#2364;त समझ&#2375;&#2306;</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/11/how-does-wealthys-returns-calculator-hi'>
+<img alt='Image' sizes='72px' src='/img/c96422c7f9a83328.png' srcset='/img/a9eb79cf10dc9706.png 72w, /img/0a74a7c1b57d629e.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-bhojpuri'>SIP क&#2366; ह? न&#2367;यम&#2367;त न&#2367;व&#2375;श ख&#2366;त&#2367;र श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-bhojpuri'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div></div>
+</aside>
+</div>
+<!-- ===== Footer ===== -->
+<footer class='ns-footer'>
+<div class='ns-wrap'>
+<div class='ns-footer__grid'>
+<div>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-f' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-f)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<p>An investor-education initiative by Love Rai. Simple explanations of mutual funds, SIPs and goal-based investing for Indian families.</p>
+<span class='ns-arn'>AMFI Registered MFD &#183; ARN <b>354017</b></span>
+</div>
+<div>
+<h4>Learn</h4>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+</ul>
+</div>
+<div>
+<h4>Nivesh Sahayak</h4>
+<ul>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/terms-of-use'>Terms of Use</a></li>
+<li><a href='/p/editorial-policy'>Editorial Policy</a></li>
+<li><a href='/p/disclaimer'>Disclaimer & Disclosures</a></li>
+<li><a href='/p/privacy-policy'>Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4>Investor resources</h4>
+<ul>
+<li><a href='https://www.amfiindia.com/' rel='noopener' target='_blank'>AMFI India &#8212; verify ARN</a></li>
+<li><a href='https://www.mutualfundssahihai.com/' rel='noopener' target='_blank'>Mutual Funds Sahi Hai</a></li>
+<li><a href='https://investor.sebi.gov.in/' rel='noopener' target='_blank'>SEBI Investor Website</a></li>
+<li><a href='https://scores.sebi.gov.in/' rel='noopener' target='_blank'>SEBI SCORES (grievances)</a></li>
+<li><a href='https://smartodr.in/' rel='noopener' target='_blank'>SMART ODR Portal</a></li>
+</ul>
+</div>
+</div>
+<div class='ns-legal'>
+<p class='ns-legal__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+<p><strong>Disclosure:</strong> Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017). Nivesh Sahayak is an investor-education initiative. We are not a SEBI Registered Investment Adviser and do not provide investment advice. Content on this website is for general information and education only and must not be read as a recommendation to buy, sell or hold any scheme. Any examples, figures or returns shown are illustrative; past performance may or may not be sustained in future. As a distributor, we receive commission from Asset Management Companies (AMCs) on investments made through us. Investors should consider their own risk profile and read the Scheme Information Document before investing. <a href='/p/disclaimer'>Read the full disclaimer</a>.</p>
+<div class='ns-legal__bottom'>
+<span>&#169; <span class='ns-year'>2026</span> Nivesh Sahayak &#183; Love Rai, ARN-354017. All rights reserved.</span>
+<span><a href='/p/disclaimer'>Disclaimer</a> &#183; <a href='/p/privacy-policy'>Privacy</a> &#183; <a href='/p/contact'>Grievances</a></span>
+</div>
+</div>
+</div>
+</footer>
+<script>//<![CDATA[
+/* =========================================================
+   EDIT YOUR CONTACT DETAILS HERE
+   whatsapp : country code + number, digits only. e.g. '919876543210'
+   email    : e.g. 'hello@niveshsahayak.in'
+   Leave a value empty ('') to hide that button/link.
+   ========================================================= */
+window.NS_CONFIG = {
+  whatsapp: '919465955460',
+  email: 'loveraimfd@gmail.com',
+  photo: '/img/da332f2593742cab.jpg',
+social: {
+    instagram: 'https://www.instagram.com/loveraimfd',
+    facebook: 'https://www.facebook.com/loveraimfd',
+    x: 'https://www.x.com/loveraimfd',
+    linkedin: 'https://www.linkedin.com/in/loveraimfd',
+  }
+};
+//]]></script>
+<script src="/theme/fc5d7eec72.js"></script>
+<script>//<![CDATA[
+(function(){var u=(window.NS_CONFIG||{}).photo;if(!u)return;document.querySelectorAll('.ns-avatar').forEach(function(el){var i=document.createElement('img');i.src=u;i.alt='Love Rai';i.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%;display:block';i.onerror=function(){el.textContent='LR';};el.textContent='';el.style.overflow='hidden';el.appendChild(i);});})();
+//]]></script>
+<link rel="stylesheet" href="/theme/c95e25c4f9.css"/>
+<script src="/theme/2c51e44e29.js"></script>
+<!-- ===== Nivesh Sahayak &#183; Body code (loads ns.js from GitHub) &#8212; paste just BEFORE </body> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var A=window.NS_ASSETS; if(!A) return;
+  function load(src,fail){ var s=document.createElement('script'); s.src=src; s.async=false; if(fail) s.onerror=fail; document.body.appendChild(s); }
+  load(A.base+'ns.js?v='+A.v, function(){ load(A.backup+'ns.js'); });
+})();
+//]]>
+</script>
+<!-- ===== end body code ===== -->
+
+
+
+</body>
+</html>

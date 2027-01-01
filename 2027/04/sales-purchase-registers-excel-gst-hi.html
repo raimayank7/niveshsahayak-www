@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html dir='ltr' lang="hi" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<!-- ==================================================================== Nivesh Sahayak &#8212; Custom Blogger Theme v1.0 For: Love Rai &#183; AMFI Registered Mutual Fund Distributor &#183; ARN-354017 Site: https://www.niveshsahayak.in Fonts: Plus Jakarta Sans, Inter, JetBrains Mono (Google Fonts) ==================================================================== -->
+<head>
+<script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.slice(0,-5)+location.search+location.hash)</script>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<title>GST रिटर्न के लिए Excel में सेल्स और परचेज़ रजिस्टर | Nivesh Sahayak</title>
+<link rel="canonical" href="https://www.niveshsahayak.in/2027/04/sales-purchase-registers-excel-gst-hi"/>
+<meta property="og:url" content="https://www.niveshsahayak.in/2027/04/sales-purchase-registers-excel-gst-hi"/>
+<meta property="og:title" content="GST रिटर्न के लिए Excel में सेल्स और परचेज़ रजिस्टर | Nivesh Sahayak"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="description" content="Excel में GST सेल्स और परचेज़ रजिस्टर बनाएँ: टैक्स बाँटने के फ़ॉर्मूले, B2B, B2CL और B2CS टैग, HSN सारांश, GSTR-2B महीना और 180 दिन वाली ITC जाँच।"/>
+<meta property="og:description" content="Excel में GST सेल्स और परचेज़ रजिस्टर बनाएँ: टैक्स बाँटने के फ़ॉर्मूले, B2B, B2CL और B2CS टैग, HSN सारांश, GSTR-2B महीना और 180 दिन वाली ITC जाँच।"/>
+<meta property="og:image" content="https://assets.niveshsahayak.in/assets/posts/hi/463-sales-purchase-registers-excel-gst-hi-cover.jpg"/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<!-- Chrome, Firefox OS and Opera -->
+<meta content='' name='theme-color'/>
+<!-- Windows Phone -->
+<meta content='' name='msapplication-navbutton-color'/>
+
+<link href='/favicon.ico' rel='icon' type='image/x-icon'/>
+
+
+
+
+
+
+
+
+
+
+
+
+<link href='data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;16&#39; fill=&#39;%230B3B5B&#39;/%3E%3Crect x=&#39;14&#39; y=&#39;38&#39; width=&#39;8&#39; height=&#39;12&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.35&#39;/%3E%3Crect x=&#39;28&#39; y=&#39;31&#39; width=&#39;8&#39; height=&#39;19&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.55&#39;/%3E%3Crect x=&#39;42&#39; y=&#39;24&#39; width=&#39;8&#39; height=&#39;26&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.85&#39;/%3E%3Cpath d=&#39;M12 36L25 25L33 31L49 15M40 15H49V24&#39; fill=&#39;none&#39; stroke=&#39;%23F5A524&#39; stroke-width=&#39;4&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
+<meta content='#0B3B5B' name='theme-color'/>
+
+
+<meta content='Love Rai' name='author'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap' rel='stylesheet'/>
+<script>//<![CDATA[
+  (function(){try{var t=localStorage.getItem('ns-theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  //]]></script>
+<link rel="stylesheet" href="/theme/8d4fea5d31.css"/>
+<style id='template-skin-1' type='text/css'>
+body#layout{background:#f4f6f9}
+body#layout .ns-topbar,body#layout .ns-header,body#layout .ns-hero,body#layout .ns-topics,body#layout .ns-box,body#layout .ns-footer,body#layout .ns-progress,body#layout .ns-skip{display:none}
+body#layout .ns-layout{display:flex;gap:16px;padding:16px}
+body#layout .ns-content{flex:2}
+body#layout .ns-side{flex:1}
+</style>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"Organization","name":"Nivesh Sahayak","url":"https://www.niveshsahayak.in/","description":"Investor education on mutual funds, SIPs and goal-based investing by Love Rai, AMFI Registered Mutual Fund Distributor (ARN-354017).","founder":{"@type":"Person","name":"Love Rai","jobTitle":"AMFI Registered Mutual Fund Distributor, ARN-354017"}}</script>
+<!-- ===== Nivesh Sahayak &#183; Head code (language + website files) &#8212; paste just BEFORE <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "GST रिटर्न के लिए Excel में सेल्स और परचेज़ रजिस्टर", "datePublished": "2026-11-20T09:00:00+05:30", "inLanguage": "hi", "mainEntityOfPage": "https://www.niveshsahayak.in/2027/04/sales-purchase-registers-excel-gst-hi", "image": "https://assets.niveshsahayak.in/assets/posts/hi/463-sales-purchase-registers-excel-gst-hi-cover.jpg", "author": {"@type": "Person", "name": "Love Rai"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5935207738848708" crossorigin="anonymous"></script>
+</head> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var d=document.documentElement, l=null;
+  try{ l=localStorage.getItem('ns-lang'); }catch(e){}
+  var own={en:'en-IN',hi:'hi',pa:'pa',bho:'bho'};
+  if(l && own[l]){
+    d.setAttribute('lang', own[l]);
+    d.className+=' ns-l-'+l+(l==='en'?'':' ns-lang-pending');
+  } else if(l && /^tr:/.test(l)){
+    d.className+=' ns-l-tr';
+  }
+  // Fail-safe: never keep content hidden for more than 3 seconds
+  setTimeout(function(){ d.className=d.className.replace(' ns-lang-pending',''); },3000);
+})();
+//]]>
+</script>
+<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap' rel='stylesheet'/>
+<style>
+/*<![CDATA[*/
+/* Hide the server-rendered post list until it is filtered to the chosen language */
+html.ns-lang-pending .ns-grid, html.ns-lang-pending .ns-pager, html.ns-lang-pending #PopularPosts1 .widget-content{visibility:hidden}
+/* Indian-script fonts */
+html.ns-l-hi, html.ns-l-bho{--font:'Inter','Noto Sans Devanagari',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Devanagari','Inter',system-ui,sans-serif}
+html.ns-l-pa{--font:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Gurmukhi','Inter',system-ui,sans-serif}
+[lang=hi],[lang=bho]{font-family:'Inter','Noto Sans Devanagari',system-ui,sans-serif}
+[lang=pa]{font-family:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif}
+html.ns-l-hi body, html.ns-l-pa body, html.ns-l-bho body{line-height:1.7}
+/* Letter-spacing breaks Hindi/Punjabi letter joins */
+html.ns-l-hi *, html.ns-l-pa *, html.ns-l-bho *{letter-spacing:0!important}
+/* Language & pairing labels are for the system only — never show them to readers */
+a[href*="/search/label/lang-"], a[href*="/search/label/pair-"],
+li:has(> a[href*="/search/label/lang-"]), li:has(> a[href*="/search/label/pair-"]){display:none!important}
+/*]]>*/
+</style>
+<script>
+//<![CDATA[
+/* Website files live on GitHub: github.com/raimayank7/niveshsahayak-theme
+   Main address: assets.niveshsahayak.in · backup: jsDelivr. The version number changes every 10 minutes so updates reach visitors quickly. */
+window.NS_ASSETS={base:'https://assets.niveshsahayak.in/assets/',backup:'https://cdn.jsdelivr.net/gh/raimayank7/niveshsahayak-theme@main/assets/',v:Math.floor(Date.now()/6e5)};
+document.write('<link rel="stylesheet" id="ns-css" href="'+NS_ASSETS.base+'ns.css?v='+NS_ASSETS.v+'" onerror="this.onerror=null;this.href=NS_ASSETS.backup+&#39;ns.css&#39;"/>');
+//]]>
+</script>
+<!-- ===== end head code ===== -->
+<noscript></noscript>
+
+
+
+</head>
+<body class='is-post'>
+<a class='ns-skip' href='#ns-main'>Skip to content</a>
+<div class='ns-progress' id='ns-progress'></div>
+<!-- ===== Compliance bar (keep visible: AMFI requires ARN display) ===== -->
+<div class='ns-topbar'>
+<div class='ns-wrap'>
+<span><span class='ns-badge-dot'></span>AMFI Registered Mutual Fund Distributor &#183; <strong>ARN-354017</strong></span>
+<span class='ns-topbar__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span>
+</div>
+</div>
+<!-- ===== Header ===== -->
+<header class='ns-header' id='ns-header'>
+<div class='ns-wrap ns-header__in'>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-h' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-h)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<nav aria-label='Main' class='ns-nav' id='ns-nav'>
+<!-- ===== NAV START &#8212; edit your menu links here ===== -->
+<ul>
+<li><a href='/'>Home</a></li>
+<li>
+<button aria-expanded='false' class='ns-nav__dd' type='button'>Learn <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M6 9l6 6 6-6'></path></svg></button>
+<div class='ns-dd'>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP & Systematic Investing</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving & ELSS</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+<li><a href='/search/label/Investor%20Awareness'>Investor Awareness</a></li>
+</ul>
+</div>
+</li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+</ul>
+<!-- ===== NAV END ===== -->
+</nav>
+<div class='ns-actions'>
+<button aria-controls='ns-search' aria-expanded='false' aria-label='Search' class='ns-icon-btn' id='ns-search-btn' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg></button>
+<button aria-label='Toggle dark mode' class='ns-icon-btn' id='ns-theme' type='button'><svg aria-hidden='true' class='ns-i-moon' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'></path></svg><svg aria-hidden='true' class='ns-i-sun' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4'></circle><path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path></svg></button>
+<a class='ns-btn ns-btn--sm ns-hide-sm' href='/p/contact'>Talk to us</a>
+<button aria-controls='ns-nav' aria-expanded='false' aria-label='Open menu' class='ns-icon-btn ns-burger' id='ns-burger' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M3 6h18M3 12h18M3 18h18'></path></svg></button>
+</div>
+</div>
+<div class='ns-search' hidden='hidden' id='ns-search'>
+<form action='/search' class='ns-wrap ns-search__form' method='get' role='search'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg>
+<input aria-label='Search articles' autocomplete='off' name='q' placeholder='Search articles — e.g. ELSS, SIP, NAV, exit load…' type='search'/>
+<button class='ns-btn' type='submit'>Search</button>
+</form>
+</div>
+</header>
+<div class='ns-wrap ns-layout' id='ns-main'>
+<main class='ns-content'>
+<div class='ns-main section' id='main' name='Main posts'><div class='widget Blog' data-version='2' id='Blog1'>
+<article class='ns-article'>
+<nav aria-label="Breadcrumb" class="ns-crumbs"><a href="/">Home</a><span>/</span><a href="/search/label/Small%20Business">Small Business</a><span>/</span><span aria-current="page" class="ns-crumbs__cur">GST रिटर्न के लिए Excel में सेल्स और परचेज़ रजिस्टर</span></nav>
+<header class='ns-article__head'>
+<h1 class='ns-article__title'>GST रिटर्न के लिए Excel में सेल्स और परचेज़ रजिस्टर</h1>
+<div class='ns-byline'>
+<span class='ns-avatar'>LR</span>
+<div class='ns-byline__who'><strong>Love Rai</strong><span>AMFI Registered MFD &#183; ARN-354017</span></div>
+<div class='ns-byline__meta'>
+<time datetime="2026-11-20T09:00:00+05:30">November 20, 2026</time>
+<span class='ns-dot'></span>
+<span class='ns-readtime'>Article</span>
+</div>
+</div>
+</header>
+<details class='ns-toc' hidden='hidden' open='open'><summary>In this article</summary><ol></ol></details>
+<div class='ns-prose post-body entry-content' id='post-body-5504414766680705284'>
+<p>GST रिटर्न उतना ही सही होता है जितने सही उसके पीछे के रजिस्टर होते हैं। अगर बिक्री और ख़रीद का हर बिल सही कॉलम के साथ एक Excel शीट में दर्ज है, तो GSTR-1 और GSTR-3B के आँकड़े पूरा वीकेंड काग़ज़ जोड़ने के बजाय कुछ SUMIFS फ़ॉर्मूलों से निकल आते हैं। यह गाइड कॉलम, सटीक फ़ॉर्मूले और एक छोटा नमूना देती है, ताकि आप दोनों रजिस्टर बना सकें और GST पोर्टल पर ख़ुद फ़ाइल करने से पहले अपने आँकड़े जाँच सकें।</p>
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/hi/463-sales-purchase-registers-excel-gst-hi-cover.jpg" alt="GST रिटर्न के लिए Excel में सेल्स और परचेज़ रजिस्टर" width="1200" height="630" style="max-width:100%;height:auto" loading="lazy"></div>
+
+<h2>रजिस्टर में क्या-क्या दर्ज होना चाहिए</h2>
+<p>आपके रजिस्टर में वही जानकारी होनी चाहिए जो आपके टैक्स इनवॉइस में होती है। CGST नियमों के नियम 46 के तहत, इनवॉइस में दूसरी बातों के साथ ये चीज़ें होती हैं: 16 अक्षरों तक का एक क्रम नंबर जो उस वित्त वर्ष में अनोखा हो, ख़रीदार रजिस्टर्ड हो तो उसका GSTIN, HSN कोड, टैक्सेबल वैल्यू, टैक्स की दर और रक़म, और अंतर-राज्य बिक्री में राज्य के नाम के साथ प्लेस ऑफ़ सप्लाई। इनवॉइस की पूरी चेकलिस्ट GST टैक्स इनवॉइस का फ़ॉर्मेट में है।</p>
+<p>दो और बातें नीचे के फ़ॉर्मूलों को तय करती हैं:</p>
+<ul>
+<li><strong>कौन-सा टैक्स लगेगा।</strong> आपके राज्य के अंदर की बिक्री पर CGST और SGST लगता है; अंतर-राज्य बिक्री पर IGST लगता है। इसलिए रजिस्टर को हर बिल का प्लेस ऑफ़ सप्लाई पता होना चाहिए।</li>
+<li><strong>GSTR-1 बिक्री को कैसे बाँटता है।</strong> रजिस्टर्ड ख़रीदारों के बिल एक-एक करके रिपोर्ट होते हैं (B2B)। अनरजिस्टर्ड ख़रीदारों को अंतर-राज्य बिल, जिनकी इनवॉइस वैल्यू ₹1 लाख से ज़्यादा हो, वे भी बिल-दर-बिल रिपोर्ट होते हैं (B2C लार्ज, टेबल 5); यह सीमा 1 अगस्त 2024 से ₹2.5 लाख से घटाई गई थी। अनरजिस्टर्ड ख़रीदारों को बाक़ी बिक्री राज्य और दर के हिसाब से सारांश के रूप में जाती है (B2C स्मॉल)। HSN के हिसाब से सारांश भी ज़रूरी है।</li>
+</ul>
+<p>हर GSTIN 15 अक्षरों का होता है, और उसके पहले दो अंक राज्य कोड होते हैं, जिससे टाइपिंग की गलती पकड़ने की एक आसान जाँच मिल जाती है।</p>
+
+<h2>Settings टैब तैयार करें</h2>
+<p>तीन टैब बनाएँ: <strong>Settings</strong>, <strong>Sales</strong> और <strong>Purchases</strong>। (फ़ॉर्मूले इन्हीं अंग्रेज़ी नामों से काम करते हैं, इसलिए टैब के नाम यही रखें।) Settings में A1 में लेबल "मेरा राज्य कोड" लिखें और B1 में अपना दो अंकों का कोड (आपके अपने GSTIN के पहले दो अंक)। B1 को पहले Text के रूप में फ़ॉर्मेट करें, ताकि 03 जैसे कोड का आगे वाला शून्य बना रहे। फिर B1 चुनें और Name Box (फ़ॉर्मूला बार के बाईं ओर) से उसका नाम <code>MyState</code> रखें। नीचे का हर फ़ॉर्मूला इसी नाम को इस्तेमाल करता है।</p>
+
+<h2>सेल्स रजिस्टर</h2>
+<p>Sales टैब की पंक्ति 1 में ये हेडिंग लिखें और पंक्ति 2 में फ़ॉर्मूले। कॉलम E को Text के रूप में फ़ॉर्मेट करें, और दरें प्रतिशत में डालें (18%, 18 नहीं)।</p>
+<table>
+<thead><tr><th>कॉलम</th><th>हेडिंग</th><th>टाइप करें या फ़ॉर्मूला (पंक्ति 2)</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>तारीख़</td><td>टाइप करें (असली तारीख़)</td></tr>
+<tr><td>B</td><td>इनवॉइस नंबर</td><td>टाइप करें</td></tr>
+<tr><td>C</td><td>ख़रीदार</td><td>टाइप करें</td></tr>
+<tr><td>D</td><td>ख़रीदार का GSTIN</td><td>टाइप करें; अनरजिस्टर्ड हो तो ख़ाली</td></tr>
+<tr><td>E</td><td>प्लेस ऑफ़ सप्लाई कोड</td><td>टाइप करें, दो अंक</td></tr>
+<tr><td>F</td><td>HSN</td><td>टाइप करें</td></tr>
+<tr><td>G</td><td>टैक्सेबल वैल्यू</td><td>टाइप करें</td></tr>
+<tr><td>H</td><td>दर</td><td>टाइप करें, ड्रॉप-डाउन से</td></tr>
+<tr><td>I</td><td>IGST</td><td><code>=IF(N(G2)=0,"",IF(E2&lt;&gt;MyState,ROUND(G2*H2,2),0))</code></td></tr>
+<tr><td>J</td><td>CGST</td><td><code>=IF(N(G2)=0,"",IF(E2=MyState,ROUND(G2*H2/2,2),0))</code></td></tr>
+<tr><td>K</td><td>SGST</td><td><code>=IF(N(G2)=0,"",J2)</code></td></tr>
+<tr><td>L</td><td>इनवॉइस वैल्यू</td><td><code>=IF(N(G2)=0,"",G2+I2+J2+K2)</code></td></tr>
+<tr><td>M</td><td>प्रकार</td><td><code>=IF(N(G2)=0,"",IF(D2&lt;&gt;"","B2B",IF(AND(E2&lt;&gt;MyState,L2&gt;100000),"B2CL","B2CS")))</code></td></tr>
+<tr><td>N</td><td>महीना</td><td><code>=IF(ISNUMBER(A2),DATE(YEAR(A2),MONTH(A2),1),"")</code></td></tr>
+<tr><td>O</td><td>Check (यही शब्द लिखें, नीचे का फ़ॉर्मूला इसे पहचानता है)</td><td>नीचे देखें</td></tr>
+</tbody>
+</table>
+<p>कॉलम N को mmm-yy के रूप में फ़ॉर्मेट करें। महीने की पहली तारीख़ रखने से SUMIFS महीनों का ठीक-ठीक मिलान कर पाता है। कॉलम M में 100000 मौजूदा B2C लार्ज सीमा है; इससे भी अच्छा है कि इसे Settings की किसी सेल में रखें, ताकि नियम बदलने पर एक ही जगह बदलना पड़े।</p>
+
+<h3>जाँच वाला कॉलम</h3>
+<p>रिटर्न की ज़्यादातर गलतियाँ टाइपिंग की गलतियाँ होती हैं। यह फ़ॉर्मूला O2 में डालें और नीचे तक कॉपी करें:</p>
+<p><code>=IF(N(G2)=0,"",IF(COUNTIF($B:$B,B2)&gt;1,"Duplicate invoice no",IF(AND(D2&lt;&gt;"",LEN(D2)&lt;&gt;15),"GSTIN not 15 characters",IF(LEN(E2)&lt;&gt;2,"State code?",IF(LEN(F2)&lt;4,"HSN too short",IF(AND(D2&lt;&gt;"",LEFT(D2,2)&lt;&gt;E2),"POS differs from GSTIN State: confirm","OK"))))))</code></p>
+<p>आख़िरी जाँच सिर्फ़ एक याद दिलाने वाली बात है: किसी एक राज्य में रजिस्टर्ड ख़रीदार का माल दूसरे राज्य में पहुँचाया जा सकता है, और प्लेस ऑफ़ सप्लाई डिलीवरी के नियमों से तय होता है, GSTIN से नहीं। HSN के लिए, GST पोर्टल पर GSTR-1 की मदद फ़िलहाल कहती है कि आपका कुल टर्नओवर ₹5 करोड़ तक हो तो कम से कम 4 अंक, और उससे ऊपर हो तो कम से कम 6 अंक डालें।</p>
+<p>कॉलम H पर सिर्फ़ उन दरों की Data Validation लिस्ट भी लगाएँ जो आप लगाते हैं, और गड़बड़ वाली पंक्तियाँ <code>=COUNTIFS(O:O,"?*",O:O,"&lt;&gt;OK",O:O,"&lt;&gt;Check",O:O,"&lt;&gt;*confirm")</code> से गिनें। "?*" वाला हिस्सा सिर्फ़ उन सेल को गिनता है जिनमें कुछ लिखा हो, इसलिए ख़ाली पंक्तियाँ छूट जाती हैं, और आख़िरी हिस्सा "confirm" वाली याद दिलाने वाली पंक्तियों को छोड़ देता है, जिन्हें आप आँख से जाँचते हैं। रिटर्न तभी तैयार करें जब यह गिनती शून्य दिखाए।</p>
+
+<h2>परचेज़ रजिस्टर</h2>
+<p>ख़रीद वाला हिस्सा एक सवाल का जवाब देता है: इस महीने आप कितना इनपुट टैक्स क्रेडिट क्लेम कर सकते हैं?</p>
+<table>
+<thead><tr><th>कॉलम</th><th>हेडिंग</th><th>टाइप करें या फ़ॉर्मूला (पंक्ति 2)</th></tr></thead>
+<tbody>
+<tr><td>A से D</td><td>बिल की तारीख़, सप्लायर, सप्लायर का GSTIN, बिल नंबर</td><td>टाइप करें</td></tr>
+<tr><td>E से H</td><td>टैक्सेबल वैल्यू, IGST, CGST, SGST</td><td>बिल से देखकर टाइप करें</td></tr>
+<tr><td>I</td><td>ITC के योग्य (Y/N)</td><td>टाइप करें; निजी या ब्लॉक्ड चीज़ों के लिए N</td></tr>
+<tr><td>J</td><td>GSTR-2B महीना</td><td>जिस महीने बिल GSTR-2B में दिखा, उसकी पहली तारीख़; तब तक ख़ाली</td></tr>
+<tr><td>K</td><td>भुगतान की तारीख़</td><td>जिस तारीख़ को आपने सप्लायर को भुगतान किया</td></tr>
+<tr><td>L</td><td>क्लेम करने लायक ITC</td><td><code>=IF(AND(I2="Y",ISNUMBER(J2)),N(F2)+N(G2)+N(H2),0)</code></td></tr>
+<tr><td>M</td><td>180 दिन वाला फ़्लैग</td><td><code>=IF(NOT(ISNUMBER(A2)),"",IF(ISNUMBER(K2),"Paid",IF(TODAY()-A2&gt;180,"Over 180 days: check reversal",IF(TODAY()-A2&gt;150,"Pay soon",""))))</code></td></tr>
+</tbody>
+</table>
+<p>कॉलम J सबसे अहम है। क्रेडिट इस बात पर निर्भर करता है कि बिल आपके GSTR-2B में दिखे (CGST एक्ट की धारा 16(2)(aa)), और अगर सप्लायर देर से अपलोड करता है तो क्रेडिट बाद के महीने में चला जाता है। सिर्फ़ हाँ या ना नहीं, बल्कि वह महीना दर्ज करने से क्रेडिट सही महीने में आता है।</p>
+<p>कॉलम M 180 दिन वाले नियम पर चलता है: अगर आप इनवॉइस की तारीख़ से 180 दिन के अंदर सप्लायर को भुगतान नहीं करते, तो लिया गया क्रेडिट ब्याज के साथ आपके टैक्स में वापस जुड़ जाता है, और भुगतान करने के बाद आप इसे फिर से ले सकते हैं। यह नियम रिवर्स चार्ज वाली ख़रीद पर लागू नहीं होता। बाहरी समय-सीमा भी ध्यान रखें: किसी साल के बिलों का क्रेडिट अगले वित्त वर्ष की 30 नवंबर या उस साल का वार्षिक रिटर्न भरने की तारीख़, इनमें से जो पहले हो, उसके बाद नहीं लिया जा सकता। ज़्यादा जानकारी <a href="/2026/12/input-tax-credit-basics-hi">इनपुट टैक्स क्रेडिट की बुनियादी बातें</a> में है।</p>
+
+<h2>रिटर्न के लिए महीने का सारांश</h2>
+<p>चौथा टैब Summary बनाएँ, और हर रिटर्न की तारीख़ से पहले इसे भरें (देखें GST रिटर्न का कैलेंडर)। B1 में महीने की पहली तारीख़ डालें (जैसे 1-Apr-2027)। फिर:</p>
+<ul>
+<li>प्रकार के हिसाब से टैक्सेबल वैल्यू: <code>=SUMIFS(Sales!$G:$G,Sales!$M:$M,"B2B",Sales!$N:$N,$B$1)</code>, और यही "B2CL" और "B2CS" के साथ।</li>
+<li>टैक्स के हिसाब से (हेड-वार): <code>Sales!$G:$G</code> की जगह कॉलम I, J या K डालें।</li>
+<li>राज्य और दर के हिसाब से B2C स्मॉल, A10 में राज्य कोड और B10 में दर के साथ: <code>=SUMIFS(Sales!$G:$G,Sales!$M:$M,"B2CS",Sales!$E:$E,$A10,Sales!$H:$H,$B10,Sales!$N:$N,$B$1)</code></li>
+<li>HSN सारांश, A20 में HSN के साथ: B2B के लिए <code>=SUMIFS(Sales!$G:$G,Sales!$F:$F,$A20,Sales!$N:$N,$B$1,Sales!$M:$M,"B2B")</code>, और B2C के लिए "B2B" की जगह <code>"&lt;&gt;B2B"</code>। पोर्टल मई 2025 से HSN सारांश B2B और B2C के लिए अलग-अलग लेता है।</li>
+<li>जारी किए गए इनवॉइस की संख्या: <code>=COUNTIFS(Sales!$N:$N,$B$1)</code></li>
+<li>उपलब्ध ITC: <code>=SUMIFS(Purchases!$L:$L,Purchases!$J:$J,$B$1)</code></li>
+</ul>
+
+<h2>उदाहरण: एक महीने के आँकड़े</h2>
+<p>रोहित (एक उदाहरण के कारोबारी) बिजली के सामान का व्यापार करते हैं। अप्रैल 2027 की उनकी बिक्री नीचे है; हर रक़म, कोड और दर सिर्फ़ समझाने के लिए मानी गई है।</p>
+<table>
+<thead><tr><th>बिल</th><th>ख़रीदार</th><th>POS</th><th>टैक्सेबल</th><th>18% पर टैक्स</th><th>इनवॉइस वैल्यू</th><th>प्रकार</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>रजिस्टर्ड, अपना राज्य</td><td>03</td><td>₹50,000</td><td>CGST ₹4,500 + SGST ₹4,500</td><td>₹59,000</td><td>B2B</td></tr>
+<tr><td>2</td><td>रजिस्टर्ड, दूसरा राज्य</td><td>06</td><td>₹80,000</td><td>IGST ₹14,400</td><td>₹94,400</td><td>B2B</td></tr>
+<tr><td>3</td><td>अनरजिस्टर्ड, दूसरा राज्य</td><td>07</td><td>₹1,00,000</td><td>IGST ₹18,000</td><td>₹1,18,000</td><td>B2CL</td></tr>
+<tr><td>4</td><td>अनरजिस्टर्ड, दूसरा राज्य</td><td>07</td><td>₹40,000</td><td>IGST ₹7,200</td><td>₹47,200</td><td>B2CS</td></tr>
+<tr><td>5</td><td>अनरजिस्टर्ड, अपना राज्य</td><td>03</td><td>₹30,000</td><td>CGST ₹2,700 + SGST ₹2,700</td><td>₹35,400</td><td>B2CS</td></tr>
+</tbody>
+</table>
+<p>सारांश में B2B ₹1,30,000, B2C लार्ज ₹1,00,000 और B2C स्मॉल ₹70,000 दिखता है, कुल ₹3,00,000, जिस पर टैक्स ₹54,000 है (IGST ₹39,600, CGST ₹7,200, SGST ₹7,200)। बिल 3 की टैक्सेबल वैल्यू ठीक ₹1 लाख है, लेकिन जाँच टैक्स समेत इनवॉइस वैल्यू पर होती है, इसलिए यह बिल-दर-बिल जाता है।</p>
+<p>ख़रीद की तरफ़, रोहित के पास ₹1,20,000 का एक बिल है जिस पर ₹21,600 GST है और जो अप्रैल के GSTR-2B में दिखा, ₹10,800 IGST वाला एक बिल है जिसे सप्लायर ने अभी अपलोड नहीं किया, और घर में इस्तेमाल होने वाली एक चीज़ का ₹900 GST वाला बिल है, जिस पर N लगा है। Summary अप्रैल के लिए ₹21,600 का क्रेडिट दिखाता है। ₹10,800 उस महीने गिना जाएगा जिसमें यह GSTR-2B में दिखेगा, समय-सीमा के अंदर। मोटे तौर पर, IGST, CGST और SGST के बीच सेट-ऑफ़ के क्रम से पहले, GSTR-3B में लगभग ₹32,400 नकद में चुकाने होंगे।</p>
+<p>अगर आप फ़ॉर्मूले नहीं संभालना चाहते, तो NSBiz, Nivesh Sahayak का मुफ़्त बिलिंग और अकाउंट्स ऐप, आपके डाले गए बिलों से यही सेल्स और परचेज़ जानकारी रखता है और अपलोड के लिए GSTR-1 फ़ाइल तैयार करता है; उसे जाँचना और GST पोर्टल पर फ़ाइल करना फिर भी आपको ख़ुद करना होता है।</p>
+
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/hi/463-sales-purchase-registers-excel-gst-hi-takeaways.jpg" alt="मुख्य बातें: GST रिटर्न के लिए Excel में सेल्स और परचेज़ रजिस्टर" width="1080" height="1107" style="max-width:100%;height:auto" loading="lazy"></div>
+<h2>मुख्य बातें</h2>
+<ul>
+<li>हर बिक्री का प्लेस ऑफ़ सप्लाई दर्ज करें; इसी से IGST या CGST और SGST तय होता है।</li>
+<li>₹1 लाख से ज़्यादा इनवॉइस वैल्यू वाले अंतर-राज्य B2C बिल GSTR-1 में बिल-दर-बिल जाते हैं।</li>
+<li>डुप्लिकेट, GSTIN की लंबाई, राज्य कोड और HSN की जाँच वाला कॉलम ज़्यादातर गलतियाँ पकड़ता है।</li>
+<li>हर ख़रीद का GSTR-2B महीना दर्ज करें, ताकि क्रेडिट सही महीने में आए।</li>
+<li>क्रेडिट वापस न करना पड़े, इसलिए बिना चुकाए बिल 180 दिन से काफ़ी पहले पकड़ें।</li>
+</ul>
+
+<h2>अक्सर पूछे जाने वाले सवाल</h2>
+<h3>क्या मैं यह Excel शीट सीधे GST पोर्टल पर अपलोड कर सकता हूँ?</h3>
+<p>जैसी है वैसी नहीं। पोर्टल और उसका ऑफ़लाइन टूल अपने ख़ुद के फ़ॉर्मेट माँगते हैं। रिटर्न या ऑफ़लाइन टूल भरने के लिए Summary के आँकड़े इस्तेमाल करें, और सबमिट करने से पहले पोर्टल के टोटल अपनी शीट से मिलाएँ।</p>
+<h3>क्रेडिट नोट कहाँ दर्ज करें?</h3>
+<p>इन्हें एक अलग Notes टैब पर रखें, उन्हीं कॉलम के साथ और मूल इनवॉइस नंबर भी जोड़कर, क्योंकि GSTR-1 क्रेडिट और डेबिट नोट अपने अलग हिस्से में रिपोर्ट करता है, इनवॉइस के टोटल के अंदर नहीं। पूरी जानकारी <a href="/2026/12/gst-credit-note-debit-note-hi">GST क्रेडिट नोट और डेबिट नोट</a> में है।</p>
+<h3>क्या यह Google Sheets में चलता है?</h3>
+<p>हाँ। SUMIFS, COUNTIFS, N, ROUND और डेटा वैलिडेशन सब वैसे ही काम करते हैं। नाम वाली सेल के लिए Data &gt; Named ranges का इस्तेमाल करें।</p>
+
+<p class="ns-lang-links"><strong>यह लेख पढ़ें:</strong> <a href="/2027/04/sales-purchase-registers-excel-gst">English</a> · हिन्दी · <a href="/2027/04/sales-purchase-registers-excel-gst-bho">भोजपुरी</a> · <a href="/2027/04/sales-purchase-registers-excel-gst-pa">ਪੰਜਾਬੀ</a></p>
+</div>
+<div class='ns-disclaimer' role='note'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'></circle><path d='M12 16v-4M12 8h.01'></path></svg>
+<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong> This article is for investor education only and is not investment advice or a recommendation of any scheme. Examples and figures are illustrative. Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017) and receives commission from AMCs on investments made through us. <a href='/p/disclaimer'>Full disclaimer</a>.</p>
+</div>
+<div class="ns-tags"><span>Filed under</span><a class="ns-chip" href="/search/label/Small%20Business">Small Business</a><a class="ns-chip" href="/search/label/Excel%20for%20Money">Excel for Money</a><a class="ns-chip" href="/search/label/GST">GST</a></div>
+<div class='ns-share'>
+<span class='ns-share__label'>Share</span>
+<button data-share='whatsapp' type='button'>WhatsApp</button>
+<button data-share='linkedin' type='button'>LinkedIn</button>
+<button data-share='x' type='button'>X</button>
+<button data-share='facebook' type='button'>Facebook</button>
+<button data-share='telegram' type='button'>Telegram</button>
+<button data-share='copy' type='button'>Copy link</button>
+<button data-share='native' type='button'>More&#8230;</button>
+</div>
+<nav aria-label="Pagination" class="ns-pager"><a class="ns-btn ns-btn--ghost" href="/2027/04/idcw-record-date-ex-nav-hi">&#8592; Newer article</a><a class="ns-btn ns-pager__older" href="/2027/04/monthly-profit-and-loss-excel-hi">Older article &#8594;</a></nav>
+</article>
+</div></div>
+</main>
+<aside aria-label='Sidebar' class='ns-side'>
+<div class='ns-box ns-aboutbox'>
+<div class='ns-aboutbox__top'>
+<span class='ns-avatar ns-avatar--lg'>LR</span>
+<div><strong>Love Rai</strong><span>AMFI Registered Mutual Fund Distributor</span></div>
+</div>
+<p>I write simple, jargon-free guides to help families understand mutual funds, SIPs and goal-based investing &#8212; so every decision is an informed one.</p>
+<span class='ns-arn'>ARN <b>354017</b></span>
+<a class='ns-btn ns-btn--block' href='/p/about'>More about me</a>
+</div>
+<div class='ns-box'>
+<h3 class='ns-box__title'>Quick calculator</h3>
+<div class='ns-calc' data-mode='sip'></div>
+</div>
+<div class='sidebar section' id='sidebar' name='Sidebar gadgets'><div class='widget Label' data-version='2' id='Label1'>
+<h3 class='title'>
+Labels
+</h3>
+<div class='widget-content list-label-widget-content'>
+<ul><li><a class="label-name" href="/search/label/Become%20an%20MFD">Become an MFD</a></li><li><a class="label-name" href="/search/label/Debt%20Funds">Debt Funds</a></li><li><a class="label-name" href="/search/label/Excel%20for%20Money">Excel for Money</a></li><li><a class="label-name" href="/search/label/Fixed%20Income">Fixed Income</a></li><li><a class="label-name" href="/search/label/GST">GST</a></li><li><a class="label-name" href="/search/label/Goal%20Planning">Goal Planning</a></li><li><a class="label-name" href="/search/label/Insurance">Insurance</a></li><li><a class="label-name" href="/search/label/Investor%20Awareness">Investor Awareness</a></li><li><a class="label-name" href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a></li><li><a class="label-name" href="/search/label/SIP">SIP</a></li><li><a class="label-name" href="/search/label/Small%20Business">Small Business</a></li><li><a class="label-name" href="/search/label/Tax%20Saving">Tax Saving</a></li><li><a class="label-name" href="/search/label/Wealthy">Wealthy</a></li><li><a class="label-name" href="/search/label/ZFunds">ZFunds</a></li></ul>
+</div>
+</div><div class='widget PopularPosts' data-version='2' id='PopularPosts1'>
+<h3 class='title'>
+Popular Posts
+</h3>
+<div class='widget-content'>
+<div role='feed'>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-beginners-guide-to'>What is a SIP? A beginner&#8217;s guide to systematic investing</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-beginners-guide-to'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-hindi'>SIP क&#2381;य&#2366; ह&#2376;? व&#2381;यवस&#2381;थ&#2367;त न&#2367;व&#2375;श क&#2368; श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-hindi'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/11/how-does-wealthys-returns-calculator-hi'>Wealthy र&#2367;टर&#2381;न क&#2376;लक&#2369;ल&#2375;टर: &#8377;500 म&#2306;थल&#2368; SIP क&#2368; 10 स&#2366;ल क&#2368; बढ&#2364;त समझ&#2375;&#2306;</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/11/how-does-wealthys-returns-calculator-hi'>
+<img alt='Image' sizes='72px' src='/img/c96422c7f9a83328.png' srcset='/img/a9eb79cf10dc9706.png 72w, /img/0a74a7c1b57d629e.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-bhojpuri'>SIP क&#2366; ह? न&#2367;यम&#2367;त न&#2367;व&#2375;श ख&#2366;त&#2367;र श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-bhojpuri'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div></div>
+</aside>
+</div>
+<!-- ===== Footer ===== -->
+<footer class='ns-footer'>
+<div class='ns-wrap'>
+<div class='ns-footer__grid'>
+<div>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-f' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-f)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<p>An investor-education initiative by Love Rai. Simple explanations of mutual funds, SIPs and goal-based investing for Indian families.</p>
+<span class='ns-arn'>AMFI Registered MFD &#183; ARN <b>354017</b></span>
+</div>
+<div>
+<h4>Learn</h4>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+</ul>
+</div>
+<div>
+<h4>Nivesh Sahayak</h4>
+<ul>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/terms-of-use'>Terms of Use</a></li>
+<li><a href='/p/editorial-policy'>Editorial Policy</a></li>
+<li><a href='/p/disclaimer'>Disclaimer & Disclosures</a></li>
+<li><a href='/p/privacy-policy'>Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4>Investor resources</h4>
+<ul>
+<li><a href='https://www.amfiindia.com/' rel='noopener' target='_blank'>AMFI India &#8212; verify ARN</a></li>
+<li><a href='https://www.mutualfundssahihai.com/' rel='noopener' target='_blank'>Mutual Funds Sahi Hai</a></li>
+<li><a href='https://investor.sebi.gov.in/' rel='noopener' target='_blank'>SEBI Investor Website</a></li>
+<li><a href='https://scores.sebi.gov.in/' rel='noopener' target='_blank'>SEBI SCORES (grievances)</a></li>
+<li><a href='https://smartodr.in/' rel='noopener' target='_blank'>SMART ODR Portal</a></li>
+</ul>
+</div>
+</div>
+<div class='ns-legal'>
+<p class='ns-legal__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+<p><strong>Disclosure:</strong> Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017). Nivesh Sahayak is an investor-education initiative. We are not a SEBI Registered Investment Adviser and do not provide investment advice. Content on this website is for general information and education only and must not be read as a recommendation to buy, sell or hold any scheme. Any examples, figures or returns shown are illustrative; past performance may or may not be sustained in future. As a distributor, we receive commission from Asset Management Companies (AMCs) on investments made through us. Investors should consider their own risk profile and read the Scheme Information Document before investing. <a href='/p/disclaimer'>Read the full disclaimer</a>.</p>
+<div class='ns-legal__bottom'>
+<span>&#169; <span class='ns-year'>2026</span> Nivesh Sahayak &#183; Love Rai, ARN-354017. All rights reserved.</span>
+<span><a href='/p/disclaimer'>Disclaimer</a> &#183; <a href='/p/privacy-policy'>Privacy</a> &#183; <a href='/p/contact'>Grievances</a></span>
+</div>
+</div>
+</div>
+</footer>
+<script>//<![CDATA[
+/* =========================================================
+   EDIT YOUR CONTACT DETAILS HERE
+   whatsapp : country code + number, digits only. e.g. '919876543210'
+   email    : e.g. 'hello@niveshsahayak.in'
+   Leave a value empty ('') to hide that button/link.
+   ========================================================= */
+window.NS_CONFIG = {
+  whatsapp: '919465955460',
+  email: 'loveraimfd@gmail.com',
+  photo: '/img/da332f2593742cab.jpg',
+social: {
+    instagram: 'https://www.instagram.com/loveraimfd',
+    facebook: 'https://www.facebook.com/loveraimfd',
+    x: 'https://www.x.com/loveraimfd',
+    linkedin: 'https://www.linkedin.com/in/loveraimfd',
+  }
+};
+//]]></script>
+<script src="/theme/fc5d7eec72.js"></script>
+<script>//<![CDATA[
+(function(){var u=(window.NS_CONFIG||{}).photo;if(!u)return;document.querySelectorAll('.ns-avatar').forEach(function(el){var i=document.createElement('img');i.src=u;i.alt='Love Rai';i.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%;display:block';i.onerror=function(){el.textContent='LR';};el.textContent='';el.style.overflow='hidden';el.appendChild(i);});})();
+//]]></script>
+<link rel="stylesheet" href="/theme/c95e25c4f9.css"/>
+<script src="/theme/2c51e44e29.js"></script>
+<!-- ===== Nivesh Sahayak &#183; Body code (loads ns.js from GitHub) &#8212; paste just BEFORE </body> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var A=window.NS_ASSETS; if(!A) return;
+  function load(src,fail){ var s=document.createElement('script'); s.src=src; s.async=false; if(fail) s.onerror=fail; document.body.appendChild(s); }
+  load(A.base+'ns.js?v='+A.v, function(){ load(A.backup+'ns.js'); });
+})();
+//]]>
+</script>
+<!-- ===== end body code ===== -->
+
+
+
+</body>
+</html>

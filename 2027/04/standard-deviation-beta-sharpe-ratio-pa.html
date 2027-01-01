@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html dir='ltr' lang="pa" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<!-- ==================================================================== Nivesh Sahayak &#8212; Custom Blogger Theme v1.0 For: Love Rai &#183; AMFI Registered Mutual Fund Distributor &#183; ARN-354017 Site: https://www.niveshsahayak.in Fonts: Plus Jakarta Sans, Inter, JetBrains Mono (Google Fonts) ==================================================================== -->
+<head>
+<script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.slice(0,-5)+location.search+location.hash)</script>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<title>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ | Nivesh Sahayak</title>
+<link rel="canonical" href="https://www.niveshsahayak.in/2027/04/standard-deviation-beta-sharpe-ratio-pa"/>
+<meta property="og:url" content="https://www.niveshsahayak.in/2027/04/standard-deviation-beta-sharpe-ratio-pa"/>
+<meta property="og:title" content="ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ | Nivesh Sahayak"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="description" content="ਫੰਡ ਫੈਕਟਸ਼ੀਟ &#x27;ਤੇ ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਦਾ ਮਤਲਬ, ਇਨ੍ਹਾਂ ਦਾ ਹਿਸਾਬ ਅਤੇ ਵਰਤੋਂ, ₹1 ਲੱਖ ਦੀ ਮਿਸਾਲ ਨਾਲ।"/>
+<meta property="og:description" content="ਫੰਡ ਫੈਕਟਸ਼ੀਟ &#x27;ਤੇ ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਦਾ ਮਤਲਬ, ਇਨ੍ਹਾਂ ਦਾ ਹਿਸਾਬ ਅਤੇ ਵਰਤੋਂ, ₹1 ਲੱਖ ਦੀ ਮਿਸਾਲ ਨਾਲ।"/>
+<meta property="og:image" content="https://assets.niveshsahayak.in/assets/posts/pa/125-standard-deviation-beta-sharpe-ratio-pa-cover.jpg"/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<!-- Chrome, Firefox OS and Opera -->
+<meta content='' name='theme-color'/>
+<!-- Windows Phone -->
+<meta content='' name='msapplication-navbutton-color'/>
+
+<link href='/favicon.ico' rel='icon' type='image/x-icon'/>
+
+
+
+
+
+
+
+
+
+
+
+
+<link href='data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;16&#39; fill=&#39;%230B3B5B&#39;/%3E%3Crect x=&#39;14&#39; y=&#39;38&#39; width=&#39;8&#39; height=&#39;12&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.35&#39;/%3E%3Crect x=&#39;28&#39; y=&#39;31&#39; width=&#39;8&#39; height=&#39;19&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.55&#39;/%3E%3Crect x=&#39;42&#39; y=&#39;24&#39; width=&#39;8&#39; height=&#39;26&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.85&#39;/%3E%3Cpath d=&#39;M12 36L25 25L33 31L49 15M40 15H49V24&#39; fill=&#39;none&#39; stroke=&#39;%23F5A524&#39; stroke-width=&#39;4&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
+<meta content='#0B3B5B' name='theme-color'/>
+
+
+<meta content='Love Rai' name='author'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap' rel='stylesheet'/>
+<script>//<![CDATA[
+  (function(){try{var t=localStorage.getItem('ns-theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  //]]></script>
+<link rel="stylesheet" href="/theme/8d4fea5d31.css"/>
+<style id='template-skin-1' type='text/css'>
+body#layout{background:#f4f6f9}
+body#layout .ns-topbar,body#layout .ns-header,body#layout .ns-hero,body#layout .ns-topics,body#layout .ns-box,body#layout .ns-footer,body#layout .ns-progress,body#layout .ns-skip{display:none}
+body#layout .ns-layout{display:flex;gap:16px;padding:16px}
+body#layout .ns-content{flex:2}
+body#layout .ns-side{flex:1}
+</style>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"Organization","name":"Nivesh Sahayak","url":"https://www.niveshsahayak.in/","description":"Investor education on mutual funds, SIPs and goal-based investing by Love Rai, AMFI Registered Mutual Fund Distributor (ARN-354017).","founder":{"@type":"Person","name":"Love Rai","jobTitle":"AMFI Registered Mutual Fund Distributor, ARN-354017"}}</script>
+<!-- ===== Nivesh Sahayak &#183; Head code (language + website files) &#8212; paste just BEFORE <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ", "datePublished": "2026-06-01T09:00:00+05:30", "inLanguage": "pa", "mainEntityOfPage": "https://www.niveshsahayak.in/2027/04/standard-deviation-beta-sharpe-ratio-pa", "image": "https://assets.niveshsahayak.in/assets/posts/pa/125-standard-deviation-beta-sharpe-ratio-pa-cover.jpg", "author": {"@type": "Person", "name": "Love Rai"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5935207738848708" crossorigin="anonymous"></script>
+</head> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var d=document.documentElement, l=null;
+  try{ l=localStorage.getItem('ns-lang'); }catch(e){}
+  var own={en:'en-IN',hi:'hi',pa:'pa',bho:'bho'};
+  if(l && own[l]){
+    d.setAttribute('lang', own[l]);
+    d.className+=' ns-l-'+l+(l==='en'?'':' ns-lang-pending');
+  } else if(l && /^tr:/.test(l)){
+    d.className+=' ns-l-tr';
+  }
+  // Fail-safe: never keep content hidden for more than 3 seconds
+  setTimeout(function(){ d.className=d.className.replace(' ns-lang-pending',''); },3000);
+})();
+//]]>
+</script>
+<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap' rel='stylesheet'/>
+<style>
+/*<![CDATA[*/
+/* Hide the server-rendered post list until it is filtered to the chosen language */
+html.ns-lang-pending .ns-grid, html.ns-lang-pending .ns-pager, html.ns-lang-pending #PopularPosts1 .widget-content{visibility:hidden}
+/* Indian-script fonts */
+html.ns-l-hi, html.ns-l-bho{--font:'Inter','Noto Sans Devanagari',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Devanagari','Inter',system-ui,sans-serif}
+html.ns-l-pa{--font:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Gurmukhi','Inter',system-ui,sans-serif}
+[lang=hi],[lang=bho]{font-family:'Inter','Noto Sans Devanagari',system-ui,sans-serif}
+[lang=pa]{font-family:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif}
+html.ns-l-hi body, html.ns-l-pa body, html.ns-l-bho body{line-height:1.7}
+/* Letter-spacing breaks Hindi/Punjabi letter joins */
+html.ns-l-hi *, html.ns-l-pa *, html.ns-l-bho *{letter-spacing:0!important}
+/* Language & pairing labels are for the system only — never show them to readers */
+a[href*="/search/label/lang-"], a[href*="/search/label/pair-"],
+li:has(> a[href*="/search/label/lang-"]), li:has(> a[href*="/search/label/pair-"]){display:none!important}
+/*]]>*/
+</style>
+<script>
+//<![CDATA[
+/* Website files live on GitHub: github.com/raimayank7/niveshsahayak-theme
+   Main address: assets.niveshsahayak.in · backup: jsDelivr. The version number changes every 10 minutes so updates reach visitors quickly. */
+window.NS_ASSETS={base:'https://assets.niveshsahayak.in/assets/',backup:'https://cdn.jsdelivr.net/gh/raimayank7/niveshsahayak-theme@main/assets/',v:Math.floor(Date.now()/6e5)};
+document.write('<link rel="stylesheet" id="ns-css" href="'+NS_ASSETS.base+'ns.css?v='+NS_ASSETS.v+'" onerror="this.onerror=null;this.href=NS_ASSETS.backup+&#39;ns.css&#39;"/>');
+//]]>
+</script>
+<!-- ===== end head code ===== -->
+<noscript></noscript>
+
+
+
+</head>
+<body class='is-post'>
+<a class='ns-skip' href='#ns-main'>Skip to content</a>
+<div class='ns-progress' id='ns-progress'></div>
+<!-- ===== Compliance bar (keep visible: AMFI requires ARN display) ===== -->
+<div class='ns-topbar'>
+<div class='ns-wrap'>
+<span><span class='ns-badge-dot'></span>AMFI Registered Mutual Fund Distributor &#183; <strong>ARN-354017</strong></span>
+<span class='ns-topbar__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span>
+</div>
+</div>
+<!-- ===== Header ===== -->
+<header class='ns-header' id='ns-header'>
+<div class='ns-wrap ns-header__in'>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-h' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-h)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<nav aria-label='Main' class='ns-nav' id='ns-nav'>
+<!-- ===== NAV START &#8212; edit your menu links here ===== -->
+<ul>
+<li><a href='/'>Home</a></li>
+<li>
+<button aria-expanded='false' class='ns-nav__dd' type='button'>Learn <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M6 9l6 6 6-6'></path></svg></button>
+<div class='ns-dd'>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP & Systematic Investing</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving & ELSS</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+<li><a href='/search/label/Investor%20Awareness'>Investor Awareness</a></li>
+</ul>
+</div>
+</li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+</ul>
+<!-- ===== NAV END ===== -->
+</nav>
+<div class='ns-actions'>
+<button aria-controls='ns-search' aria-expanded='false' aria-label='Search' class='ns-icon-btn' id='ns-search-btn' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg></button>
+<button aria-label='Toggle dark mode' class='ns-icon-btn' id='ns-theme' type='button'><svg aria-hidden='true' class='ns-i-moon' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'></path></svg><svg aria-hidden='true' class='ns-i-sun' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4'></circle><path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path></svg></button>
+<a class='ns-btn ns-btn--sm ns-hide-sm' href='/p/contact'>Talk to us</a>
+<button aria-controls='ns-nav' aria-expanded='false' aria-label='Open menu' class='ns-icon-btn ns-burger' id='ns-burger' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M3 6h18M3 12h18M3 18h18'></path></svg></button>
+</div>
+</div>
+<div class='ns-search' hidden='hidden' id='ns-search'>
+<form action='/search' class='ns-wrap ns-search__form' method='get' role='search'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg>
+<input aria-label='Search articles' autocomplete='off' name='q' placeholder='Search articles — e.g. ELSS, SIP, NAV, exit load…' type='search'/>
+<button class='ns-btn' type='submit'>Search</button>
+</form>
+</div>
+</header>
+<div class='ns-wrap ns-layout' id='ns-main'>
+<main class='ns-content'>
+<div class='ns-main section' id='main' name='Main posts'><div class='widget Blog' data-version='2' id='Blog1'>
+<article class='ns-article'>
+<nav aria-label="Breadcrumb" class="ns-crumbs"><a href="/">Home</a><span>/</span><a href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a><span>/</span><span aria-current="page" class="ns-crumbs__cur">ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ</span></nav>
+<header class='ns-article__head'>
+<h1 class='ns-article__title'>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ</h1>
+<div class='ns-byline'>
+<span class='ns-avatar'>LR</span>
+<div class='ns-byline__who'><strong>Love Rai</strong><span>AMFI Registered MFD &#183; ARN-354017</span></div>
+<div class='ns-byline__meta'>
+<time datetime="2026-06-01T09:00:00+05:30">June 01, 2026</time>
+<span class='ns-dot'></span>
+<span class='ns-readtime'>Article</span>
+</div>
+</div>
+</header>
+<details class='ns-toc' hidden='hidden' open='open'><summary>In this article</summary><ol></ol></details>
+<div class='ns-prose post-body entry-content' id='post-body-5504414766680705284'>
+<p>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਜੋਖਮ ਦੇ ਤਿੰਨ ਅੰਕੜੇ ਹਨ ਜੋ ਤੁਹਾਨੂੰ ਜ਼ਿਆਦਾਤਰ ਇਕੁਇਟੀ ਫੰਡਾਂ ਦੀਆਂ ਫੈਕਟਸ਼ੀਟਾਂ 'ਤੇ ਮਿਲਣਗੇ। ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਦੱਸਦਾ ਹੈ ਕਿ ਫੰਡ ਦੇ ਰਿਟਰਨ ਆਪਣੀ ਔਸਤ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕਿੰਨਾ ਉੱਪਰ-ਹੇਠਾਂ ਹੁੰਦੇ ਹਨ। ਬੀਟਾ ਦੱਸਦਾ ਹੈ ਕਿ ਜਦੋਂ ਬੈਂਚਮਾਰਕ ਹਿੱਲਦਾ ਹੈ ਤਾਂ ਫੰਡ ਕਿੰਨੀ ਜ਼ੋਰ ਨਾਲ ਹਿੱਲਦਾ ਹੈ। ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਦੱਸਦਾ ਹੈ ਕਿ ਫੰਡ ਨੇ ਤੁਹਾਨੂੰ ਜਿੰਨਾ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਝਲਾਇਆ, ਉਸ ਦੀ ਹਰ ਇਕਾਈ ਬਦਲੇ ਕਿੰਨਾ ਵਾਧੂ ਰਿਟਰਨ ਕਮਾਇਆ। ਜੇ ਇਨ੍ਹਾਂ ਨੂੰ ਇਕੱਠਿਆਂ, ਅਤੇ ਸਿਰਫ਼ ਮਿਲਦੇ-ਜੁਲਦੇ ਫੰਡਾਂ ਦੀ ਤੁਲਨਾ ਲਈ ਵਰਤਿਆ ਜਾਵੇ, ਤਾਂ ਇਹ ਸਿਰਫ਼ ਰਿਟਰਨ ਨਾਲੋਂ ਕਿਤੇ ਵੱਧ ਦੱਸਦੇ ਹਨ।</p>
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/pa/125-standard-deviation-beta-sharpe-ratio-pa-cover.jpg" alt="ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ" width="1200" height="630" style="max-width:100%;height:auto" loading="lazy"></div>
+
+<h2>ਸਿਰਫ਼ ਰਿਟਰਨ ਕਾਫ਼ੀ ਕਿਉਂ ਨਹੀਂ</h2>
+<p>ਦੋ ਫੰਡ ਤਿੰਨ ਸਾਲਾਂ ਵਿੱਚ ਦੋਵੇਂ 12% ਸਾਲਾਨਾ ਦਿਖਾ ਸਕਦੇ ਹਨ। ਇੱਕ ਹੌਲੀ-ਹੌਲੀ ਲਗਾਤਾਰ ਚੜ੍ਹਿਆ ਹੋ ਸਕਦਾ ਹੈ; ਦੂਜਾ ਇੱਕ ਦੌਰ ਵਿੱਚ 25% ਡਿੱਗ ਕੇ ਫਿਰ ਤੇਜ਼ੀ ਨਾਲ ਵਾਪਸ ਆਇਆ ਹੋ ਸਕਦਾ ਹੈ। ਕਾਗ਼ਜ਼ 'ਤੇ ਦੋਵੇਂ ਇੱਕੋ ਜਿਹੇ ਦਿਸਦੇ ਹਨ। ਅਸਲ ਜ਼ਿੰਦਗੀ ਵਿੱਚ, ਦੂਜਾ ਉਹ ਫੰਡ ਹੈ ਜਿਸ ਨੂੰ ਲੋਕ ਘਬਰਾ ਕੇ ਸਭ ਤੋਂ ਹੇਠਲੇ ਪੱਧਰ 'ਤੇ ਵੇਚ ਦਿੰਦੇ ਹਨ।</p>
+<p>ਜੋਖਮ ਦੇ ਰੇਸ਼ੋ ਸਿਰਫ਼ ਮੰਜ਼ਿਲ ਨਹੀਂ, ਸਗੋਂ ਸਫ਼ਰ ਨੂੰ ਫੜਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਹਨ। ਇਹ ਪਿੱਛੇ ਵੇਖਣ ਵਾਲੇ ਹਨ: ਇਹ ਦੱਸਦੇ ਹਨ ਕਿ ਫੰਡ ਨੇ ਪਿਛਲੇ ਕਿਸੇ ਸਮੇਂ ਵਿੱਚ, ਆਮ ਤੌਰ 'ਤੇ ਪਿਛਲੇ ਤਿੰਨ ਸਾਲਾਂ ਵਿੱਚ, ਕਿਵੇਂ ਵਿਹਾਰ ਕੀਤਾ। ਇਹ ਅੱਗੇ ਕੀ ਹੋਵੇਗਾ, ਇਸ ਦੀ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ ਕਰਦੇ। ਇਹ ਫੈਕਟਸ਼ੀਟ 'ਤੇ ਕਿੱਥੇ ਹੁੰਦੇ ਹਨ, ਇਹ <a href="/2026/12/how-to-read-mutual-fund-factsheet-pa">ਮਿਊਚੁਅਲ ਫੰਡ ਫੈਕਟਸ਼ੀਟ ਕਿਵੇਂ ਪੜ੍ਹੀਏ</a> ਵਿੱਚ ਦਿਖਾਇਆ ਗਿਆ ਹੈ।</p>
+
+<h2>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ: ਸਫ਼ਰ ਕਿੰਨਾ ਝਟਕਿਆਂ ਵਾਲਾ ਰਿਹਾ</h2>
+<p>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਮਾਪਦਾ ਹੈ ਕਿ ਫੰਡ ਦੇ ਰਿਟਰਨ ਆਮ ਤੌਰ 'ਤੇ ਆਪਣੀ ਔਸਤ ਤੋਂ ਕਿੰਨੀ ਦੂਰ ਤੱਕ ਖਿੰਡੇ ਰਹੇ ਹਨ। AMFI ਦੀ ਨਿਵੇਸ਼ਕ-ਸਿੱਖਿਆ ਸਮੱਗਰੀ ਇਸ ਨੂੰ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਕਹਿੰਦੀ ਹੈ: ਵੱਧ ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਦਾ ਮਤਲਬ ਹੈ ਪ੍ਰਦਰਸ਼ਨ ਦੀ ਚੌੜੀ ਰੇਂਜ, ਯਾਨੀ ਵੱਧ ਉਤਾਰ-ਚੜ੍ਹਾਅ।</p>
+<h3>ਇੱਕ ਛੋਟਾ ਹਿਸਾਬ</h3>
+<p>ਮੰਨ ਲਓ ਕਿਸੇ ਫੰਡ ਦੇ ਪੰਜ ਸਾਲਾਂ ਦੇ ਸਾਲਾਨਾ ਰਿਟਰਨ 10%, -5%, 20%, 15% ਅਤੇ 10% ਸਨ (ਮੰਨੇ ਹੋਏ, ਸਿਰਫ਼ ਸਮਝਾਉਣ ਲਈ)। ਔਸਤ 10% ਹੈ। ਔਸਤ ਤੋਂ ਫ਼ਰਕ 0, -15, +10, +5 ਅਤੇ 0 ਹਨ। ਇਨ੍ਹਾਂ ਦੇ ਵਰਗ ਕੱਢੋ, ਜੋੜੋ, ਸਾਲਾਂ ਦੀ ਗਿਣਤੀ ਤੋਂ ਇੱਕ ਘੱਟ ਨਾਲ ਭਾਗ ਦਿਓ, ਅਤੇ ਵਰਗਮੂਲ ਕੱਢੋ। ਜਵਾਬ ਲਗਭਗ 9.4% ਆਉਂਦਾ ਹੈ।</p>
+<p>Excel ਵਿੱਚ, ਜੇ ਪੰਜੇ ਰਿਟਰਨ ਸੈੱਲ B2 ਤੋਂ B6 ਵਿੱਚ ਹਨ, ਤਾਂ ਫ਼ਾਰਮੂਲਾ ਹੈ <code>=STDEV.S(B2:B6)</code>।</p>
+<p>ਫੈਕਟਸ਼ੀਟਾਂ ਪੰਜ ਸਾਲਾਨਾ ਅੰਕੜੇ ਨਹੀਂ ਵਰਤਦੀਆਂ। AMFI ਦੀਆਂ ਫੈਕਟਸ਼ੀਟ ਗਾਈਡਲਾਈਨਾਂ ਮਹੀਨਾਵਾਰ ਰਿਟਰਨਾਂ ਤੋਂ ਕੰਮ ਕਰਦੀਆਂ ਹਨ, ਇਕੁਇਟੀ ਫੰਡਾਂ ਲਈ ਆਮ ਤੌਰ 'ਤੇ ਪਿਛਲੇ 36 ਮਹੀਨਿਆਂ ਦੇ ਅੰਤ ਵਾਲੇ ਅੰਕੜੇ, ਅਤੇ ਕਈ ਫੈਕਟਸ਼ੀਟਾਂ ਨਤੀਜਾ ਸਾਲਾਨਾ (ਐਨੁਅਲਾਈਜ਼ਡ) ਅੰਕੜੇ ਵਜੋਂ ਦਿਖਾਉਂਦੀਆਂ ਹਨ।</p>
+<h3>ਇਸ ਨੂੰ ਕਿਵੇਂ ਪੜ੍ਹੀਏ</h3>
+<p>ਇਸ ਨੂੰ ਸਮਝਣ ਦਾ ਇੱਕ ਮੋਟਾ ਤਰੀਕਾ: ਕਈ ਸਾਲਾਂ ਵਿੱਚ ਰਿਟਰਨ ਔਸਤ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਇੱਕ ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਦੇ ਅੰਦਰ ਰਹਿੰਦਾ ਹੈ। 12% ਔਸਤ ਅਤੇ 15% ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਵਾਲਾ ਫੰਡ ਆਸਾਨੀ ਨਾਲ ਲਗਭਗ -3% ਤੋਂ +27% ਤੱਕ ਦੇ ਸਾਲ ਵੇਖ ਸਕਦਾ ਹੈ। ਅਸਲ ਬਾਜ਼ਾਰਾਂ ਵਿੱਚ ਇਸ ਸੌਖੀ ਤਸਵੀਰ ਨਾਲੋਂ ਵੱਧ ਅਤਿ ਵਾਲੇ ਸਾਲ ਆਉਂਦੇ ਹਨ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਇੱਕ ਅੰਦਾਜ਼ਾ ਸਮਝੋ, ਵਾਅਦਾ ਨਹੀਂ।</p>
+<p>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਉੱਪਰ ਵੱਲ ਦੇ ਉਛਾਲ ਨੂੰ ਵੀ "ਜੋਖਮ" ਗਿਣਦਾ ਹੈ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਸਫ਼ਰ ਕਿੰਨਾ ਝਟਕਿਆਂ ਵਾਲਾ ਸੀ, ਇਹ ਨਹੀਂ ਕਿ ਝਟਕੇ ਚੰਗੇ ਸਨ ਜਾਂ ਮਾੜੇ।</p>
+
+<h2>ਬੀਟਾ: ਫੰਡ ਆਪਣੇ ਬਾਜ਼ਾਰ ਨਾਲ ਕਿਵੇਂ ਹਿੱਲਦਾ ਹੈ</h2>
+<p>ਬੀਟਾ ਫੰਡ ਦੇ ਮਹੀਨਾਵਾਰ ਰਿਟਰਨਾਂ ਦੀ ਤੁਲਨਾ ਉਸ ਦੇ ਬੈਂਚਮਾਰਕ ਦੇ ਮਹੀਨਾਵਾਰ ਰਿਟਰਨਾਂ ਨਾਲ ਕਰਦਾ ਹੈ। AMFI ਦੀ ਵਿਆਖਿਆ:</p>
+<ul>
+<li><strong>ਬੀਟਾ 1:</strong> ਫੰਡ ਆਮ ਤੌਰ 'ਤੇ ਬਾਜ਼ਾਰ ਦੇ ਨਾਲ-ਨਾਲ ਚੱਲਦਾ ਹੈ।</li>
+<li><strong>ਬੀਟਾ 1 ਤੋਂ ਵੱਧ:</strong> ਫੰਡ ਬਾਜ਼ਾਰ ਨਾਲੋਂ ਵੱਧ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਵਾਲਾ ਰਿਹਾ ਹੈ। 1.2 ਦਾ ਬੀਟਾ ਦੱਸਦਾ ਹੈ ਕਿ ਬੈਂਚਮਾਰਕ 10% ਹਿੱਲੇ ਤਾਂ ਫੰਡ ਲਗਭਗ 12% ਹਿੱਲਦਾ ਹੈ।</li>
+<li><strong>ਬੀਟਾ 1 ਤੋਂ ਘੱਟ:</strong> ਫੰਡ ਬਾਜ਼ਾਰ ਨਾਲੋਂ ਘੱਟ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਵਾਲਾ ਰਿਹਾ ਹੈ। 0.8 ਦਾ ਬੀਟਾ ਲਗਭਗ 8% ਦੀ ਹਿਲਜੁਲ ਦੱਸਦਾ ਹੈ।</li>
+</ul>
+<p>ਬੀਟਾ ਜੋਖਮ ਦਾ ਸਿਰਫ਼ ਉਹ ਹਿੱਸਾ ਮਾਪਦਾ ਹੈ ਜੋ ਪੂਰੇ ਬਾਜ਼ਾਰ ਤੋਂ ਆਉਂਦਾ ਹੈ, ਜਿਸ ਨੂੰ ਅਕਸਰ ਸਿਸਟੇਮੈਟਿਕ ਜੋਖਮ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਕੁਝ ਵੱਡੇ, ਵੱਖਰੇ ਦਾਅ ਲਾਉਣ ਵਾਲੇ ਫੰਡ ਦਾ ਬੀਟਾ ਮਾਮੂਲੀ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਫਿਰ ਵੀ ਉਸ ਦਾ ਵਿਹਾਰ ਅਣਕਿਆਸਿਆ ਹੋ ਸਕਦਾ ਹੈ। ਬੀਟਾ ਓਨਾ ਹੀ ਅਰਥਪੂਰਨ ਹੈ ਜਿੰਨਾ ਉਹ ਬੈਂਚਮਾਰਕ ਜਿਸ ਨਾਲ ਇਸ ਨੂੰ ਮਾਪਿਆ ਗਿਆ; ਸਮਾਲ ਕੈਪ ਫੰਡ ਦੇ ਬੀਟਾ ਦੀ ਲਾਰਜ ਕੈਪ ਇੰਡੈਕਸ ਨਾਲ ਤੁਲਨਾ ਬਹੁਤ ਘੱਟ ਦੱਸਦੀ ਹੈ।</p>
+
+<h2>ਸ਼ਾਰਪ ਰੇਸ਼ੋ: ਜੋਖਮ ਦੀ ਹਰ ਇਕਾਈ 'ਤੇ ਰਿਟਰਨ</h2>
+<p>ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਇੱਕ ਜਾਇਜ਼ ਸਵਾਲ ਦਾ ਜਵਾਬ ਦਿੰਦਾ ਹੈ: ਕੀ ਵਾਧੂ ਰਿਟਰਨ ਵਾਧੂ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਦੇ ਲਾਇਕ ਸੀ? AMFI ਦੀਆਂ ਫੈਕਟਸ਼ੀਟ ਗਾਈਡਲਾਈਨਾਂ ਵਿੱਚ ਫ਼ਾਰਮੂਲਾ ਇਹ ਹੈ:</p>
+<p><code>Sharpe ratio = (Fund return - Risk-free rate) / Standard deviation</code></p>
+<p>ਰਿਸਕ-ਫ੍ਰੀ ਰੇਟ ਉਹ ਰਿਟਰਨ ਹੈ ਜੋ ਤੁਸੀਂ ਲਗਭਗ ਕੋਈ ਜੋਖਮ ਲਏ ਬਿਨਾਂ ਕਮਾ ਸਕਦੇ ਸੀ। AMFI ਦੀਆਂ ਗਾਈਡਲਾਈਨਾਂ ਫੰਡ ਹਾਊਸਾਂ ਨੂੰ ਇੱਕੋ ਜਿਹਾ ਰਿਸਕ-ਫ੍ਰੀ ਰੇਟ ਵਰਤਣ ਅਤੇ ਉਸ ਨੂੰ ਫੈਕਟਸ਼ੀਟ 'ਤੇ ਦੱਸਣ ਲਈ ਕਹਿੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਵੱਖ-ਵੱਖ ਫੰਡ ਹਾਊਸਾਂ ਦੇ ਫੰਡਾਂ ਦੀ ਤੁਲਨਾ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚੋ ਕਿ ਕਿਹੜੀ ਦਰ ਵਰਤੀ ਗਈ।</p>
+<p>ਵੱਧ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਦੀ ਹਰ ਇਕਾਈ ਬਦਲੇ ਵੱਧ ਰਿਟਰਨ ਕਮਾਇਆ ਗਿਆ। ਨੈਗੇਟਿਵ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਉਸ ਸਮੇਂ ਵਿੱਚ ਫੰਡ ਨੇ ਰਿਸਕ-ਫ੍ਰੀ ਰੇਟ ਤੋਂ ਵੀ ਮਾੜਾ ਕੀਤਾ।</p>
+
+<h2>ਮਿਸਾਲ: ਦੋ ਫੰਡ, ਹਰੇਕ ਵਿੱਚ ₹1 ਲੱਖ</h2>
+<p>ਨੇਹਾ (ਇੱਕ ਉਦਾਹਰਣ ਨਿਵੇਸ਼ਕ) ਇੱਕੋ ਸ਼੍ਰੇਣੀ ਅਤੇ ਇੱਕੋ ਬੈਂਚਮਾਰਕ ਵਾਲੇ ਦੋ ਫੰਡਾਂ ਦੀ ਤੁਲਨਾ ਕਰ ਰਹੀ ਹੈ। ਸਾਰੇ ਅੰਕੜੇ ਮੰਨੇ ਹੋਏ ਹਨ, ਸਿਰਫ਼ ਸਮਝਾਉਣ ਲਈ, ਅਤੇ ਕਿਸੇ ਅਸਲ ਫੰਡ ਦੇ ਨਹੀਂ ਹਨ।</p>
+<table>
+<thead><tr><th>ਮਾਪ</th><th>ਫੰਡ A</th><th>ਫੰਡ B</th></tr></thead>
+<tbody>
+<tr><td>ਰਿਟਰਨ, ਪਿਛਲੇ 3 ਸਾਲ (ਸਾਲਾਨਾ)</td><td>14%</td><td>12%</td></tr>
+<tr><td>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ</td><td>15%</td><td>10%</td></tr>
+<tr><td>ਬੀਟਾ</td><td>1.10</td><td>0.85</td></tr>
+<tr><td>ਵਰਤਿਆ ਗਿਆ ਰਿਸਕ-ਫ੍ਰੀ ਰੇਟ</td><td>6.5%</td><td>6.5%</td></tr>
+<tr><td>ਸ਼ਾਰਪ ਰੇਸ਼ੋ</td><td>(14 - 6.5) / 15 = 0.50</td><td>(12 - 6.5) / 10 = 0.55</td></tr>
+</tbody>
+</table>
+<p>ਫੰਡ A ਨੇ ਵੱਧ ਕਮਾਇਆ, ਪਰ ਉੱਥੇ ਪਹੁੰਚਣ ਲਈ ਉਹ ਕਿਤੇ ਵੱਧ ਉੱਪਰ-ਹੇਠਾਂ ਹੋਇਆ। ਫੰਡ B ਨੇ ਬਹੁਤ ਛੋਟੇ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਨਾਲ ਥੋੜ੍ਹਾ ਘੱਟ ਕਮਾਇਆ, ਇਸ ਲਈ ਉਸ ਦਾ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਥੋੜ੍ਹਾ ਵੱਧ ਹੈ।</p>
+<p>ਹੁਣ ਇੱਕ ਅਜਿਹੇ ਮਹੀਨੇ ਦੀ ਕਲਪਨਾ ਕਰੋ ਜਿਸ ਵਿੱਚ ਬੈਂਚਮਾਰਕ 10% ਡਿੱਗਦਾ ਹੈ। ਸਿਰਫ਼ ਬੀਟਾ ਦੇ ਹਿਸਾਬ ਨਾਲ, ਫੰਡ A ਵਿੱਚ ਨੇਹਾ ਦੇ ₹1,00,000 ਲਗਭਗ ₹11,000 ਘਟ ਸਕਦੇ ਹਨ, ਜਦਕਿ ਫੰਡ B ਵਿੱਚ ₹1,00,000 ਲਗਭਗ ₹8,500 ਘਟ ਸਕਦੇ ਹਨ। ਇਹ ਪਿਛਲੇ ਵਿਹਾਰ 'ਤੇ ਅਧਾਰਿਤ ਮੋਟੇ ਅੰਦਾਜ਼ੇ ਹਨ, ਗਾਰੰਟੀ ਨਹੀਂ। ਅਸਲ ਗਿਰਾਵਟ ਵੱਧ ਜਾਂ ਘੱਟ ਹੋ ਸਕਦੀ ਹੈ।</p>
+<p>ਨੇਹਾ ਲਈ ਕਿਹੜਾ ਫੰਡ ਠੀਕ ਹੈ? ਜੇ ਉਹ ਜਾਣਦੀ ਹੈ ਕਿ ₹11,000 ਦੀ ਗਿਰਾਵਟ ਨਾਲ ਉਸ ਦੀ ਨੀਂਦ ਉੱਡ ਜਾਵੇਗੀ ਅਤੇ ਉਹ ਵੇਚ ਸਕਦੀ ਹੈ, ਤਾਂ ਫੰਡ B ਦਾ ਸ਼ਾਂਤ ਸਫ਼ਰ ਉਸ ਲਈ ਬਿਹਤਰ ਹੋ ਸਕਦਾ ਹੈ, ਭਾਵੇਂ ਉਸ ਦਾ ਦਿਸਦਾ ਰਿਟਰਨ ਘੱਟ ਹੋਵੇ। ਜੇ ਉਸ ਦਾ ਟੀਚਾ 15 ਸਾਲ ਦੂਰ ਹੈ ਅਤੇ ਉਹ ਗਿਰਾਵਟਾਂ ਝੱਲ ਸਕਦੀ ਹੈ, ਤਾਂ ਦੋਵਾਂ ਵਿਚਲਾ ਫ਼ਰਕ ਨਿਵੇਸ਼ ਵਿੱਚ ਟਿਕੇ ਰਹਿਣ ਨਾਲੋਂ ਘੱਟ ਮਹੱਤਵਪੂਰਨ ਹੈ।</p>
+
+<h2>ਇਨ੍ਹਾਂ ਅੰਕੜਿਆਂ ਨੂੰ ਸਮਝਦਾਰੀ ਨਾਲ ਕਿਵੇਂ ਵਰਤੀਏ</h2>
+<ol>
+<li><strong>ਬਰਾਬਰ ਵਾਲਿਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।</strong> ਸਿਰਫ਼ ਇੱਕੋ ਸ਼੍ਰੇਣੀ ਅਤੇ ਮਿਲਦੇ-ਜੁਲਦੇ ਬੈਂਚਮਾਰਕ ਵਾਲੇ ਫੰਡਾਂ ਦੀ, ਅਤੇ ਇੱਕੋ ਸਮੇਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।</li>
+<li><strong>ਤਿੰਨਾਂ ਨੂੰ ਇਕੱਠਿਆਂ ਵੇਖੋ।</strong> ਵੱਧ ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਅਤੇ ਉੱਚੇ ਬੀਟਾ ਨਾਲ ਵੱਧ ਰਿਟਰਨ ਵਾਲਾ ਫੰਡ, ਘੱਟ ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਨਾਲ ਵੱਧ ਰਿਟਰਨ ਵਾਲੇ ਫੰਡ ਤੋਂ ਵੱਖਰਾ ਹੈ।</li>
+<li><strong>ਸਮਾਂ ਜਾਂਚੋ।</strong> ਤਿੰਨ ਸਾਲਾਂ ਵਿੱਚ ਬਾਜ਼ਾਰ ਦਾ ਕੋਈ ਇੱਕ ਅਸਧਾਰਨ ਦੌਰ ਸ਼ਾਮਲ ਹੋ ਸਕਦਾ ਹੈ। ਤੇਜ਼ ਤੇਜ਼ੀ ਤੋਂ ਬਾਅਦ ਸ਼ਾਨਦਾਰ ਦਿਸਦਾ ਰੇਸ਼ੋ ਛੇਤੀ ਬਦਲ ਸਕਦਾ ਹੈ।</li>
+<li><strong>ਇਨ੍ਹਾਂ ਨੂੰ ਇਕੱਲਿਆਂ ਨਾ ਵਰਤੋ।</strong> ਇਨ੍ਹਾਂ ਨੂੰ ਰੋਲਿੰਗ ਰਿਟਰਨ ਅਤੇ ਬੈਂਚਮਾਰਕ ਦੀ ਤੁਲਨਾ ਨਾਲ ਜੋੜੋ, ਜਿਵੇਂ <a href="/2026/12/how-to-judge-fund-performance-pa">ਫੰਡ ਦੇ ਪ੍ਰਦਰਸ਼ਨ ਨੂੰ ਕਿਵੇਂ ਪਰਖੀਏ</a> ਵਿੱਚ ਦੱਸਿਆ ਗਿਆ ਹੈ।</li>
+<li><strong>ਰਿਸਕੋਮੀਟਰ ਯਾਦ ਰੱਖੋ।</strong> ਇਕੁਇਟੀ ਫੰਡਾਂ ਲਈ SEBI ਦਾ ਰਿਸਕੋਮੀਟਰ ਹੋਰ ਕਾਰਕਾਂ ਦੇ ਨਾਲ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਨੂੰ ਵੀ ਧਿਆਨ ਵਿੱਚ ਰੱਖਦਾ ਹੈ; ਵੇਖੋ <a href="/2026/12/mutual-fund-riskometer-explained-pa">ਰਿਸਕੋਮੀਟਰ ਦੀ ਸਮਝ</a>।</li>
+</ol>
+<table>
+<thead><tr><th>ਰੇਸ਼ੋ</th><th>ਸੌਖਾ ਮਤਲਬ</th><th>ਆਮ ਤੌਰ 'ਤੇ ਬਿਹਤਰ ਜਦੋਂ</th><th>ਮੁੱਖ ਕਮੀ</th></tr></thead>
+<tbody>
+<tr><td>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ</td><td>ਰਿਟਰਨ ਕਿੰਨੇ ਉੱਪਰ-ਹੇਠਾਂ ਹੋਏ</td><td>ਮਿਲਦੇ-ਜੁਲਦੇ ਰਿਟਰਨ ਲਈ ਘੱਟ</td><td>ਉੱਪਰ ਵੱਲ ਦੇ ਉਛਾਲ ਨੂੰ ਵੀ ਜੋਖਮ ਮੰਨਦਾ ਹੈ</td></tr>
+<tr><td>ਬੀਟਾ</td><td>ਬੈਂਚਮਾਰਕ ਪ੍ਰਤੀ ਸੰਵੇਦਨਸ਼ੀਲਤਾ</td><td>ਤੁਹਾਡੀ ਸਹਿਜਤਾ 'ਤੇ ਨਿਰਭਰ; 1 ਤੋਂ ਘੱਟ ਸ਼ਾਂਤ ਹੈ</td><td>ਉਨ੍ਹਾਂ ਜੋਖਮਾਂ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਦਾ ਹੈ ਜੋ ਪੂਰੇ ਬਾਜ਼ਾਰ ਦੇ ਨਹੀਂ</td></tr>
+<tr><td>ਸ਼ਾਰਪ ਰੇਸ਼ੋ</td><td>ਉਤਾਰ-ਚੜ੍ਹਾਅ ਦੀ ਹਰ ਇਕਾਈ 'ਤੇ ਵਾਧੂ ਰਿਟਰਨ</td><td>ਵੱਧ</td><td>ਸਮੇਂ ਅਤੇ ਵਰਤੇ ਗਏ ਰਿਸਕ-ਫ੍ਰੀ ਰੇਟ 'ਤੇ ਨਿਰਭਰ</td></tr>
+</tbody>
+</table>
+<p>ਕੁਝ ਫੈਕਟਸ਼ੀਟਾਂ ਇਨਫਰਮੇਸ਼ਨ ਰੇਸ਼ੋ ਵੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ, ਜੋ ਫੰਡ ਦੇ ਬੈਂਚਮਾਰਕ ਤੋਂ ਵਾਧੂ ਰਿਟਰਨ ਦੀ ਤੁਲਨਾ ਇਸ ਨਾਲ ਕਰਦਾ ਹੈ ਕਿ ਉਸ ਨੇ ਉਹ ਵਾਧੂ ਰਿਟਰਨ ਕਿੰਨੀ ਲਗਾਤਾਰਤਾ ਨਾਲ ਕਮਾਇਆ। ਪਾਜ਼ੀਟਿਵ ਅੰਕੜੇ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਇਸ ਮਾਪ 'ਤੇ ਫੰਡ ਨੇ ਆਪਣੇ ਬੈਂਚਮਾਰਕ ਨੂੰ ਪਛਾੜਿਆ; ਨੈਗੇਟਿਵ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਉਹ ਪਿੱਛੇ ਰਿਹਾ। ਬਾਜ਼ਾਰ ਦਾ ਜੋਖਮ ਅਤੇ ਫੰਡ ਦੇ ਹੋਰ ਜੋਖਮ <a href="/2027/01/eight-risks-in-mutual-fund-pa">ਮਿਊਚੁਅਲ ਫੰਡ ਦੇ ਅੱਠ ਜੋਖਮ</a> ਵਿੱਚ ਸਮਝਾਏ ਗਏ ਹਨ।</p>
+
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/pa/125-standard-deviation-beta-sharpe-ratio-pa-takeaways.jpg" alt="ਮੁੱਖ ਗੱਲਾਂ: ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ, ਬੀਟਾ ਅਤੇ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ" width="1080" height="1134" style="max-width:100%;height:auto" loading="lazy"></div>
+<h2>ਮੁੱਖ ਗੱਲਾਂ</h2>
+<ul>
+<li>ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਦੱਸਦਾ ਹੈ ਕਿ ਫੰਡ ਦੇ ਰਿਟਰਨ ਔਸਤ ਦੁਆਲੇ ਕਿੰਨੇ ਉੱਪਰ-ਹੇਠਾਂ ਹੋਏ।</li>
+<li>ਬੀਟਾ ਦੱਸਦਾ ਹੈ ਕਿ ਬੈਂਚਮਾਰਕ ਹਿੱਲਣ 'ਤੇ ਫੰਡ ਕਿੰਨਾ ਹਿੱਲਦਾ ਹੈ; 1 ਦਾ ਮਤਲਬ ਨਾਲ-ਨਾਲ।</li>
+<li>ਸ਼ਾਰਪ ਰੇਸ਼ੋ = ਰਿਸਕ-ਫ੍ਰੀ ਰੇਟ ਤੋਂ ਉੱਪਰ ਦਾ ਰਿਟਰਨ, ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਨਾਲ ਭਾਗ।</li>
+<li>ਤਿੰਨੇ ਬੀਤੇ ਦੀ ਗੱਲ ਦੱਸਦੇ ਹਨ, ਆਮ ਤੌਰ 'ਤੇ ਤਿੰਨ ਸਾਲ ਦਾ ਮਹੀਨਾਵਾਰ ਡਾਟਾ, ਭਵਿੱਖ ਨਹੀਂ।</li>
+<li>ਇਹ ਰੇਸ਼ੋ ਸਿਰਫ਼ ਇੱਕੋ ਸ਼੍ਰੇਣੀ ਦੇ ਫੰਡਾਂ ਵਿੱਚ, ਇੱਕੋ ਸਮੇਂ ਲਈ ਮਿਲਾਓ।</li>
+</ul>
+
+<h2>ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ</h2>
+<h3>ਕੀ ਘੱਟ ਸਟੈਂਡਰਡ ਡਿਵੀਏਸ਼ਨ ਵਾਲਾ ਫੰਡ ਹਮੇਸ਼ਾ ਵੱਧ ਸੁਰੱਖਿਅਤ ਹੁੰਦਾ ਹੈ?</h3>
+<p>ਮਾਪੇ ਗਏ ਸਮੇਂ ਵਿੱਚ ਉਹ ਘੱਟ ਝਟਕਿਆਂ ਵਾਲਾ ਰਿਹਾ ਹੈ, ਜੋ ਜਾਣਨਾ ਲਾਭਦਾਇਕ ਹੈ। ਪਰ ਮਾੜੇ ਬਾਜ਼ਾਰ ਵਿੱਚ ਉਹ ਫਿਰ ਵੀ ਡਿੱਗ ਸਕਦਾ ਹੈ, ਅਤੇ ਸ਼ਾਂਤ ਬੀਤਿਆ ਸਮਾਂ ਸ਼ਾਂਤ ਭਵਿੱਖ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਦਿੰਦਾ। ਡੈੱਟ ਅਤੇ ਇਕੁਇਟੀ ਫੰਡਾਂ ਦੇ ਜੋਖਮ ਵੀ ਵੱਖਰੀ ਕਿਸਮ ਦੇ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਇੱਕ ਸ਼੍ਰੇਣੀ ਅੰਦਰ ਹੀ ਤੁਲਨਾ ਕਰੋ।</p>
+<h3>ਚੰਗਾ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?</h3>
+<p>ਕੋਈ ਪੱਕਾ "ਚੰਗਾ" ਅੰਕੜਾ ਨਹੀਂ। ਇਹ ਬਾਜ਼ਾਰ ਦੇ ਸਮੇਂ ਅਤੇ ਸ਼੍ਰੇਣੀ 'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਇਸ ਦੀ ਅਮਲੀ ਵਰਤੋਂ ਤੁਲਨਾਤਮਕ ਹੈ: ਇੱਕੋ ਸਮੇਂ ਦੇ ਮਿਲਦੇ-ਜੁਲਦੇ ਫੰਡਾਂ ਵਿੱਚ, ਵੱਧ ਸ਼ਾਰਪ ਰੇਸ਼ੋ ਦਾ ਮਤਲਬ ਹੈ ਲਏ ਗਏ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਬਦਲੇ ਵੱਧ ਰਿਟਰਨ।</p>
+<h3>ਦੋ ਵੈੱਬਸਾਈਟਾਂ ਇੱਕੋ ਫੰਡ ਲਈ ਵੱਖ-ਵੱਖ ਰੇਸ਼ੋ ਕਿਉਂ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?</h3>
+<p>ਉਹ ਵੱਖ-ਵੱਖ ਸਮਾਂ, ਡਾਟਾ ਦੀ ਵੱਖਰੀ ਬਾਰੰਬਾਰਤਾ ਜਾਂ ਵੱਖਰਾ ਰਿਸਕ-ਫ੍ਰੀ ਰੇਟ ਵਰਤ ਸਕਦੀਆਂ ਹਨ। ਫੰਡ ਦੀ ਆਪਣੀ ਫੈਕਟਸ਼ੀਟ ਵਰਤੋ ਅਤੇ ਉਸ ਵਿੱਚ ਦੱਸਿਆ ਸਮਾਂ ਅਤੇ ਦਰ ਨੋਟ ਕਰੋ।</p>
+
+<p class="ns-lang-links"><strong>ਇਹ ਲੇਖ ਪੜ੍ਹੋ:</strong> <a href="/2027/04/standard-deviation-beta-sharpe-ratio">English</a> · <a href="/2027/04/standard-deviation-beta-sharpe-ratio-hi">हिन्दी</a> · <a href="/2027/04/standard-deviation-beta-sharpe-ratio-bho">भोजपुरी</a> · ਪੰਜਾਬੀ</p>
+</div>
+<div class='ns-disclaimer' role='note'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'></circle><path d='M12 16v-4M12 8h.01'></path></svg>
+<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong> This article is for investor education only and is not investment advice or a recommendation of any scheme. Examples and figures are illustrative. Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017) and receives commission from AMCs on investments made through us. <a href='/p/disclaimer'>Full disclaimer</a>.</p>
+</div>
+<div class="ns-tags"><span>Filed under</span><a class="ns-chip" href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a></div>
+<div class='ns-share'>
+<span class='ns-share__label'>Share</span>
+<button data-share='whatsapp' type='button'>WhatsApp</button>
+<button data-share='linkedin' type='button'>LinkedIn</button>
+<button data-share='x' type='button'>X</button>
+<button data-share='facebook' type='button'>Facebook</button>
+<button data-share='telegram' type='button'>Telegram</button>
+<button data-share='copy' type='button'>Copy link</button>
+<button data-share='native' type='button'>More&#8230;</button>
+</div>
+<nav aria-label="Pagination" class="ns-pager"><a class="ns-btn ns-btn--ghost" href="/2027/04/small-ticket-sip-rs-250-pa">&#8592; Newer article</a><a class="ns-btn ns-pager__older" href="/2027/04/fund-manager-change-what-to-check-pa">Older article &#8594;</a></nav>
+</article>
+</div></div>
+</main>
+<aside aria-label='Sidebar' class='ns-side'>
+<div class='ns-box ns-aboutbox'>
+<div class='ns-aboutbox__top'>
+<span class='ns-avatar ns-avatar--lg'>LR</span>
+<div><strong>Love Rai</strong><span>AMFI Registered Mutual Fund Distributor</span></div>
+</div>
+<p>I write simple, jargon-free guides to help families understand mutual funds, SIPs and goal-based investing &#8212; so every decision is an informed one.</p>
+<span class='ns-arn'>ARN <b>354017</b></span>
+<a class='ns-btn ns-btn--block' href='/p/about'>More about me</a>
+</div>
+<div class='ns-box'>
+<h3 class='ns-box__title'>Quick calculator</h3>
+<div class='ns-calc' data-mode='sip'></div>
+</div>
+<div class='sidebar section' id='sidebar' name='Sidebar gadgets'><div class='widget Label' data-version='2' id='Label1'>
+<h3 class='title'>
+Labels
+</h3>
+<div class='widget-content list-label-widget-content'>
+<ul><li><a class="label-name" href="/search/label/Become%20an%20MFD">Become an MFD</a></li><li><a class="label-name" href="/search/label/Debt%20Funds">Debt Funds</a></li><li><a class="label-name" href="/search/label/Excel%20for%20Money">Excel for Money</a></li><li><a class="label-name" href="/search/label/Fixed%20Income">Fixed Income</a></li><li><a class="label-name" href="/search/label/GST">GST</a></li><li><a class="label-name" href="/search/label/Goal%20Planning">Goal Planning</a></li><li><a class="label-name" href="/search/label/Insurance">Insurance</a></li><li><a class="label-name" href="/search/label/Investor%20Awareness">Investor Awareness</a></li><li><a class="label-name" href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a></li><li><a class="label-name" href="/search/label/SIP">SIP</a></li><li><a class="label-name" href="/search/label/Small%20Business">Small Business</a></li><li><a class="label-name" href="/search/label/Tax%20Saving">Tax Saving</a></li><li><a class="label-name" href="/search/label/Wealthy">Wealthy</a></li><li><a class="label-name" href="/search/label/ZFunds">ZFunds</a></li></ul>
+</div>
+</div><div class='widget PopularPosts' data-version='2' id='PopularPosts1'>
+<h3 class='title'>
+Popular Posts
+</h3>
+<div class='widget-content'>
+<div role='feed'>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-beginners-guide-to'>What is a SIP? A beginner&#8217;s guide to systematic investing</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-beginners-guide-to'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-hindi'>SIP क&#2381;य&#2366; ह&#2376;? व&#2381;यवस&#2381;थ&#2367;त न&#2367;व&#2375;श क&#2368; श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-hindi'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/11/how-does-wealthys-returns-calculator-hi'>Wealthy र&#2367;टर&#2381;न क&#2376;लक&#2369;ल&#2375;टर: &#8377;500 म&#2306;थल&#2368; SIP क&#2368; 10 स&#2366;ल क&#2368; बढ&#2364;त समझ&#2375;&#2306;</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/11/how-does-wealthys-returns-calculator-hi'>
+<img alt='Image' sizes='72px' src='/img/c96422c7f9a83328.png' srcset='/img/a9eb79cf10dc9706.png 72w, /img/0a74a7c1b57d629e.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-bhojpuri'>SIP क&#2366; ह? न&#2367;यम&#2367;त न&#2367;व&#2375;श ख&#2366;त&#2367;र श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-bhojpuri'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div></div>
+</aside>
+</div>
+<!-- ===== Footer ===== -->
+<footer class='ns-footer'>
+<div class='ns-wrap'>
+<div class='ns-footer__grid'>
+<div>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-f' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-f)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<p>An investor-education initiative by Love Rai. Simple explanations of mutual funds, SIPs and goal-based investing for Indian families.</p>
+<span class='ns-arn'>AMFI Registered MFD &#183; ARN <b>354017</b></span>
+</div>
+<div>
+<h4>Learn</h4>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+</ul>
+</div>
+<div>
+<h4>Nivesh Sahayak</h4>
+<ul>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/terms-of-use'>Terms of Use</a></li>
+<li><a href='/p/editorial-policy'>Editorial Policy</a></li>
+<li><a href='/p/disclaimer'>Disclaimer & Disclosures</a></li>
+<li><a href='/p/privacy-policy'>Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4>Investor resources</h4>
+<ul>
+<li><a href='https://www.amfiindia.com/' rel='noopener' target='_blank'>AMFI India &#8212; verify ARN</a></li>
+<li><a href='https://www.mutualfundssahihai.com/' rel='noopener' target='_blank'>Mutual Funds Sahi Hai</a></li>
+<li><a href='https://investor.sebi.gov.in/' rel='noopener' target='_blank'>SEBI Investor Website</a></li>
+<li><a href='https://scores.sebi.gov.in/' rel='noopener' target='_blank'>SEBI SCORES (grievances)</a></li>
+<li><a href='https://smartodr.in/' rel='noopener' target='_blank'>SMART ODR Portal</a></li>
+</ul>
+</div>
+</div>
+<div class='ns-legal'>
+<p class='ns-legal__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+<p><strong>Disclosure:</strong> Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017). Nivesh Sahayak is an investor-education initiative. We are not a SEBI Registered Investment Adviser and do not provide investment advice. Content on this website is for general information and education only and must not be read as a recommendation to buy, sell or hold any scheme. Any examples, figures or returns shown are illustrative; past performance may or may not be sustained in future. As a distributor, we receive commission from Asset Management Companies (AMCs) on investments made through us. Investors should consider their own risk profile and read the Scheme Information Document before investing. <a href='/p/disclaimer'>Read the full disclaimer</a>.</p>
+<div class='ns-legal__bottom'>
+<span>&#169; <span class='ns-year'>2026</span> Nivesh Sahayak &#183; Love Rai, ARN-354017. All rights reserved.</span>
+<span><a href='/p/disclaimer'>Disclaimer</a> &#183; <a href='/p/privacy-policy'>Privacy</a> &#183; <a href='/p/contact'>Grievances</a></span>
+</div>
+</div>
+</div>
+</footer>
+<script>//<![CDATA[
+/* =========================================================
+   EDIT YOUR CONTACT DETAILS HERE
+   whatsapp : country code + number, digits only. e.g. '919876543210'
+   email    : e.g. 'hello@niveshsahayak.in'
+   Leave a value empty ('') to hide that button/link.
+   ========================================================= */
+window.NS_CONFIG = {
+  whatsapp: '919465955460',
+  email: 'loveraimfd@gmail.com',
+  photo: '/img/da332f2593742cab.jpg',
+social: {
+    instagram: 'https://www.instagram.com/loveraimfd',
+    facebook: 'https://www.facebook.com/loveraimfd',
+    x: 'https://www.x.com/loveraimfd',
+    linkedin: 'https://www.linkedin.com/in/loveraimfd',
+  }
+};
+//]]></script>
+<script src="/theme/fc5d7eec72.js"></script>
+<script>//<![CDATA[
+(function(){var u=(window.NS_CONFIG||{}).photo;if(!u)return;document.querySelectorAll('.ns-avatar').forEach(function(el){var i=document.createElement('img');i.src=u;i.alt='Love Rai';i.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%;display:block';i.onerror=function(){el.textContent='LR';};el.textContent='';el.style.overflow='hidden';el.appendChild(i);});})();
+//]]></script>
+<link rel="stylesheet" href="/theme/c95e25c4f9.css"/>
+<script src="/theme/2c51e44e29.js"></script>
+<!-- ===== Nivesh Sahayak &#183; Body code (loads ns.js from GitHub) &#8212; paste just BEFORE </body> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var A=window.NS_ASSETS; if(!A) return;
+  function load(src,fail){ var s=document.createElement('script'); s.src=src; s.async=false; if(fail) s.onerror=fail; document.body.appendChild(s); }
+  load(A.base+'ns.js?v='+A.v, function(){ load(A.backup+'ns.js'); });
+})();
+//]]>
+</script>
+<!-- ===== end body code ===== -->
+
+
+
+</body>
+</html>

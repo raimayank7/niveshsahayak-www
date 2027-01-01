@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html dir='ltr' lang="bho" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<!-- ==================================================================== Nivesh Sahayak &#8212; Custom Blogger Theme v1.0 For: Love Rai &#183; AMFI Registered Mutual Fund Distributor &#183; ARN-354017 Site: https://www.niveshsahayak.in Fonts: Plus Jakarta Sans, Inter, JetBrains Mono (Google Fonts) ==================================================================== -->
+<head>
+<script>if(/\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.slice(0,-5)+location.search+location.hash)</script>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<title>छोट बिजनेस खातिर Excel में महीना के नफा-नुकसान (P&amp;L) स्टेटमेंट | Nivesh Sahayak</title>
+<link rel="canonical" href="https://www.niveshsahayak.in/2027/04/monthly-profit-and-loss-excel-bho"/>
+<meta property="og:url" content="https://www.niveshsahayak.in/2027/04/monthly-profit-and-loss-excel-bho"/>
+<meta property="og:title" content="छोट बिजनेस खातिर Excel में महीना के नफा-नुकसान (P&amp;L) स्टेटमेंट | Nivesh Sahayak"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="description" content="छोट दोकान खातिर Excel में महीना के नफा-नुकसान स्टेटमेंट बनाईं: नमूना शीट, SUMIFS फॉर्मूला, बिकल माल के लागत, ग्रॉस आ नेट मुनाफा।"/>
+<meta property="og:description" content="छोट दोकान खातिर Excel में महीना के नफा-नुकसान स्टेटमेंट बनाईं: नमूना शीट, SUMIFS फॉर्मूला, बिकल माल के लागत, ग्रॉस आ नेट मुनाफा।"/>
+<meta property="og:image" content="https://assets.niveshsahayak.in/assets/posts/bho/461-monthly-profit-and-loss-excel-bho-cover.jpg"/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<!-- Chrome, Firefox OS and Opera -->
+<meta content='' name='theme-color'/>
+<!-- Windows Phone -->
+<meta content='' name='msapplication-navbutton-color'/>
+
+<link href='/favicon.ico' rel='icon' type='image/x-icon'/>
+
+
+
+
+
+
+
+
+
+
+
+
+<link href='data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;16&#39; fill=&#39;%230B3B5B&#39;/%3E%3Crect x=&#39;14&#39; y=&#39;38&#39; width=&#39;8&#39; height=&#39;12&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.35&#39;/%3E%3Crect x=&#39;28&#39; y=&#39;31&#39; width=&#39;8&#39; height=&#39;19&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.55&#39;/%3E%3Crect x=&#39;42&#39; y=&#39;24&#39; width=&#39;8&#39; height=&#39;26&#39; rx=&#39;2&#39; fill=&#39;%23fff&#39; opacity=&#39;.85&#39;/%3E%3Cpath d=&#39;M12 36L25 25L33 31L49 15M40 15H49V24&#39; fill=&#39;none&#39; stroke=&#39;%23F5A524&#39; stroke-width=&#39;4&#39; stroke-linecap=&#39;round&#39; stroke-linejoin=&#39;round&#39;/%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
+<meta content='#0B3B5B' name='theme-color'/>
+
+
+<meta content='Love Rai' name='author'/>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap' rel='stylesheet'/>
+<script>//<![CDATA[
+  (function(){try{var t=localStorage.getItem('ns-theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  //]]></script>
+<link rel="stylesheet" href="/theme/8d4fea5d31.css"/>
+<style id='template-skin-1' type='text/css'>
+body#layout{background:#f4f6f9}
+body#layout .ns-topbar,body#layout .ns-header,body#layout .ns-hero,body#layout .ns-topics,body#layout .ns-box,body#layout .ns-footer,body#layout .ns-progress,body#layout .ns-skip{display:none}
+body#layout .ns-layout{display:flex;gap:16px;padding:16px}
+body#layout .ns-content{flex:2}
+body#layout .ns-side{flex:1}
+</style>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"Organization","name":"Nivesh Sahayak","url":"https://www.niveshsahayak.in/","description":"Investor education on mutual funds, SIPs and goal-based investing by Love Rai, AMFI Registered Mutual Fund Distributor (ARN-354017).","founder":{"@type":"Person","name":"Love Rai","jobTitle":"AMFI Registered Mutual Fund Distributor, ARN-354017"}}</script>
+<!-- ===== Nivesh Sahayak &#183; Head code (language + website files) &#8212; paste just BEFORE <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "छोट बिजनेस खातिर Excel में महीना के नफा-नुकसान (P&L) स्टेटमेंट", "datePublished": "2026-11-19T09:00:00+05:30", "inLanguage": "bho", "mainEntityOfPage": "https://www.niveshsahayak.in/2027/04/monthly-profit-and-loss-excel-bho", "image": "https://assets.niveshsahayak.in/assets/posts/bho/461-monthly-profit-and-loss-excel-bho-cover.jpg", "author": {"@type": "Person", "name": "Love Rai"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5935207738848708" crossorigin="anonymous"></script>
+</head> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var d=document.documentElement, l=null;
+  try{ l=localStorage.getItem('ns-lang'); }catch(e){}
+  var own={en:'en-IN',hi:'hi',pa:'pa',bho:'bho'};
+  if(l && own[l]){
+    d.setAttribute('lang', own[l]);
+    d.className+=' ns-l-'+l+(l==='en'?'':' ns-lang-pending');
+  } else if(l && /^tr:/.test(l)){
+    d.className+=' ns-l-tr';
+  }
+  // Fail-safe: never keep content hidden for more than 3 seconds
+  setTimeout(function(){ d.className=d.className.replace(' ns-lang-pending',''); },3000);
+})();
+//]]>
+</script>
+<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&display=swap' rel='stylesheet'/>
+<style>
+/*<![CDATA[*/
+/* Hide the server-rendered post list until it is filtered to the chosen language */
+html.ns-lang-pending .ns-grid, html.ns-lang-pending .ns-pager, html.ns-lang-pending #PopularPosts1 .widget-content{visibility:hidden}
+/* Indian-script fonts */
+html.ns-l-hi, html.ns-l-bho{--font:'Inter','Noto Sans Devanagari',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Devanagari','Inter',system-ui,sans-serif}
+html.ns-l-pa{--font:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif;--font-head:'Plus Jakarta Sans','Noto Sans Gurmukhi','Inter',system-ui,sans-serif}
+[lang=hi],[lang=bho]{font-family:'Inter','Noto Sans Devanagari',system-ui,sans-serif}
+[lang=pa]{font-family:'Inter','Noto Sans Gurmukhi',system-ui,sans-serif}
+html.ns-l-hi body, html.ns-l-pa body, html.ns-l-bho body{line-height:1.7}
+/* Letter-spacing breaks Hindi/Punjabi letter joins */
+html.ns-l-hi *, html.ns-l-pa *, html.ns-l-bho *{letter-spacing:0!important}
+/* Language & pairing labels are for the system only — never show them to readers */
+a[href*="/search/label/lang-"], a[href*="/search/label/pair-"],
+li:has(> a[href*="/search/label/lang-"]), li:has(> a[href*="/search/label/pair-"]){display:none!important}
+/*]]>*/
+</style>
+<script>
+//<![CDATA[
+/* Website files live on GitHub: github.com/raimayank7/niveshsahayak-theme
+   Main address: assets.niveshsahayak.in · backup: jsDelivr. The version number changes every 10 minutes so updates reach visitors quickly. */
+window.NS_ASSETS={base:'https://assets.niveshsahayak.in/assets/',backup:'https://cdn.jsdelivr.net/gh/raimayank7/niveshsahayak-theme@main/assets/',v:Math.floor(Date.now()/6e5)};
+document.write('<link rel="stylesheet" id="ns-css" href="'+NS_ASSETS.base+'ns.css?v='+NS_ASSETS.v+'" onerror="this.onerror=null;this.href=NS_ASSETS.backup+&#39;ns.css&#39;"/>');
+//]]>
+</script>
+<!-- ===== end head code ===== -->
+<noscript></noscript>
+
+
+
+</head>
+<body class='is-post'>
+<a class='ns-skip' href='#ns-main'>Skip to content</a>
+<div class='ns-progress' id='ns-progress'></div>
+<!-- ===== Compliance bar (keep visible: AMFI requires ARN display) ===== -->
+<div class='ns-topbar'>
+<div class='ns-wrap'>
+<span><span class='ns-badge-dot'></span>AMFI Registered Mutual Fund Distributor &#183; <strong>ARN-354017</strong></span>
+<span class='ns-topbar__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span>
+</div>
+</div>
+<!-- ===== Header ===== -->
+<header class='ns-header' id='ns-header'>
+<div class='ns-wrap ns-header__in'>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-h' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-h)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<nav aria-label='Main' class='ns-nav' id='ns-nav'>
+<!-- ===== NAV START &#8212; edit your menu links here ===== -->
+<ul>
+<li><a href='/'>Home</a></li>
+<li>
+<button aria-expanded='false' class='ns-nav__dd' type='button'>Learn <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M6 9l6 6 6-6'></path></svg></button>
+<div class='ns-dd'>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP & Systematic Investing</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving & ELSS</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+<li><a href='/search/label/Investor%20Awareness'>Investor Awareness</a></li>
+</ul>
+</div>
+</li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+</ul>
+<!-- ===== NAV END ===== -->
+</nav>
+<div class='ns-actions'>
+<button aria-controls='ns-search' aria-expanded='false' aria-label='Search' class='ns-icon-btn' id='ns-search-btn' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg></button>
+<button aria-label='Toggle dark mode' class='ns-icon-btn' id='ns-theme' type='button'><svg aria-hidden='true' class='ns-i-moon' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z'></path></svg><svg aria-hidden='true' class='ns-i-sun' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='4'></circle><path d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'></path></svg></button>
+<a class='ns-btn ns-btn--sm ns-hide-sm' href='/p/contact'>Talk to us</a>
+<button aria-controls='ns-nav' aria-expanded='false' aria-label='Open menu' class='ns-icon-btn ns-burger' id='ns-burger' type='button'><svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M3 6h18M3 12h18M3 18h18'></path></svg></button>
+</div>
+</div>
+<div class='ns-search' hidden='hidden' id='ns-search'>
+<form action='/search' class='ns-wrap ns-search__form' method='get' role='search'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'></circle><path d='M21 21l-4.3-4.3'></path></svg>
+<input aria-label='Search articles' autocomplete='off' name='q' placeholder='Search articles — e.g. ELSS, SIP, NAV, exit load…' type='search'/>
+<button class='ns-btn' type='submit'>Search</button>
+</form>
+</div>
+</header>
+<div class='ns-wrap ns-layout' id='ns-main'>
+<main class='ns-content'>
+<div class='ns-main section' id='main' name='Main posts'><div class='widget Blog' data-version='2' id='Blog1'>
+<article class='ns-article'>
+<nav aria-label="Breadcrumb" class="ns-crumbs"><a href="/">Home</a><span>/</span><a href="/search/label/Excel%20for%20Money">Excel for Money</a><span>/</span><span aria-current="page" class="ns-crumbs__cur">छोट बिजनेस खातिर Excel में महीना के नफा-नुकसान (P&amp;L) स्टेटमेंट</span></nav>
+<header class='ns-article__head'>
+<h1 class='ns-article__title'>छोट बिजनेस खातिर Excel में महीना के नफा-नुकसान (P&amp;L) स्टेटमेंट</h1>
+<div class='ns-byline'>
+<span class='ns-avatar'>LR</span>
+<div class='ns-byline__who'><strong>Love Rai</strong><span>AMFI Registered MFD &#183; ARN-354017</span></div>
+<div class='ns-byline__meta'>
+<time datetime="2026-11-19T09:00:00+05:30">November 19, 2026</time>
+<span class='ns-dot'></span>
+<span class='ns-readtime'>Article</span>
+</div>
+</div>
+</header>
+<details class='ns-toc' hidden='hidden' open='open'><summary>In this article</summary><ol></ol></details>
+<div class='ns-prose post-body entry-content' id='post-body-5504414766680705284'>
+<p>महीना के नफा-नुकसान (P&amp;L) स्टेटमेंट बतावेला कि रउआ बिजनेस महीना में सचमुच पइसा कमइलस कि ना: बिक्री, ओह में से बिकल माल के लागत घटा के, फेर किराया आ तनखाह जइसन चलत खरचा घटा के। रउआ Excel भा Google Sheets में दू गो टैब से एकरा के बना सकीले, एगो लेन-देन के लिस्ट आ एगो P&amp;L सारांश जवन <code>SUMIFS</code> से अपने आप भर जाला। एह शीट पर महीना में दस मिनट लगवला से रउआ गल्ला में रखल नकद से बहुत अधिका पता चलेला।</p>
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/bho/461-monthly-profit-and-loss-excel-bho-cover.jpg" alt="छोट बिजनेस खातिर Excel में महीना के नफा-नुकसान (P&amp;L) स्टेटमेंट" width="1200" height="630" style="max-width:100%;height:auto" loading="lazy"></div>
+
+<h2>महीना के P&amp;L रउआ के का बतावेला</h2>
+<p>बहुते दोकानदार महीना के आँकलन बैंक बैलेंस से करेला। बाकिर नकद आ मुनाफा अलग-अलग चीज ह। हो सकेला बैंक खाता भरल होखे काहे कि कवनो सप्लायर के पइसा अबहीं ना दिहल गइल, भा खाली होखे काहे कि रउआ दिवाली खातिर माल भर लेले बानी। P&amp;L एह शोर-शराबा के हटा के तीन गो सवाल के जवाब देला:</p>
+<ul>
+<li><strong>ग्रॉस मुनाफा:</strong> बिकल माल के दाम चुकवला के बाद केतना बचल? एह से पता चलेला कि रउआ दाम ठीक रखले बानी कि ना।</li>
+<li><strong>खरचा:</strong> हर महीना दोकान खुलल राखे में केतना लागेला?</li>
+<li><strong>नेट मुनाफा:</strong> दूनो के बाद सचमुच रउआ खातिर का बचेला?</li>
+</ul>
+<p>मुख्य फॉर्मूला सीधा बा:</p>
+<ul>
+<li>बिकल माल के लागत = शुरुआती स्टॉक + खरीद - आखिरी स्टॉक</li>
+<li>ग्रॉस मुनाफा = नेट बिक्री - बिकल माल के लागत</li>
+<li>नेट मुनाफा = ग्रॉस मुनाफा - चलत खरचा</li>
+</ul>
+
+<h2>कदम 1: Transactions आ Lists टैब</h2>
+<p>तीन टैब वाला एगो वर्कबुक बनाईं: <strong>Transactions</strong>, <strong>Lists</strong> आ <strong>PL</strong>। अगर रउआ पहिले से कैश बुक आ बैंक बुक राखत बानी, जइसन <a href="/2026/12/bookkeeping-basics-small-shop-bho">छोट दोकान खातिर बही-खाता के बुनियादी बात</a> में बतावल बा, त हर बिल के बदले उहाँ से महीना के कुल जोड़ नकल कर सकीले।</p>
+<p><strong>Lists</strong> में, कॉलम A में P&amp;L के हर मद आ कॉलम B में ओकर प्रकार रहेला:</p>
+<table>
+<thead><tr><th>मद (A)</th><th>प्रकार (B)</th></tr></thead>
+<tbody>
+<tr><td>बिक्री</td><td>आमदनी</td></tr>
+<tr><td>बिक्री वापसी</td><td>आमदनी</td></tr>
+<tr><td>खरीद</td><td>माल</td></tr>
+<tr><td>किराया</td><td>खरचा</td></tr>
+<tr><td>तनखाह</td><td>खरचा</td></tr>
+<tr><td>बिजली</td><td>खरचा</td></tr>
+<tr><td>ढुलाई आ पैकिंग</td><td>खरचा</td></tr>
+<tr><td>दोसर खरचा</td><td>खरचा</td></tr>
+<tr><td>मालिक के निकासी</td><td>P&amp;L में ना</td></tr>
+<tr><td>लोन के मूलधन</td><td>P&amp;L में ना</td></tr>
+</tbody>
+</table>
+<p><strong>Transactions</strong> में, पंक्ति 1 में ई हेडिंग राखीं: A तारीख, B ब्योरा, C मद, D प्रकार, E रकम। कॉलम C पर एगो ड्रॉप-डाउन लगाईं (Data &gt; Data Validation &gt; List, जवन <code>=Lists!$A$2:$A$11</code> के ओर इशारा करे) ताकि "किराया" कबो "किराया दिहल" ना लिखा जाव। कॉलम D के D2 में अपने आप भरीं आ नीचे तक कॉपी करीं:</p>
+<p><code>=IF(C2="","",IFERROR(VLOOKUP(C2,Lists!$A:$B,2,FALSE),"Check head"))</code></p>
+<p>हर रकम पॉजिटिव नंबर के रूप में भरीं, आ कॉलम A में असली तारीख (टेक्स्ट ना) भरीं, ना त नीचे के महीना वाला फॉर्मूला ओह पंक्ति के छोड़ दी।</p>
+
+<h2>कदम 2: SUMIFS के साथे P&amp;L टैब</h2>
+<p><strong>PL</strong> में, B3 में पहिला महीना के पहिला दिन डालीं (जइसे 1-Apr-2027, <code>mmm-yy</code> फॉर्मेट में), आ C3 में <code>=EDATE(B3,1)</code>, जवना के बारह महीना खातिर दहिना ओर M3 तक कॉपी करीं। कॉलम A में पंक्ति के नाम ठीक ओइसहीं लिखीं जइसन Lists टैब में बा, फेर कॉलम B में ई फॉर्मूला डालीं आ आगे तक कॉपी करीं:</p>
+<table>
+<thead><tr><th>सेल</th><th>पंक्ति के नाम</th><th>फॉर्मूला</th></tr></thead>
+<tbody>
+<tr><td>B5</td><td>बिक्री</td><td><code>=SUMIFS(Transactions!$E:$E,Transactions!$C:$C,$A5,Transactions!$A:$A,"&gt;="&amp;B$3,Transactions!$A:$A,"&lt;="&amp;EOMONTH(B$3,0))</code></td></tr>
+<tr><td>B6</td><td>बिक्री वापसी</td><td>B5 वाला फॉर्मूला, नीचे कॉपी कइल</td></tr>
+<tr><td>B7</td><td>नेट बिक्री</td><td><code>=B5-B6</code></td></tr>
+<tr><td>B9</td><td>शुरुआती स्टॉक</td><td>पहिला महीना खातिर हाथ से लिखल; C9 में <code>=B11</code></td></tr>
+<tr><td>B10</td><td>खरीद</td><td>B5 वाला SUMIFS</td></tr>
+<tr><td>B11</td><td>आखिरी स्टॉक</td><td>गिनती भा अनुमान से लिखल (नीचे देखीं)</td></tr>
+<tr><td>B12</td><td>बिकल माल के लागत</td><td><code>=B9+B10-B11</code></td></tr>
+<tr><td>B13</td><td>ग्रॉस मुनाफा</td><td><code>=B7-B12</code></td></tr>
+<tr><td>B14</td><td>ग्रॉस मुनाफा %</td><td><code>=IF(B7=0,0,B13/B7)</code></td></tr>
+<tr><td>B16:B20</td><td>किराया से दोसर खरचा तक</td><td>B5 वाला SUMIFS, हर मद खातिर एगो पंक्ति</td></tr>
+<tr><td>B21</td><td>कुल खरचा</td><td><code>=SUM(B16:B20)</code></td></tr>
+<tr><td>B22</td><td>नेट मुनाफा</td><td><code>=B13-B21</code></td></tr>
+<tr><td>B23</td><td>नेट मुनाफा %</td><td><code>=IF(B7=0,0,B22/B7)</code></td></tr>
+</tbody>
+</table>
+<p>काहे कि फॉर्मूला तारीख के दायरा से पंक्ति चुनेला, रउआ के अलग महीना वाला कॉलम के कबो जरूरत ना पड़ी, आ बाद में भरल पिछला तारीख वाला बिल भी सही महीना में पहुँच जाला। <code>IF(B7=0,0,...)</code> वाला हिस्सा ओह महीना में शून्य से भाग वाला गलती रोकेला जवन अबहीं शुरू नइखे भइल।</p>
+<h3>दू गो जाँच जवन जोड़े लायक बा</h3>
+<ul>
+<li>गलत मद वाला पंक्ति: <code>=COUNTIF(Transactions!$D:$D,"Check head")</code>। शून्य से ऊपर कुछुओ होखे त ठीक करे के पड़ी।</li>
+<li>रकम वाला बाकिर खाली तारीख वाला पंक्ति: <code>=COUNTIFS(Transactions!$A:$A,"",Transactions!$E:$E,"&lt;&gt;")</code>। ई पंक्ति कवनो महीना में ना गिनाली।</li>
+</ul>
+
+<h2>आखिरी स्टॉक: गिनीं भा अनुमान लगाईं</h2>
+<p>बिकल माल के लागत आखिरी स्टॉक पर निर्भर बा, एह से ई एगो नंबर बहुत मायने रखेला। सबसे बढ़िया आँकड़ा असली गिनती से आवेला। बहुत कम छोट दोकान हर महीना गिनती करेला, एह से एगो आम छोटा रास्ता बा <strong>ग्रॉस मुनाफा तरीका</strong>: मान लीं कि एह महीना भी रउआ सामान्य ग्रॉस मार्जिन रहल, आ आखिरी स्टॉक के अनुमान अइसे लगाईं</p>
+<p><code>=B9+B10-B7*(1-usual_GP%)</code></p>
+<p>आपन सामान्य मार्जिन, मान लीं 30%, एगो सेल में डालीं आ ओकरे के रेफर करीं। ई अनुमान ह, गिनती ना। साल में कम से कम एक बेर असली गिनती से एकरा के मिलाईं; <a href="/2027/03/year-end-stock-count-for-shops-bho">साल के आखिर में स्टॉक के असली गिनती</a> वाला हमार गाइड बतावेला कि कइसे। अगर गिनल आँकड़ा अनुमान से बहुत नीचे होखे, त चोरी, टूट-फूट, बिना लिखल छूट भा बिल के गलती खोजीं।</p>
+
+<h2>उदाहरण: स्टेशनरी के दोकान के एगो महीना</h2>
+<p>मीना (एगो उदाहरण के मालिक) स्टेशनरी आ गिफ्ट के दोकान चलावेली। सब आँकड़ा खाली समझावे खातिर मान लिहल गइल बा, आ बिना GST के देखावल बा।</p>
+<table>
+<thead><tr><th>लाइन</th><th>May</th></tr></thead>
+<tbody>
+<tr><td>नेट बिक्री</td><td>₹3,20,000</td></tr>
+<tr><td>शुरुआती स्टॉक</td><td>₹2,50,000</td></tr>
+<tr><td>खरीद</td><td>₹2,30,000</td></tr>
+<tr><td>आखिरी स्टॉक (गिनल)</td><td>₹2,60,000</td></tr>
+<tr><td>बिकल माल के लागत</td><td>₹2,20,000</td></tr>
+<tr><td><strong>ग्रॉस मुनाफा</strong></td><td><strong>₹1,00,000 (31.25%)</strong></td></tr>
+<tr><td>किराया</td><td>₹25,000</td></tr>
+<tr><td>तनखाह</td><td>₹30,000</td></tr>
+<tr><td>बिजली</td><td>₹6,000</td></tr>
+<tr><td>ढुलाई आ पैकिंग</td><td>₹7,000</td></tr>
+<tr><td>दोसर खरचा</td><td>₹2,000</td></tr>
+<tr><td>कुल खरचा</td><td>₹70,000</td></tr>
+<tr><td><strong>नेट मुनाफा</strong></td><td><strong>₹30,000 (लगभग 9.4%)</strong></td></tr>
+</tbody>
+</table>
+<p>May में मीना के बैंक बैलेंस खाली ₹5,000 बढ़ल, काहे कि उनकर स्टॉक ₹10,000 बढ़ल आ ऊ घर के खरचा खातिर ₹15,000 घरे ले गइली। दोकान तबो ₹30,000 कमइलस। P&amp;L के बिना ऊ सोच सकत रहली कि May कमजोर महीना रहे।</p>
+<p>अगर ऊ गिनती के बदले 30% मार्जिन से आखिरी स्टॉक के अनुमान लगवले रहती, त शीट ₹2,56,000 आ ₹96,000 के ग्रॉस मुनाफा देखावत। ₹4,000 के इहे अंतर बतावेला कि बीच-बीच में असली गिनती काहे जरूरी बा।</p>
+
+<h2>गलती जवन P&amp;L के बिगाड़ देला</h2>
+<ul>
+<li><strong>अपना निकासी के खरचा गिनल।</strong> जवन पइसा रउआ घरे ले जाईं ऊ निकासी (ड्रॉइंग) ह, बिजनेस के लागत ना। एही से Lists टैब एकरा के "P&amp;L में ना" लिखेला। बिजनेस खातिर अलग बैंक खाता होखे त दूनो के अलग राखल बहुत आसान हो जाला।</li>
+<li><strong>पूरा EMI के खरचा मानल।</strong> खाली ब्याज वाला हिस्सा लागत ह; मूलधन लोन चुकावेला।</li>
+<li><strong>कवनो बड़ संपत्ति के एके महीना में डाल दिहल।</strong> नया फ्रीजर भा कंप्यूटर बरिसन काम देला। अपना अकाउंटेंट से पूछीं कि एकर लागत (डेप्रिसिएशन) कइसे बाँटीं, ना कि ई एक महीना के मुनाफा साफ कर देव।</li>
+<li><strong>GST मिला दिहल।</strong> अगर रउआ GST रजिस्टर्ड बानी, त जवन GST रउआ वसूलीं ऊ सरकार के ह, आ खरीद पर लागल GST आमतौर पर इनपुट क्रेडिट के रूप में क्लेम होला। एह शीट में बिक्री आ खरीद बिना GST के लिखीं ताकि मुनाफा बढ़ा-चढ़ा के ना देखाव।</li>
+<li><strong>सालाना बिल एके महीना में।</strong> दोकान के बीमा भा सालाना मेंटेनेंस कॉन्ट्रैक्ट जइसन सालाना खरचा के बारह महीना में बाँट दीं।</li>
+</ul>
+
+<h2>हर महीना नंबर कइसे पढ़ीं</h2>
+<p>खाली रुपया ना, प्रतिशत देखीं। अगर ग्रॉस मुनाफा % 31% से 26% पर आ जाव, त या त लागत बढ़ल, रउआ अधिका छूट देनी, भा स्टॉक गायब हो रहल बा। रउआ दाम तय करे के फैसला, जवन <a href="/2026/12/markup-vs-margin-pricing-bho">मार्कअप बनाम मार्जिन</a> में समझावल बा, सीधे एही लाइन में देखाई देला। अगर तीन महीना तक कुल खरचा बिक्री से तेज बढ़े, त किराया, स्टाफ के घंटा भा धीमा बिकाए वाला सामान पर नजर डाले के समय बा। आ एक बेर महीना के खरचा आ ग्रॉस मार्जिन पता चल जाव, त <a href="/2026/12/break-even-point-small-business-bho">ब्रेक-ईवन पॉइंट शीट</a> से निकाल सकीले कि खाली खरचा निकाले खातिर केतना बिक्री चाहीं।</p>
+
+<div class="separator" style="clear:both;text-align:center;margin:1em 0"><img src="https://assets.niveshsahayak.in/assets/posts/bho/461-monthly-profit-and-loss-excel-bho-takeaways.jpg" alt="मुख्य बात: छोट बिजनेस खातिर Excel में महीना के नफा-नुकसान (P&amp;L) स्टेटमेंट" width="1080" height="1063" style="max-width:100%;height:auto" loading="lazy"></div>
+<h2>मुख्य बात</h2>
+<ul>
+<li>मुनाफा आ नकद अलग बा; महीना के P&amp;L बतावेला कि बिजनेस सचमुच का कमइलस।</li>
+<li>बिकल माल के लागत = शुरुआती स्टॉक + खरीद - आखिरी स्टॉक।</li>
+<li>तारीख के दायरा वाला SUMIFS एगो लेन-देन लिस्ट से हर महीना अपने आप भरेला।</li>
+<li>आखिरी स्टॉक सामान्य मार्जिन से आँकीं, बाकिर असली गिनती से मिलाईं।</li>
+<li>निकासी, लोन के मूलधन आ GST के P&amp;L से बाहर राखीं ताकि मुनाफा ना बिगड़े।</li>
+</ul>
+
+<h2>अक्सर पूछल जाए वाला सवाल</h2>
+<h3>का हम ई शीट Google Sheets में इस्तेमाल कर सकीले?</h3>
+<p>हँ। SUMIFS, EOMONTH, EDATE, IFERROR आ VLOOKUP Google Sheets में ओइसहीं काम करेला। ई पक्का करीं कि तारीख असली तारीख बा, टेक्स्ट ना, एह जाँच से कि ऊ सेल में दहिना ओर सटल होखे।</p>
+<h3>का ई हमरा टैक्स रिटर्न वाला नफा-नुकसान खाता जइसन बा?</h3>
+<p>ना। ई बिजनेस के महीना-दर-महीना चलावे खातिर मैनेजमेंट शीट ह। रउआ सालाना खाता आ रिटर्न में डेप्रिसिएशन आ बकाया खरचा जइसन बदलाव के जरूरत पड़ सकेला, एह से एकरा से सीधे रिटर्न भरे के बदले शीट अपना अकाउंटेंट के साथे साझा करीं।</p>
+<h3>अगर हम सामान ना, सेवा बेचीले त?</h3>
+<p>स्टॉक वाला पंक्ति छोड़ दीं। बिकल माल के लागत के जगह सीधा खरचा डालीं, जइसे इस्तेमाल भइल सामग्री भा हर काम पर दिहल सहायक के मजदूरी, आ बाकी शीट जइसन बा ओइसहीं राखीं।</p>
+
+<p class="ns-lang-links"><strong>ई लेख पढ़ीं:</strong> <a href="/2027/04/monthly-profit-and-loss-excel">English</a> · <a href="/2027/04/monthly-profit-and-loss-excel-hi">हिन्दी</a> · भोजपुरी · <a href="/2027/04/monthly-profit-and-loss-excel-pa">ਪੰਜਾਬੀ</a></p>
+</div>
+<div class='ns-disclaimer' role='note'>
+<svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10'></circle><path d='M12 16v-4M12 8h.01'></path></svg>
+<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong> This article is for investor education only and is not investment advice or a recommendation of any scheme. Examples and figures are illustrative. Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017) and receives commission from AMCs on investments made through us. <a href='/p/disclaimer'>Full disclaimer</a>.</p>
+</div>
+<div class="ns-tags"><span>Filed under</span><a class="ns-chip" href="/search/label/Excel%20for%20Money">Excel for Money</a><a class="ns-chip" href="/search/label/Small%20Business">Small Business</a></div>
+<div class='ns-share'>
+<span class='ns-share__label'>Share</span>
+<button data-share='whatsapp' type='button'>WhatsApp</button>
+<button data-share='linkedin' type='button'>LinkedIn</button>
+<button data-share='x' type='button'>X</button>
+<button data-share='facebook' type='button'>Facebook</button>
+<button data-share='telegram' type='button'>Telegram</button>
+<button data-share='copy' type='button'>Copy link</button>
+<button data-share='native' type='button'>More&#8230;</button>
+</div>
+<nav aria-label="Pagination" class="ns-pager"><a class="ns-btn ns-btn--ghost" href="/2027/04/sales-purchase-registers-excel-gst-bho">&#8592; Newer article</a><a class="ns-btn ns-pager__older" href="/2027/04/treds-faster-payment-msme-invoices-bho">Older article &#8594;</a></nav>
+</article>
+</div></div>
+</main>
+<aside aria-label='Sidebar' class='ns-side'>
+<div class='ns-box ns-aboutbox'>
+<div class='ns-aboutbox__top'>
+<span class='ns-avatar ns-avatar--lg'>LR</span>
+<div><strong>Love Rai</strong><span>AMFI Registered Mutual Fund Distributor</span></div>
+</div>
+<p>I write simple, jargon-free guides to help families understand mutual funds, SIPs and goal-based investing &#8212; so every decision is an informed one.</p>
+<span class='ns-arn'>ARN <b>354017</b></span>
+<a class='ns-btn ns-btn--block' href='/p/about'>More about me</a>
+</div>
+<div class='ns-box'>
+<h3 class='ns-box__title'>Quick calculator</h3>
+<div class='ns-calc' data-mode='sip'></div>
+</div>
+<div class='sidebar section' id='sidebar' name='Sidebar gadgets'><div class='widget Label' data-version='2' id='Label1'>
+<h3 class='title'>
+Labels
+</h3>
+<div class='widget-content list-label-widget-content'>
+<ul><li><a class="label-name" href="/search/label/Become%20an%20MFD">Become an MFD</a></li><li><a class="label-name" href="/search/label/Debt%20Funds">Debt Funds</a></li><li><a class="label-name" href="/search/label/Excel%20for%20Money">Excel for Money</a></li><li><a class="label-name" href="/search/label/Fixed%20Income">Fixed Income</a></li><li><a class="label-name" href="/search/label/GST">GST</a></li><li><a class="label-name" href="/search/label/Goal%20Planning">Goal Planning</a></li><li><a class="label-name" href="/search/label/Insurance">Insurance</a></li><li><a class="label-name" href="/search/label/Investor%20Awareness">Investor Awareness</a></li><li><a class="label-name" href="/search/label/Mutual%20Fund%20Basics">Mutual Fund Basics</a></li><li><a class="label-name" href="/search/label/SIP">SIP</a></li><li><a class="label-name" href="/search/label/Small%20Business">Small Business</a></li><li><a class="label-name" href="/search/label/Tax%20Saving">Tax Saving</a></li><li><a class="label-name" href="/search/label/Wealthy">Wealthy</a></li><li><a class="label-name" href="/search/label/ZFunds">ZFunds</a></li></ul>
+</div>
+</div><div class='widget PopularPosts' data-version='2' id='PopularPosts1'>
+<h3 class='title'>
+Popular Posts
+</h3>
+<div class='widget-content'>
+<div role='feed'>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-beginners-guide-to'>What is a SIP? A beginner&#8217;s guide to systematic investing</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-beginners-guide-to'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-hindi'>SIP क&#2381;य&#2366; ह&#2376;? व&#2381;यवस&#2381;थ&#2367;त न&#2367;व&#2375;श क&#2368; श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-hindi'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/11/how-does-wealthys-returns-calculator-hi'>Wealthy र&#2367;टर&#2381;न क&#2376;लक&#2369;ल&#2375;टर: &#8377;500 म&#2306;थल&#2368; SIP क&#2368; 10 स&#2366;ल क&#2368; बढ&#2364;त समझ&#2375;&#2306;</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/11/how-does-wealthys-returns-calculator-hi'>
+<img alt='Image' sizes='72px' src='/img/c96422c7f9a83328.png' srcset='/img/a9eb79cf10dc9706.png 72w, /img/0a74a7c1b57d629e.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+<article class='post' role='article'>
+<div class='post-content'>
+<h3 class='post-title'><a href='/2026/10/what-is-sip-bhojpuri'>SIP क&#2366; ह? न&#2367;यम&#2367;त न&#2367;व&#2375;श ख&#2366;त&#2367;र श&#2369;र&#2369;आत&#2368; ग&#2366;इड</a></h3>
+<div class='item-thumbnail'>
+<a href='/2026/10/what-is-sip-bhojpuri'>
+<img alt='Image' sizes='72px' src='/img/d1de722e674728d1.png' srcset='/img/11a591f71a2e67d7.png 72w, /img/a5277d66f1ed3cc2.png 144w'/>
+</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div></div>
+</aside>
+</div>
+<!-- ===== Footer ===== -->
+<footer class='ns-footer'>
+<div class='ns-wrap'>
+<div class='ns-footer__grid'>
+<div>
+<a aria-label='Nivesh Sahayak — Home' class='ns-brand' href='/'>
+<svg aria-hidden='true' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='nsg-f' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='#0B3B5B'></stop><stop offset='1' stop-color='#0E7C7B'></stop></linearGradient></defs><rect fill='url(#nsg-f)' height='64' rx='16' width='64'></rect><rect fill='#fff' height='12' opacity='.35' rx='2' width='8' x='14' y='38'></rect><rect fill='#fff' height='19' opacity='.55' rx='2' width='8' x='28' y='31'></rect><rect fill='#fff' height='26' opacity='.85' rx='2' width='8' x='42' y='24'></rect><path d='M12 36L25 25L33 31L49 15M40 15H49V24' fill='none' stroke='#F5A524' stroke-linecap='round' stroke-linejoin='round' stroke-width='4'></path></svg>
+<span><span class='ns-brand__name'>Nivesh <span>Sahayak</span></span><span class='ns-brand__tag'>Learn &#183; Plan &#183; Invest</span></span>
+</a>
+<p>An investor-education initiative by Love Rai. Simple explanations of mutual funds, SIPs and goal-based investing for Indian families.</p>
+<span class='ns-arn'>AMFI Registered MFD &#183; ARN <b>354017</b></span>
+</div>
+<div>
+<h4>Learn</h4>
+<ul>
+<li><a href='/search/label/Mutual%20Fund%20Basics'>Mutual Fund Basics</a></li>
+<li><a href='/search/label/SIP'>SIP</a></li>
+<li><a href='/search/label/Tax%20Saving'>Tax Saving</a></li>
+<li><a href='/search/label/Goal%20Planning'>Goal Planning</a></li>
+<li><a href='/search/label/Debt%20Funds'>Debt Funds</a></li>
+</ul>
+</div>
+<div>
+<h4>Nivesh Sahayak</h4>
+<ul>
+<li><a href='/p/about'>About</a></li>
+<li><a href='/p/contact'>Contact</a></li>
+<li><a href='/p/calculators'>Calculators</a></li>
+<li><a href='/p/services'>Services</a></li>
+<li><a href='/p/terms-of-use'>Terms of Use</a></li>
+<li><a href='/p/editorial-policy'>Editorial Policy</a></li>
+<li><a href='/p/disclaimer'>Disclaimer & Disclosures</a></li>
+<li><a href='/p/privacy-policy'>Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4>Investor resources</h4>
+<ul>
+<li><a href='https://www.amfiindia.com/' rel='noopener' target='_blank'>AMFI India &#8212; verify ARN</a></li>
+<li><a href='https://www.mutualfundssahihai.com/' rel='noopener' target='_blank'>Mutual Funds Sahi Hai</a></li>
+<li><a href='https://investor.sebi.gov.in/' rel='noopener' target='_blank'>SEBI Investor Website</a></li>
+<li><a href='https://scores.sebi.gov.in/' rel='noopener' target='_blank'>SEBI SCORES (grievances)</a></li>
+<li><a href='https://smartodr.in/' rel='noopener' target='_blank'>SMART ODR Portal</a></li>
+</ul>
+</div>
+</div>
+<div class='ns-legal'>
+<p class='ns-legal__risk'>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+<p><strong>Disclosure:</strong> Love Rai is an AMFI Registered Mutual Fund Distributor (ARN-354017). Nivesh Sahayak is an investor-education initiative. We are not a SEBI Registered Investment Adviser and do not provide investment advice. Content on this website is for general information and education only and must not be read as a recommendation to buy, sell or hold any scheme. Any examples, figures or returns shown are illustrative; past performance may or may not be sustained in future. As a distributor, we receive commission from Asset Management Companies (AMCs) on investments made through us. Investors should consider their own risk profile and read the Scheme Information Document before investing. <a href='/p/disclaimer'>Read the full disclaimer</a>.</p>
+<div class='ns-legal__bottom'>
+<span>&#169; <span class='ns-year'>2026</span> Nivesh Sahayak &#183; Love Rai, ARN-354017. All rights reserved.</span>
+<span><a href='/p/disclaimer'>Disclaimer</a> &#183; <a href='/p/privacy-policy'>Privacy</a> &#183; <a href='/p/contact'>Grievances</a></span>
+</div>
+</div>
+</div>
+</footer>
+<script>//<![CDATA[
+/* =========================================================
+   EDIT YOUR CONTACT DETAILS HERE
+   whatsapp : country code + number, digits only. e.g. '919876543210'
+   email    : e.g. 'hello@niveshsahayak.in'
+   Leave a value empty ('') to hide that button/link.
+   ========================================================= */
+window.NS_CONFIG = {
+  whatsapp: '919465955460',
+  email: 'loveraimfd@gmail.com',
+  photo: '/img/da332f2593742cab.jpg',
+social: {
+    instagram: 'https://www.instagram.com/loveraimfd',
+    facebook: 'https://www.facebook.com/loveraimfd',
+    x: 'https://www.x.com/loveraimfd',
+    linkedin: 'https://www.linkedin.com/in/loveraimfd',
+  }
+};
+//]]></script>
+<script src="/theme/fc5d7eec72.js"></script>
+<script>//<![CDATA[
+(function(){var u=(window.NS_CONFIG||{}).photo;if(!u)return;document.querySelectorAll('.ns-avatar').forEach(function(el){var i=document.createElement('img');i.src=u;i.alt='Love Rai';i.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%;display:block';i.onerror=function(){el.textContent='LR';};el.textContent='';el.style.overflow='hidden';el.appendChild(i);});})();
+//]]></script>
+<link rel="stylesheet" href="/theme/c95e25c4f9.css"/>
+<script src="/theme/2c51e44e29.js"></script>
+<!-- ===== Nivesh Sahayak &#183; Body code (loads ns.js from GitHub) &#8212; paste just BEFORE </body> ===== -->
+<script>
+//<![CDATA[
+(function(){
+  var A=window.NS_ASSETS; if(!A) return;
+  function load(src,fail){ var s=document.createElement('script'); s.src=src; s.async=false; if(fail) s.onerror=fail; document.body.appendChild(s); }
+  load(A.base+'ns.js?v='+A.v, function(){ load(A.backup+'ns.js'); });
+})();
+//]]>
+</script>
+<!-- ===== end body code ===== -->
+
+
+
+</body>
+</html>
