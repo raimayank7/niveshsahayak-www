@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Disallow: /search?
+Allow: /
+Sitemap: https://www.niveshsahayak.in/sitemap.xml

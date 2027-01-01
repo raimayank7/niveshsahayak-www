@@ -2,7 +2,6 @@
 <html dir='ltr' lang="en-IN" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 <!-- ==================================================================== Nivesh Sahayak &#8212; Custom Blogger Theme v1.0 For: Love Rai &#183; AMFI Registered Mutual Fund Distributor &#183; ARN-354017 Site: https://www.niveshsahayak.in Fonts: Plus Jakarta Sans, Inter, JetBrains Mono (Google Fonts) ==================================================================== -->
 <head>
-<meta name="robots" content="noindex,nofollow"/>
 <meta content='width=device-width, initial-scale=1' name='viewport'/>
 <title>Search | Nivesh Sahayak</title>
 <link rel="canonical" href="https://www.niveshsahayak.in/search"/>
@@ -315,10 +314,11 @@ social: {
 <link rel="stylesheet" href="/theme/c95e25c4f9.css"/>
 <script src="/theme/2c51e44e29.js"></script>
 <!-- ===== Nivesh Sahayak &#183; Body code (loads ns.js from GitHub) &#8212; paste just BEFORE <script>(function(){var q=(new URLSearchParams(location.search).get('q')||'').toLowerCase().trim();if(!q)return;
-function run(){fetch('/feeds/posts/summary').then(function(r){return r.json();}).then(function(j){var g=document.querySelector('#Blog1 .ns-grid');if(!g)return;
-var words=q.split(/\s+/);var hit=j.feed.entry.filter(function(e){var t=(e.title.$t+' '+e.summary.$t).toLowerCase();return words.every(function(w){return t.indexOf(w)>-1;});}).slice(0,60);
+function run(){fetch('/search.json').then(function(r){return r.json();}).then(function(j){var g=document.querySelector('#Blog1 .ns-grid');if(!g)return;
+var words=q.split(/\s+/);var hit=j.filter(function(e){var t=(e.t+' '+e.x).toLowerCase();return words.every(function(w){return t.indexOf(w)>-1;});});
+var rank=function(e){var t=e.t.toLowerCase();return words.filter(function(w){return t.indexOf(w)>-1;}).length;};hit.sort(function(a,b){return rank(b)-rank(a);});hit=hit.slice(0,60);
 g.innerHTML='';hit.forEach(function(e){var a=document.createElement('article');a.className='ns-card';a.innerHTML='<div class="ns-card__body"><h3 class="ns-card__title"><a></a></h3><p class="ns-card__excerpt"></p></div>';
-var l=a.querySelector('a');l.href=e.link[0].href;l.textContent=e.title.$t;a.querySelector('p').textContent=e.summary.$t;g.appendChild(a);});
+var l=a.querySelector('a');l.href=e.u;l.textContent=e.t;a.querySelector('p').textContent=e.s;g.appendChild(a);});
 if(!hit.length)g.textContent='No articles found for "'+q+'".';});}
 window.addEventListener('load',function(){setTimeout(run,800);});})();</script></body> ===== -->
 <script>
@@ -335,10 +335,11 @@ window.addEventListener('load',function(){setTimeout(run,800);});})();</script><
 
 
 <script>(function(){var q=(new URLSearchParams(location.search).get('q')||'').toLowerCase().trim();if(!q)return;
-function run(){fetch('/feeds/posts/summary').then(function(r){return r.json();}).then(function(j){var g=document.querySelector('#Blog1 .ns-grid');if(!g)return;
-var words=q.split(/\s+/);var hit=j.feed.entry.filter(function(e){var t=(e.title.$t+' '+e.summary.$t).toLowerCase();return words.every(function(w){return t.indexOf(w)>-1;});}).slice(0,60);
+function run(){fetch('/search.json').then(function(r){return r.json();}).then(function(j){var g=document.querySelector('#Blog1 .ns-grid');if(!g)return;
+var words=q.split(/\s+/);var hit=j.filter(function(e){var t=(e.t+' '+e.x).toLowerCase();return words.every(function(w){return t.indexOf(w)>-1;});});
+var rank=function(e){var t=e.t.toLowerCase();return words.filter(function(w){return t.indexOf(w)>-1;}).length;};hit.sort(function(a,b){return rank(b)-rank(a);});hit=hit.slice(0,60);
 g.innerHTML='';hit.forEach(function(e){var a=document.createElement('article');a.className='ns-card';a.innerHTML='<div class="ns-card__body"><h3 class="ns-card__title"><a></a></h3><p class="ns-card__excerpt"></p></div>';
-var l=a.querySelector('a');l.href=e.link[0].href;l.textContent=e.title.$t;a.querySelector('p').textContent=e.summary.$t;g.appendChild(a);});
+var l=a.querySelector('a');l.href=e.u;l.textContent=e.t;a.querySelector('p').textContent=e.s;g.appendChild(a);});
 if(!hit.length)g.textContent='No articles found for "'+q+'".';});}
 window.addEventListener('load',function(){setTimeout(run,800);});})();</script></body>
 </html>
